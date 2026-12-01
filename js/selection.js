@@ -5,7 +5,7 @@
  * weather — 'any' | 'dry' | 'rain', band — маска выбранной полосы температур.
  */
 import {SLOTS} from './config.js';
-import {evaluateColors} from './lib/color.js';
+import {doubleCord, evaluateColors} from './lib/color.js';
 import {lookMask, lookPairs} from './model.js';
 
 const OUTFIT_SLOTS = ['o', 't', 'm', 'b', 's'];
@@ -203,7 +203,13 @@ export function cardStates(model, state, availability) {
     const disabled = !chosen && (selection[slot] !== null || !availability.available[slot].has(item.id) || !evaluation);
     const isIdeal = highlights(slot) && !chosen && !disabled && ideal[slot].has(item.id);
     const isFit =
-      highlights(slot) && !chosen && !disabled && !isIdeal && !!evaluation && evaluation.score - baseScore >= 1;
+      highlights(slot) &&
+      !chosen &&
+      !disabled &&
+      !isIdeal &&
+      !!evaluation &&
+      !doubleCord([...parts, item]) &&
+      evaluation.score - baseScore >= 1;
     states.set(`${slot}:${item.id}`, {chosen, disabled, ideal: isIdeal, fit: isFit});
   }
   return states;

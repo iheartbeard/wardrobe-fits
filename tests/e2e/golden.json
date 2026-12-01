@@ -1,7 +1,7 @@
 {
  "autumn": {
   "init": {
-   "count": "Сочетаний: 88 831",
+   "count": "Сочетаний: 89 000",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [],
    "ideal": [],
@@ -43,7 +43,7 @@
   },
   "static": "o:none|Без верхней одежды только средний слой\no:rok|Barbour Rokig (mac) Washed Stone & Highland Loch\no:rokt|Barbour Rokig + Taion лайнер Washed Stone & Highland Loch, под ним Taion Military Zip\no:rokv|Barbour Rokig + Taion x UW жилет Washed Stone & Highland Loch, под ним пуховый жилет\no:tra|Barbour OS Transport тёмно-зелёный, почти чёрный\no:for|Foret Act Chore хаки и армейский\no:cov|Service Works Moleskin Coverall 2.0 Moss, молескин 350 г/м²\no:ma1|Alpha Industries MA-1 Heritage Vintage Green\no:chd|Dickies Lined Canvas Chore оливково-хаки\no:det|Carhartt WIP OG Detroit Hamilton Brown\no:tai|Taion Military Zip (лайнер) Light Mocha\no:eis|Dickies Eisenhower чёрный\no:rx|Patagonia Classic Retro-X Natural, флис\no:rxt|Patagonia Retro-X поверх Taion Natural, флис поверх пухового лайнера\no:vd|Dickies Duck Canvas Gilet тёмно-коричневый\no:vc|Carhartt WIP Classic Vest H Brown\no:tu|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как верхний слой\nt:tb|Uniqlo U чёрный\nt:tw|Uniqlo U белый\nt:tg|Uniqlo U / AIRism светло-серый\nt:tg2|Uniqlo AIRism серый\nt:tm|Muji коричневый\nm:swd|Edwin Dun Textured красный\nm:swf|Finisterre Mora Navy\nm:sws|Uniqlo Soufflé Yarn Light Green\nm:swl|Uniqlo Lambswool Yellow\nm:ssm|Mango navy\nm:ssu|Uniqlo crewneck светло-серый меланж\nm:ssh|Carhartt WIP Hudson розовый\nm:ssn|Carhartt WIP Nelson Black Garment Dyed\nm:ssc|Carhartt WIP Chase коричневый\nm:hc|Camber USA Ash Gray\nm:ha1|A&F Essential Popover 2.0 Mauve\nm:ha2|A&F Essential Popover 2.0 Gris Oscuro\nm:hv|Velour Garments 450 GSM Jet Black\nm:r1|МЕЧ navy, кремовый и красный\nm:r2|МЕЧ коралловый и кремовый, тонкая чёрная полоса\nm:r3|Uniqlo тёмно-зелёный и navy, кремовые полоски\nm:cdc|Frizmworks Wool Deck Zip-Up Cardigan Choco Brown, ребристая шерстяная смесь, на молнии\nm:o1|Uniqlo navy\nm:o2|Uniqlo cream\nm:wdl|Barbour Woodlane Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить; 54% полиэстер, 25% акрил, 21% шерсть, начёс\nm:tuv|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как средний слой\nb:bw|Gramicci Winter Twill Deep Olive\nb:bn1|Carhartt WIP Newel Black Stone Washed\nb:bn2|Carhartt WIP Newel Maitland, Blue Stone Bleached\nb:bn3|Carhartt WIP Newel Blue Stone Washed, тёмный индиго-деним\nb:be|Edwin Loose Tapered Blue Rinsed\nb:bd|Carhartt WIP Double Knee Wax Rinsed, молочно-белый\nb:bu|Universal Works Pleated Track чёрный\nb:bm|Muji Corduroy Dark Brown\nb:g1|Gramicci G-Pants olive\nb:g2|Gramicci G-Pants black\nb:g3|Gramicci G-Pants greige\nb:mb|Muji Relaxed Elasticated Beige\nb:ue|Uniqlo Easy Pants серый\ns:w1|Clarks Wallabee 2604 Green Suede\ns:w2|Clarks Wallabee Lite Maple Suede\ns:p6|Nike P-6000 Flat Pewter\ns:g11|ASICS GEL-1130 x HAL Studio Forest\ns:pog|Saucony Pro Omni Grid 9 x FootPatrol Blue / Brown\ns:n860|New Balance 860v2 Mars-Timberwolf\ns:gt2|Tomo Kogarashi x ASICS GT-2160 Glacier Grey / Steel Grey\ns:n990s|New Balance 990v3 Scarlet / Marblehead, бордово-красная замша с серым\ns:n990t|New Balance 990v3 оливково-хаки замша\ns:n990g|New Balance 990v4 Grey, M990GR4, серая замша, белые шнурки\ns:kj1|Keen Jasper Zionic Black / Alloy\ns:kj2|Keen Jasper Zionic Dark Olive / Birch\ns:rc|Reebok Club C 85 Vintage Chalk / Glen Green\ns:van|Vans Classic Slip-on чёрно-белая шашка\ns:pal|Puma Palermo Vintage Hyperlink Blue / Frosted Ivory\ns:bos|Birkenstock Boston Tobacco Brown\ns:gnyc|ASICS GEL-NYC Steeple Grey\ns:bl5|Blundstone 585 Rustic Brown\ns:bl7|Blundstone 587 Rustic Black\ns:swc|Stepney Workers Club Amiel S-Strike Cordura Black\ns:sh6|Saucony Shadow 6000 GTX Black / Grey, GORE-TEX\ns:shp|New Balance 2002R Protection Pack Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige)\ns:c90|Saucony Cross 90 кремовый\ns:tim|Timberland Authentic 3-Eye Boat Shoe Burgundy, красно-коричневая кожа, медовая подошва\nh:b1|P&Co Deck Beanie чёрная\nh:b2|P&Co Deck Beanie коричневая\nh:b3|P&Co Deck Beanie Brick Red\nh:cDi|Dickies Williston Tibetan Red, вельвет\nh:cG|Gramicci Nylon Cap brown / dune\nh:cS|Service Works Home Comforts Rust\nh:cP1|P&Co Script Cotton 5 Panel Brick Red\nh:cP2|P&Co Varsity Cotton 5 Panel Ecru & Navy\nh:cK|Maison Kitsuné Handwriting чёрная\nh:cPa|Patagonia Graphic Maclure Pumice\nh:cSl|Slow Sundays Cotton 5 Panel Green\nsc:nosc|Без шарфа пропустить шарф\nsc:sc1|Barbour tartan olive, navy, brown, mustard\nsc:sc2|Barbour large block-check brown, camel, navy, grey\nsc:sc3|United Colors of Benetton чёрный, ребристый",
   "band_all": {
-   "count": "Сочетаний: 88 831",
+   "count": "Сочетаний: 89 000",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [],
    "ideal": [],
@@ -84,7 +84,7 @@
    "h1": "Осенний гардероб"
   },
   "band_5": {
-   "count": "Сочетаний: 36 929",
+   "count": "Сочетаний: 37 098",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "m:o1",
@@ -371,7 +371,7 @@
    "h1": "Осенний гардероб"
   },
   "band_tomorrow": {
-   "count": "Сочетаний: 49 582",
+   "count": "Сочетаний: 49 660",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "o:rxt",
@@ -409,7 +409,7 @@
    "h1": "Осенний гардероб"
   },
   "wx_dry": {
-   "count": "Сочетаний: 75 154",
+   "count": "Сочетаний: 75 323",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -491,7 +491,7 @@
    "h1": "Осенний гардероб"
   },
   "wx_any": {
-   "count": "Сочетаний: 88 831",
+   "count": "Сочетаний: 89 000",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [],
    "ideal": [],
@@ -660,7 +660,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:rokt": {
-   "count": "Сочетаний: 3 299",
+   "count": "Сочетаний: 3 325",
    "chips": "Barbour Rokig + Taion лайнер",
    "off": [
     "m:ha1",
@@ -732,7 +732,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:rokv": {
-   "count": "Сочетаний: 1 825",
+   "count": "Сочетаний: 1 864",
    "chips": "Barbour Rokig + Taion x UW жилет",
    "off": [
     "m:ha1",
@@ -969,7 +969,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:ma1": {
-   "count": "Сочетаний: 5 606",
+   "count": "Сочетаний: 5 619",
    "chips": "Alpha Industries MA-1 Heritage",
    "off": [
     "m:o1",
@@ -1023,7 +1023,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:chd": {
-   "count": "Сочетаний: 5 562",
+   "count": "Сочетаний: 5 575",
    "chips": "Dickies Lined Canvas Chore",
    "off": [
     "m:o1",
@@ -1162,7 +1162,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:tai": {
-   "count": "Сочетаний: 4 654",
+   "count": "Сочетаний: 4 667",
    "chips": "Taion Military Zip (лайнер)",
    "off": [
     "m:o1",
@@ -1240,7 +1240,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:eis": {
-   "count": "Сочетаний: 4 715",
+   "count": "Сочетаний: 4 728",
    "chips": "Dickies Eisenhower",
    "off": [
     "m:ha1",
@@ -1309,7 +1309,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:rx": {
-   "count": "Сочетаний: 4 114",
+   "count": "Сочетаний: 4 166",
    "chips": "Patagonia Classic Retro-X",
    "off": [
     "m:o1",
@@ -1727,7 +1727,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tb": {
-   "count": "Сочетаний: 72 247",
+   "count": "Сочетаний: 72 416",
    "chips": "Uniqlo U",
    "off": [
     "t:tg",
@@ -1831,7 +1831,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tw": {
-   "count": "Сочетаний: 72 247",
+   "count": "Сочетаний: 72 416",
    "chips": "Uniqlo U",
    "off": [
     "t:tb",
@@ -1901,7 +1901,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tg": {
-   "count": "Сочетаний: 72 247",
+   "count": "Сочетаний: 72 416",
    "chips": "Uniqlo U / AIRism",
    "off": [
     "t:tb",
@@ -1961,7 +1961,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tg2": {
-   "count": "Сочетаний: 72 247",
+   "count": "Сочетаний: 72 416",
    "chips": "Uniqlo AIRism",
    "off": [
     "t:tb",
@@ -2021,7 +2021,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tm": {
-   "count": "Сочетаний: 72 247",
+   "count": "Сочетаний: 72 416",
    "chips": "Muji",
    "off": [
     "t:tb",
@@ -2095,7 +2095,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:swd": {
-   "count": "Сочетаний: 3 302",
+   "count": "Сочетаний: 3 315",
    "chips": "Edwin Dun Textured",
    "off": [
     "m:cdc",
@@ -2188,7 +2188,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:swf": {
-   "count": "Сочетаний: 2 771",
+   "count": "Сочетаний: 2 823",
    "chips": "Finisterre Mora",
    "off": [
     "m:cdc",
@@ -2289,7 +2289,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:sws": {
-   "count": "Сочетаний: 3 302",
+   "count": "Сочетаний: 3 315",
    "chips": "Uniqlo Soufflé Yarn",
    "off": [
     "m:cdc",
@@ -2368,7 +2368,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:swl": {
-   "count": "Сочетаний: 3 865",
+   "count": "Сочетаний: 3 891",
    "chips": "Uniqlo Lambswool",
    "off": [
     "m:cdc",
@@ -2778,7 +2778,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssc": {
-   "count": "Сочетаний: 3 761",
+   "count": "Сочетаний: 3 787",
    "chips": "Carhartt WIP Chase",
    "off": [
     "m:cdc",
@@ -2854,7 +2854,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:hc": {
-   "count": "Сочетаний: 2 795",
+   "count": "Сочетаний: 2 808",
    "chips": "Camber USA",
    "off": [
     "m:cdc",
@@ -3070,7 +3070,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:hv": {
-   "count": "Сочетаний: 2 600",
+   "count": "Сочетаний: 2 613",
    "chips": "Velour Garments 450 GSM",
    "off": [
     "m:cdc",
@@ -3397,7 +3397,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:cdc": {
-   "count": "Сочетаний: 3 302",
+   "count": "Сочетаний: 3 315",
    "chips": "Frizmworks Wool Deck Zip-Up Cardigan",
    "off": [
     "m:ha1",
@@ -3476,8 +3476,6 @@
    "count": "Сочетаний: 1 824",
    "chips": "Uniqlo",
    "off": [
-    "b:bm",
-    "h:cDi",
     "m:cdc",
     "m:ha1",
     "m:ha2",
@@ -3564,8 +3562,6 @@
    "count": "Сочетаний: 1 824",
    "chips": "Uniqlo",
    "off": [
-    "b:bm",
-    "h:cDi",
     "m:cdc",
     "m:ha1",
     "m:ha2",
@@ -4340,10 +4336,7 @@
     "b:g2",
     "b:g3",
     "b:mb",
-    "b:ue",
-    "h:cDi",
-    "m:o1",
-    "m:o2"
+    "b:ue"
    ],
    "ideal": [
     "h:b2",
@@ -4534,7 +4527,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:g3": {
-   "count": "Сочетаний: 5 682",
+   "count": "Сочетаний: 5 851",
    "chips": "Gramicci G-Pants",
    "off": [
     "b:bd",
@@ -5322,7 +5315,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:n990s": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "New Balance 990v3",
    "off": [
     "m:swl",
@@ -5405,7 +5398,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:n990t": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "New Balance 990v3",
    "off": [
     "s:bl5",
@@ -5464,7 +5457,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:n990g": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "New Balance 990v4",
    "off": [
     "s:bl5",
@@ -5533,7 +5526,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:kj1": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Keen Jasper Zionic",
    "off": [
     "s:bl5",
@@ -5597,7 +5590,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:kj2": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Keen Jasper Zionic",
    "off": [
     "s:bl5",
@@ -5661,7 +5654,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:rc": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Reebok Club C 85 Vintage",
    "off": [
     "s:bl5",
@@ -5739,7 +5732,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:van": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Vans Classic Slip-on",
    "off": [
     "s:bl5",
@@ -5804,7 +5797,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:pal": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Puma Palermo Vintage",
    "off": [
     "h:cDi",
@@ -5881,7 +5874,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:bos": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Birkenstock Boston",
    "off": [
     "s:bl5",
@@ -5955,7 +5948,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:gnyc": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "ASICS GEL-NYC",
    "off": [
     "s:bl5",
@@ -6028,7 +6021,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:bl5": {
-   "count": "Сочетаний: 4 388",
+   "count": "Сочетаний: 4 401",
    "chips": "Blundstone 585",
    "off": [
     "s:bl7",
@@ -6115,7 +6108,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:bl7": {
-   "count": "Сочетаний: 4 388",
+   "count": "Сочетаний: 4 401",
    "chips": "Blundstone 587",
    "off": [
     "s:bl5",
@@ -6491,7 +6484,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_s:tim": {
-   "count": "Сочетаний: 4 413",
+   "count": "Сочетаний: 4 426",
    "chips": "Timberland Authentic 3-Eye Boat Shoe",
    "off": [
     "s:bl5",
@@ -6579,7 +6572,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:b1": {
-   "count": "Сочетаний: 52 713",
+   "count": "Сочетаний: 52 882",
    "chips": "P&Co Deck Beanie",
    "off": [
     "h:b2",
@@ -6642,7 +6635,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:b2": {
-   "count": "Сочетаний: 52 713",
+   "count": "Сочетаний: 52 882",
    "chips": "P&Co Deck Beanie",
    "off": [
     "h:b1",
@@ -6722,7 +6715,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:b3": {
-   "count": "Сочетаний: 52 713",
+   "count": "Сочетаний: 52 882",
    "chips": "P&Co Deck Beanie",
    "off": [
     "h:b1",
@@ -6812,10 +6805,9 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cDi": {
-   "count": "Сочетаний: 86 571",
+   "count": "Сочетаний: 86 740",
    "chips": "Dickies Williston",
    "off": [
-    "b:bm",
     "h:b1",
     "h:b2",
     "h:b3",
@@ -6826,8 +6818,6 @@
     "h:cPa",
     "h:cS",
     "h:cSl",
-    "m:o1",
-    "m:o2",
     "o:rxt",
     "s:pal"
    ],
@@ -7067,7 +7057,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cP1": {
-   "count": "Сочетаний: 87 561",
+   "count": "Сочетаний: 87 730",
    "chips": "P&Co Script Cotton 5 Panel",
    "off": [
     "h:b1",
@@ -7153,7 +7143,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cP2": {
-   "count": "Сочетаний: 87 561",
+   "count": "Сочетаний: 87 730",
    "chips": "P&Co Varsity Cotton 5 Panel",
    "off": [
     "h:b1",
@@ -7235,7 +7225,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cK": {
-   "count": "Сочетаний: 87 561",
+   "count": "Сочетаний: 87 730",
    "chips": "Maison Kitsuné Handwriting",
    "off": [
     "h:b1",
@@ -7304,7 +7294,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cPa": {
-   "count": "Сочетаний: 87 561",
+   "count": "Сочетаний: 87 730",
    "chips": "Patagonia Graphic Maclure",
    "off": [
     "h:b1",
@@ -7390,7 +7380,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cSl": {
-   "count": "Сочетаний: 87 561",
+   "count": "Сочетаний: 87 730",
    "chips": "Slow Sundays Cotton 5 Panel",
    "off": [
     "h:b1",
@@ -7431,7 +7421,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_sc:nosc": {
-   "count": "Сочетаний: 88 831",
+   "count": "Сочетаний: 89 000",
    "chips": "Без шарфа",
    "off": [
     "sc:sc1",
@@ -7543,7 +7533,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_sc:sc1": {
-   "count": "Сочетаний: 36 929",
+   "count": "Сочетаний: 37 098",
    "chips": "Barbour tartan",
    "off": [
     "m:o1",
@@ -7595,7 +7585,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_sc:sc2": {
-   "count": "Сочетаний: 36 929",
+   "count": "Сочетаний: 37 098",
    "chips": "Barbour large block-check",
    "off": [
     "m:o1",
@@ -7670,7 +7660,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_sc:sc3": {
-   "count": "Сочетаний: 36 929",
+   "count": "Сочетаний: 37 098",
    "chips": "United Colors of Benetton",
    "off": [
     "m:o1",
@@ -7894,7 +7884,7 @@
    "h1": "Осенний гардероб"
   },
   "combo_o:ma1+s:n990t": {
-   "count": "Сочетаний: 281",
+   "count": "Сочетаний: 282",
    "chips": "Alpha Industries MA-1 Heritage\nNew Balance 990v3",
    "off": [
     "m:o1",
@@ -8136,7 +8126,7 @@
    "h1": "Осенний гардероб"
   },
   "combo_m:hc+s:pal": {
-   "count": "Сочетаний: 151",
+   "count": "Сочетаний: 152",
    "chips": "Camber USA\nPuma Palermo Vintage",
    "off": [
     "h:cDi",
@@ -13698,8 +13688,7 @@
     "b:bn2",
     "b:bn3",
     "b:bu",
-    "b:bw",
-    "h:cDi"
+    "b:bw"
    ],
    "ideal": [
     "h:b2",
@@ -14510,7 +14499,6 @@
    "count": "Сочетаний: 15 509",
    "chips": "Dickies Williston",
    "off": [
-    "b:bm",
     "h:b1",
     "h:b2",
     "h:b3",

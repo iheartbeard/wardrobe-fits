@@ -127,16 +127,15 @@ function accentGroup(family) {
   return ACCENT_FAMILIES.includes(family) ? family : null;
 }
 
+/** Две вельветовые вещи в образе: не запрещено, но не подсвечивается и не попадает в подборки. */
+export const doubleCord = (parts) => parts.filter((p) => p.cord).length > 1;
+
 /**
  * @param {{hex: string|null, slot?: string}[]} parts Вещи образа
  * @param {{name: string, colors: string[]}[]} [palettes] Личные сочетания из книги
- * @returns {{score: number, reasons: string[]} | null} null, если в образе настоящий цветовой конфликт или два вельвета
+ * @returns {{score: number, reasons: string[]} | null} null, если в образе настоящий цветовой конфликт
  */
 export function evaluateColors(parts, palettes = WADA_PALETTES) {
-  /* Фактура: две вельветовые вещи в одном образе (штаны и кепка, овершот и штаны) смотрятся странно */
-  if (parts.filter((p) => p.cord).length > 1) {
-    return null;
-  }
   const coloured = parts.filter((p) => p.hex);
   const families = coloured.map((p) => colorFamily(p.hex));
   const hues = coloured.map((p) => loudHue(p.hex)).filter((h) => h !== null);
@@ -247,6 +246,11 @@ export function evaluateColors(parts, palettes = WADA_PALETTES) {
   const dull = families.filter((f) => f === 'black' || f === 'grey').length;
   if (dull >= 4) {
     score -= 1;
+  }
+
+  if (doubleCord(parts)) {
+    score -= 2;
+    reasons.push('два вельвета: можно, но не советуем');
   }
 
   return {score, reasons};

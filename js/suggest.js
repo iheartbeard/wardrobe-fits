@@ -3,7 +3,7 @@
  * Генератор случайных чисел передаётся параметром, чтобы подбор можно было проверять в тестах.
  */
 import {SUGGESTION_COUNT} from './config.js';
-import {evaluateColors} from './lib/color.js';
+import {doubleCord, evaluateColors} from './lib/color.js';
 import {emptySelection, matchLook} from './selection.js';
 import {lookPairs} from './model.js';
 
@@ -94,7 +94,7 @@ function fiveCandidates(model, state, hits, rng) {
       continue;
     }
     const evaluation = evaluateColors(candidate.parts);
-    if (!evaluation) {
+    if (!evaluation || doubleCord(candidate.parts)) {
       continue;
     }
     const layerIsTee = model.byId[outfit.m].kind === 'tee';
@@ -203,7 +203,7 @@ export function pickRandom(model, state, hits, rng = Math.random) {
       continue;
     }
     const evaluation = evaluateColors(candidate.parts);
-    if (!evaluation) {
+    if (!evaluation || doubleCord(candidate.parts)) {
       continue;
     }
     if (pool.length < RANDOM_POOL_LIMIT) {
