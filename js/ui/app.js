@@ -54,11 +54,15 @@ export function createApp(doc) {
     band: 0,
     weather: 'any',
     selection: emptySelection(),
-    forecast: {now: {lo: 17, hi: 17, rain: false, soon: false, place: DEFAULT_LOCATION.place}, tomorrow: null},
+    forecast: {
+      now: {lo: 17, hi: 17, rain: false, soon: false, place: DEFAULT_LOCATION.place},
+      today: null,
+      tomorrow: null,
+    },
     hits: [],
   };
 
-  /* Полосы температур: весь диапазон, полосы сезона и полосы погоды («Сейчас», «Завтра») */
+  /* Полосы температур: весь диапазон, полосы сезона и полосы погоды («Сейчас», «Сегодня до 23:00», «Завтра») */
   function buildBands() {
     const {scale, season} = state.model;
     state.bands = [
@@ -81,7 +85,7 @@ export function createApp(doc) {
     return `${title} · ${data.place}: ${span} ощущ.${rain}${outOfSeason ? ' (вне сезона)' : ''}`;
   }
 
-  /** Пересобирает полосы «Сейчас» и «Завтра» (завтра есть, только когда прогноз получен). */
+  /** Пересобирает полосы погоды («Сегодня» и «Завтра» есть, только когда получен почасовой прогноз). */
   function updateWeatherBands() {
     const {scale} = state.model;
     state.bands = state.bands.filter((band) => band.rain === undefined);
@@ -92,13 +96,16 @@ export function createApp(doc) {
       rain: data.rain,
     });
     state.bands.push(make('now', 'Сейчас', state.forecast.now));
+    if (state.forecast.today) {
+      state.bands.push(make('today', 'Сегодня до 23:00', state.forecast.today));
+    }
     if (state.forecast.tomorrow) {
       state.bands.push(make('tomorrow', 'Завтра', state.forecast.tomorrow));
     }
     const current = state.bands.find((band) => band.key === state.bandKey);
     if (current) {
       state.band = current.mask;
-    } else if (state.bandKey === 'tomorrow') {
+    } else if (state.bandKey === 'today' || state.bandKey === 'tomorrow') {
       state.bandKey = 'all';
       state.band = scale.all;
     }
@@ -288,23 +295,19 @@ export function createApp(doc) {
 
   return {
     /**
-     * Погода: полосы «Сейчас» и «Завтра». Если выбрана одна из них, обновляется и фильтр дождя.
-     * @param {{place?: string, now: {t: number, rain?: boolean, soon?: boolean}, tomorrow?: {lo: number, hi: number, rain?: boolean} | null}} weather
+     * Погода: полосы «Сейчас», «Сегодня до 23:00» и «Завтра». Если выбрана одна из них, обновляется и фильтр дождя.
+     * @param {{place?: string, now: {t: number, rain?: boolean, soon?: boolean}, today?: {lo: number, hi: number, rain?: boolean} | null, tomorrow?: {lo: number, hi: number, rain?: boolean} | null}} weather
      */
     setWeather(weather) {
       const place = weather.place || state.forecast.now.place;
       const t = Math.round(weather.now.t);
       state.forecast.now = {lo: t, hi: t, rain: Boolean(weather.now.rain), soon: Boolean(weather.now.soon), place};
-      state.forecast.tomorrow = weather.tomorrow
-        ? {
-            lo: Math.round(weather.tomorrow.lo),
-            hi: Math.round(weather.tomorrow.hi),
-            rain: Boolean(weather.tomorrow.rain),
-            place,
-          }
-        : null;
+      const day = (data) =>
+        data ? {lo: Math.round(data.lo), hi: Math.round(data.hi), rain: Boolean(data.rain), place} : null;
+      state.forecast.today = day(weather.today);
+      state.forecast.tomorrow = day(weather.tomorrow);
       updateWeatherBands();
-      if (state.bandKey === 'now' || state.bandKey === 'tomorrow') {
+      if (['now', 'today', 'tomorrow'].includes(state.bandKey)) {
         syncWeatherFilter();
         resetSelection();
       }

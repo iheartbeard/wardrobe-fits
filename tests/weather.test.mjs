@@ -5,15 +5,15 @@ import {summarize} from '../js/weather.js';
 const place = {place: 'Эрандио', lat: 43.3, lon: -2.97};
 
 /** Прогноз на двое суток: сегодня и завтра, температуры и осадки задаются функциями от часа. */
-function forecast({tomorrowTemp, tomorrowRain = () => 0, current = {}}) {
+function forecast({tomorrowTemp, tomorrowRain = () => 0, todayTemp = () => 15, todayRain = () => 0, current = {}}) {
   const time = [];
   const apparent = [];
   const precipitation = [];
   for (const day of ['2026-11-30', '2026-12-01']) {
     for (let hour = 0; hour < 24; hour++) {
       time.push(`${day}T${String(hour).padStart(2, '0')}:00`);
-      apparent.push(day === '2026-12-01' ? tomorrowTemp(hour) : 15);
-      precipitation.push(day === '2026-12-01' ? tomorrowRain(hour) : 0);
+      apparent.push(day === '2026-12-01' ? tomorrowTemp(hour) : todayTemp(hour));
+      precipitation.push(day === '2026-12-01' ? tomorrowRain(hour) : todayRain(hour));
     }
   }
   return {
@@ -46,12 +46,29 @@ test('сейчас: дождь по коду погоды или по осадк
   assert.equal(result.now.soon, true);
 });
 
+test('сегодня: от текущего часа до 23, вечерний холод попадает в диапазон', () => {
+  const result = summarize(
+    forecast({
+      tomorrowTemp: () => 10,
+      todayTemp: (hour) => (hour < 12 ? 0 : hour >= 19 ? 9 : 14),
+      current: {apparent_temperature: 14},
+    }),
+    place,
+  );
+  assert.equal(result.today.lo, 9);
+  assert.equal(result.today.hi, 14);
+  assert.equal(result.today.rain, false);
+  const evening = summarize(forecast({tomorrowTemp: () => 10, todayRain: (hour) => (hour === 21 ? 1.5 : 0)}), place);
+  assert.equal(evening.today.rain, true, 'вечерний дождь делает день дождливым');
+});
+
 test('без почасовых данных завтра нет, а текущая погода есть', () => {
   const result = summarize(
     {current: {time: '2026-11-30T12:00', apparent_temperature: 3, precipitation: 0, weather_code: 1}},
     place,
   );
   assert.equal(result.tomorrow, null);
+  assert.equal(result.today, null);
   assert.equal(result.now.t, 3);
 });
 
