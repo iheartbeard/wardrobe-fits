@@ -395,6 +395,7 @@ const layers = [
     hex: '#1F2A45',
     outer: [15, 19],
     shift: 1,
+    cord: true,
   },
   {
     id: 'o2',
@@ -405,6 +406,7 @@ const layers = [
     hex: '#E9E0C8',
     outer: [15, 19],
     shift: 1,
+    cord: true,
   },
   {
     id: 'wdl',
@@ -450,7 +452,7 @@ const bottoms = [
     noRain: true,
   },
   {id: 'bu', name: 'Universal Works Pleated Track', colorName: 'чёрный', hex: '#1D1D1D', range: [5, 15]},
-  {id: 'bm', name: 'Muji Corduroy', colorName: 'Dark Brown', hex: '#4B3527', range: [5, 15]},
+  {id: 'bm', name: 'Muji Corduroy', colorName: 'Dark Brown', hex: '#4B3527', range: [5, 15], cord: true},
   {id: 'g1', name: 'Gramicci G-Pants', colorName: 'olive', hex: '#6B6B3C', range: [10, 22]},
   {id: 'g2', name: 'Gramicci G-Pants', colorName: 'black', hex: '#242424', range: [10, 22]},
   {id: 'g3', name: 'Gramicci G-Pants', colorName: 'greige', hex: '#A9A394', range: [10, 22], noRain: true},
@@ -670,6 +672,7 @@ const headwear = [
     colorName: 'Tibetan Red, вельвет',
     hex: '#8E2E2B',
     range: [7, 15],
+    cord: true,
   },
   {id: 'cG', group: 'Кепки', name: 'Gramicci Nylon Cap', colorName: 'brown / dune', hex: '#8C6C4B', range: [10, 22]},
   {id: 'cS', group: 'Кепки', name: 'Service Works Home Comforts', colorName: 'Rust', hex: '#B0602E', range: [10, 22]},

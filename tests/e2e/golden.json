@@ -3476,6 +3476,8 @@
    "count": "Сочетаний: 1 824",
    "chips": "Uniqlo",
    "off": [
+    "b:bm",
+    "h:cDi",
     "m:cdc",
     "m:ha1",
     "m:ha2",
@@ -3516,7 +3518,6 @@
    "fit": [
     "b:bd",
     "b:be",
-    "b:bm",
     "b:bn2",
     "b:bn3",
     "b:bw",
@@ -3524,7 +3525,6 @@
     "b:mb",
     "h:b2",
     "h:b3",
-    "h:cDi",
     "h:cG",
     "h:cP1",
     "h:cP2",
@@ -3564,6 +3564,8 @@
    "count": "Сочетаний: 1 824",
    "chips": "Uniqlo",
    "off": [
+    "b:bm",
+    "h:cDi",
     "m:cdc",
     "m:ha1",
     "m:ha2",
@@ -3603,7 +3605,6 @@
    "ideal": [],
    "fit": [
     "b:be",
-    "b:bm",
     "b:bn2",
     "b:bn3",
     "b:bw",
@@ -3611,7 +3612,6 @@
     "b:mb",
     "h:b2",
     "h:b3",
-    "h:cDi",
     "h:cG",
     "h:cP1",
     "h:cP2",
@@ -4340,7 +4340,10 @@
     "b:g2",
     "b:g3",
     "b:mb",
-    "b:ue"
+    "b:ue",
+    "h:cDi",
+    "m:o1",
+    "m:o2"
    ],
    "ideal": [
     "h:b2",
@@ -4353,7 +4356,6 @@
    ],
    "fit": [
     "h:b3",
-    "h:cDi",
     "h:cG",
     "h:cP1",
     "h:cP2",
@@ -4362,8 +4364,6 @@
     "h:cSl",
     "m:cdc",
     "m:ha1",
-    "m:o1",
-    "m:o2",
     "m:r1",
     "m:r2",
     "m:r3",
@@ -6815,6 +6815,7 @@
    "count": "Сочетаний: 86 571",
    "chips": "Dickies Williston",
    "off": [
+    "b:bm",
     "h:b1",
     "h:b2",
     "h:b3",
@@ -6825,6 +6826,8 @@
     "h:cPa",
     "h:cS",
     "h:cSl",
+    "m:o1",
+    "m:o2",
     "o:rxt",
     "s:pal"
    ],
@@ -6844,7 +6847,6 @@
    ],
    "fit": [
     "b:bd",
-    "b:bm",
     "b:bn1",
     "b:bn2",
     "b:bn3",
@@ -6855,8 +6857,6 @@
     "b:ue",
     "m:cdc",
     "m:hv",
-    "m:o1",
-    "m:o2",
     "m:r1",
     "m:r2",
     "m:ssc",
@@ -13698,7 +13698,8 @@
     "b:bn2",
     "b:bn3",
     "b:bu",
-    "b:bw"
+    "b:bw",
+    "h:cDi"
    ],
    "ideal": [
     "h:b2",
@@ -13709,7 +13710,6 @@
    ],
    "fit": [
     "h:b3",
-    "h:cDi",
     "m:cdc",
     "m:ha1",
     "m:ssc",
@@ -14510,6 +14510,7 @@
    "count": "Сочетаний: 15 509",
    "chips": "Dickies Williston",
    "off": [
+    "b:bm",
     "h:b1",
     "h:b2",
     "h:b3",
@@ -14525,7 +14526,6 @@
    "fit": [
     "b:bd",
     "b:be",
-    "b:bm",
     "b:bn1",
     "b:bn2",
     "b:bn3",

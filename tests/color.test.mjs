@@ -50,3 +50,10 @@ test('серый верх к серой обуви получает бонус �
   const allGrey = evaluateColors([{hex: '#8B8E92', slot: 'b'}, greyShoe, {hex: '#B7B8BA', slot: 'm'}]);
   assert.ok(!allGrey.reasons.includes('верх тон-в-тон с обувью'), 'без цвета в образе бонуса нет');
 });
+
+test('два вельвета в одном образе не сочетаются', () => {
+  const cordPants = {hex: '#4B3527', slot: 'b', cord: true};
+  const cordCap = {hex: '#8E2E2B', slot: 'h', cord: true};
+  assert.equal(evaluateColors([cordPants, cordCap]), null);
+  assert.notEqual(evaluateColors([cordPants, {hex: '#8E2E2B', slot: 'h'}]), null);
+});

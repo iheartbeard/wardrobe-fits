@@ -130,9 +130,13 @@ function accentGroup(family) {
 /**
  * @param {{hex: string|null, slot?: string}[]} parts Вещи образа
  * @param {{name: string, colors: string[]}[]} [palettes] Личные сочетания из книги
- * @returns {{score: number, reasons: string[]} | null} null, если в образе настоящий цветовой конфликт
+ * @returns {{score: number, reasons: string[]} | null} null, если в образе настоящий цветовой конфликт или два вельвета
  */
 export function evaluateColors(parts, palettes = WADA_PALETTES) {
+  /* Фактура: две вельветовые вещи в одном образе (штаны и кепка, овершот и штаны) смотрятся странно */
+  if (parts.filter((p) => p.cord).length > 1) {
+    return null;
+  }
   const coloured = parts.filter((p) => p.hex);
   const families = coloured.map((p) => colorFamily(p.hex));
   const hues = coloured.map((p) => loudHue(p.hex)).filter((h) => h !== null);
