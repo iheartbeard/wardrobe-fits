@@ -454,7 +454,7 @@ const bottoms = [
   {id: 'bu', name: 'Universal Works Pleated Track', colorName: 'чёрный', hex: '#1D1D1D', range: [5, 15]},
   {id: 'bm', name: 'Muji Corduroy', colorName: 'Dark Brown', hex: '#4B3527', range: [5, 15], cord: true},
   {id: 'g1', name: 'Gramicci G-Pants', colorName: 'olive', hex: '#6B6B3C', range: [10, 22]},
-  {id: 'g2', name: 'Gramicci G-Pants', colorName: 'black', hex: '#242424', range: [10, 22]},
+  {id: 'g2', name: 'Gramicci G-Pants', colorName: 'black', hex: '#242424', range: [8, 22]},
   {id: 'g3', name: 'Gramicci G-Pants', colorName: 'greige', hex: '#A9A394', range: [8, 22], noRain: true},
   {id: 'mb', name: 'Muji Relaxed Elasticated', colorName: 'Beige', hex: '#CDBFA3', range: [10, 22]},
   {id: 'ue', name: 'Uniqlo Easy Pants', colorName: 'серый', hex: '#8B8E92', range: [10, 22]},
