@@ -12,7 +12,6 @@ export const ITEM_COLORS = {
   rokv: ['#B8AE98', '#3F4A4C'],
   tra: ['#262B22', '#4A2B22'],
   for: ['#6F6A48', '#4E5636'],
-  cov: ['#66704A'],
   chd: ['#7C7857'],
   det: ['#8B5E3C', '#5A3E2C'],
   det2: ['#4A5F78', '#1E1E1E'],

@@ -65,23 +65,6 @@ const outer = [
     },
   },
   {
-    id: 'cov',
-    group: 'Куртки',
-    name: 'Service Works Moleskin Coverall 2.0',
-    colorName: 'Moss, молескин 350 г/м²',
-    hex: '#66704A',
-    wear: {
-      tee: [14, 19],
-      rg: [14, 19],
-      ss: [11, 16],
-      hd: [10, 14],
-      sw: [9, 13],
-      cd: [9, 13],
-      vs: [6, 11],
-      os: [11, 15],
-    },
-  },
-  {
     id: 'ma1',
     group: 'Куртки',
     name: 'Alpha Industries MA-1 Heritage',
