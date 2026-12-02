@@ -372,8 +372,8 @@ const layers = [
   {
     id: 'o1',
     kind: 'os',
-    group: 'Вельветовые овершоты',
-    name: 'Uniqlo',
+    group: 'Овершоты',
+    name: 'Вельветовый Uniqlo',
     colorName: 'navy',
     hex: '#1F2A45',
     outer: [15, 19],
@@ -383,8 +383,8 @@ const layers = [
   {
     id: 'o2',
     kind: 'os',
-    group: 'Вельветовые овершоты',
-    name: 'Uniqlo',
+    group: 'Овершоты',
+    name: 'Вельветовый Uniqlo',
     colorName: 'cream',
     hex: '#E9E0C8',
     outer: [15, 19],
@@ -394,8 +394,8 @@ const layers = [
   {
     id: 'wdl',
     kind: 'os',
-    group: 'Шерстяные овершоты',
-    name: 'Barbour Woodlane',
+    group: 'Овершоты',
+    name: 'Шерстяной Barbour Woodlane',
     colorName:
       'Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить; 54% полиэстер, 25% акрил, 21% шерсть, начёс',
     hex: '#22293A',
