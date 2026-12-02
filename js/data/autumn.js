@@ -29,7 +29,7 @@ const outer = [
     name: 'Barbour Rokig + Taion лайнер',
     colorName: 'Washed Stone & Highland Loch, под ним Taion Military Zip',
     hex: '#B8AE98',
-    wear: {tee: [8, 12], rg: [8, 12], ss: [5, 10], sw: [1, 6], cd: [1, 6]},
+    wear: {tee: [8, 12], rg: [8, 12], ss: [5, 10], sw: [1, 6], cd: [1, 6], os: [5, 10]},
   },
   {
     id: 'rokv',
@@ -105,7 +105,7 @@ const outer = [
     name: 'Taion Military Zip (лайнер)',
     colorName: 'Light Mocha',
     hex: '#B39B84',
-    wear: {tee: [12, 16], rg: [12, 16], ss: [10, 14], hd: [8, 12], sw: [7, 11], cd: [7, 11]},
+    wear: {tee: [12, 16], rg: [12, 16], ss: [10, 14], hd: [8, 12], sw: [7, 11], cd: [7, 11], os: [9, 13]},
     noRain: true,
   },
   {

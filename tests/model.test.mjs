@@ -57,8 +57,8 @@ for (const key of Object.keys(SEASONS)) {
 }
 
 test('количество сочетаний без выбора совпадает с эталоном', () => {
-  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 81963);
-  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 16466);
+  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 83097);
+  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 16538);
 });
 
 test('выбор вещи отключает несовместимые по температуре', () => {
