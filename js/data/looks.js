@@ -266,7 +266,8 @@ export const AUTUMN_LOOKS = [
 export const WINTER_LOOKS = [
   {
     weather: 'dry',
-    outer: 'rxt',
+    outer: 'rx',
+    ins: 'itai',
     layer: 'swf',
     bottom: 'be',
     shoe: 'n990n',
@@ -276,7 +277,8 @@ export const WINTER_LOOKS = [
   },
   {
     weather: 'dry',
-    outer: 'rxt',
+    outer: 'rx',
+    ins: 'itai',
     layer: 'sws',
     bottom: 'bn1',
     shoe: 'swc',
@@ -447,12 +449,13 @@ export const WINTER_LOOKS = [
   {
     weather: 'dry',
     outer: 'chd',
-    layer: 'tuv',
+    ins: 'itu',
+    layer: 'tw',
     bottom: 'be',
     shoe: 'n990n',
     head: 'b1',
     scarf: null,
-    note: 'Жилет Taion x Universal Works как средний слой под оливково-хаки Chore. Индиго и тёмно-синие 990v3 к тёплой терракоте.',
+    note: 'Жилет Taion x Universal Works под оливково-хаки Chore поверх белой футболки. Индиго и тёмно-синие 990v3 к тёплой терракоте.',
   },
   {
     weather: 'dry',

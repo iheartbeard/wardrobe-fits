@@ -40,6 +40,7 @@ function randomCandidate(model, state, outfit, outfitMask, scarfChance, rng) {
   }
   const parts = [
     model.byId[outfit.o],
+    ...(outfit.i ? [model.byId[outfit.i]] : []),
     ...(tee ? [tee] : []),
     model.byId[outfit.m],
     model.byId[outfit.b],
@@ -100,6 +101,7 @@ function fiveCandidates(model, state, hits, rng) {
     const layerIsTee = model.byId[outfit.m].kind === 'tee';
     const slots = {
       o: outfit.o,
+      i: outfit.i,
       t: layerIsTee ? outfit.m : candidate.tee.id,
       m: layerIsTee ? null : outfit.m,
       b: outfit.b,

@@ -3,7 +3,7 @@
  * а её диапазон температур действует внутри сезона.
  */
 
-/* Верхняя одежда. wear: какие типы слоёв можно под неё и при какой температуре (tee футболка, rg регби, ss свитшот, hd худи, sw свитер, vs жилет); тип, которого нет в wear, под эту куртку не надевается */
+/* Верхняя одежда. ins: какое утепление (liner — лайнер, vest — пуховый жилет) можно надеть под неё вторым слоем, тогда худи под ней не носится. wear: какие типы слоёв можно под неё и при какой температуре (tee футболка, rg регби, ss свитшот, hd худи, sw свитер, cd кардиган, os овершот); тип, которого нет в wear, под эту куртку не надевается */
 const outer = [
   {
     id: 'rok',
@@ -11,6 +11,8 @@ const outer = [
     name: 'Barbour Rokig (mac)',
     colorName: 'Washed Stone & Highland Loch',
     hex: '#B8AE98',
+    ins: ['liner', 'vest'],
+    waterproof: true,
     wear: {
       tee: [15, 20],
       rg: [15, 20],
@@ -18,26 +20,8 @@ const outer = [
       hd: [10, 15],
       sw: [8, 13],
       cd: [8, 13],
-      vs: [6, 11],
       os: [11, 16],
     },
-  },
-  /* Мак с тёплым слоем под ним: непромокаемый верх, а лайнер или жилет греют без лишней массивности */
-  {
-    id: 'rokt',
-    group: 'Куртки',
-    name: 'Barbour Rokig + Taion лайнер',
-    colorName: 'Washed Stone & Highland Loch, под ним Taion Military Zip',
-    hex: '#B8AE98',
-    wear: {tee: [8, 12], rg: [8, 12], ss: [5, 10], sw: [1, 6], cd: [1, 6], os: [5, 10]},
-  },
-  {
-    id: 'rokv',
-    group: 'Куртки',
-    name: 'Barbour Rokig + Taion x UW жилет',
-    colorName: 'Washed Stone & Highland Loch, под ним пуховый жилет',
-    hex: '#B8AE98',
-    wear: {ss: [6, 11], sw: [3, 8], cd: [3, 8]},
   },
   {
     id: 'tra',
@@ -45,7 +29,9 @@ const outer = [
     name: 'Barbour OS Transport',
     colorName: 'тёмно-зелёный, почти чёрный',
     hex: '#262B22',
-    wear: {tee: [14, 19], rg: [14, 19], ss: [10, 15], sw: [7, 12], cd: [7, 12], vs: [5, 10], os: [10, 15]},
+    ins: ['vest'],
+    waterproof: true,
+    wear: {tee: [14, 19], rg: [14, 19], ss: [10, 15], sw: [7, 12], cd: [7, 12], os: [10, 15]},
   },
   {
     id: 'for',
@@ -53,6 +39,7 @@ const outer = [
     name: 'Foret Act Chore',
     colorName: 'хаки и армейский',
     hex: '#6F6A48',
+    ins: ['vest'],
     wear: {
       tee: [15, 20],
       rg: [15, 20],
@@ -60,7 +47,6 @@ const outer = [
       hd: [11, 15],
       sw: [10, 14],
       cd: [10, 14],
-      vs: [7, 12],
       os: [11, 15],
     },
   },
@@ -79,7 +65,8 @@ const outer = [
     name: 'Dickies Lined Canvas Chore',
     colorName: 'оливково-хаки',
     hex: '#7C7857',
-    wear: {tee: [12, 16], rg: [12, 16], ss: [7, 13], hd: [5, 11], sw: [3, 10], cd: [3, 10], vs: [0, 6]},
+    ins: ['vest'],
+    wear: {tee: [12, 16], rg: [12, 16], ss: [7, 13], hd: [5, 11], sw: [3, 10], cd: [3, 10]},
     /* утеплённая: свитшоты и свитеры под ней до +5 */
   },
   {
@@ -88,6 +75,7 @@ const outer = [
     name: 'Carhartt WIP OG Detroit',
     colorName: 'Hamilton Brown',
     hex: '#8B5E3C',
+    ins: ['vest'],
     wear: {
       tee: [15, 19],
       rg: [15, 19],
@@ -95,7 +83,6 @@ const outer = [
       hd: [10, 14],
       sw: [8, 13],
       cd: [8, 13],
-      vs: [5, 10],
       os: [11, 15],
     },
   },
@@ -124,16 +111,8 @@ const outer = [
     name: 'Patagonia Classic Retro-X',
     colorName: 'Natural, флис',
     hex: '#EDE6D3',
-    wear: {tee: [8, 13], rg: [8, 13], ss: [4, 10], hd: [3, 9], sw: [0, 7], cd: [0, 7], vs: [-3, 4]},
-  },
-  {
-    id: 'rxt',
-    group: 'Переходные (осень–зима)',
-    name: 'Patagonia Retro-X поверх Taion',
-    colorName: 'Natural, флис поверх пухового лайнера',
-    hex: '#EDE6D3',
-    wear: {ss: [-1, 5], sw: [-4, 3], cd: [-4, 3]},
-    noRain: true,
+    ins: ['liner', 'vest'],
+    wear: {tee: [8, 13], rg: [8, 13], ss: [4, 10], hd: [3, 9], sw: [0, 7], cd: [0, 7]},
   },
   {
     id: 'vd',
@@ -158,6 +137,30 @@ const outer = [
     colorName: 'Check, цветной клетчатой стороной наружу, как верхний слой',
     hex: '#C27A5A',
     wear: {tee: [14, 18], rg: [14, 18], ss: [10, 15], hd: [7, 12], sw: [7, 12], cd: [7, 12]},
+  },
+];
+
+/* Утепление между курткой и средним слоем. shift: на сколько градусов опускаются нижняя и верхняя границы сочетания (верхняя меньше: лайнер и жилет можно расстегнуть) */
+const insulation = [
+  {
+    id: 'itai',
+    kind: 'liner',
+    group: 'Утепление под куртку',
+    name: 'Taion Military Zip',
+    colorName: 'пуховый лайнер под курткой',
+    hex: '#B39B84',
+    shift: [-6, -4],
+    /* пух намокает: в дождь только под непромокаемой курткой (waterproof) */
+    noRain: true,
+  },
+  {
+    id: 'itu',
+    kind: 'vest',
+    group: 'Утепление под куртку',
+    name: 'Taion x Universal Works Reversible Down Vest',
+    colorName: 'пуховый жилет под курткой, цветной стороной наружу',
+    hex: '#C27A5A',
+    shift: [-5, -4],
   },
 ];
 
@@ -401,15 +404,6 @@ const layers = [
     hex: '#22293A',
     outer: [14, 18],
     shift: -1,
-  },
-  {
-    id: 'tuv',
-    kind: 'vs',
-    group: 'Жилет под курткой',
-    name: 'Taion x Universal Works Reversible Down Vest',
-    colorName: 'Check, цветной клетчатой стороной наружу, как средний слой',
-    hex: '#C27A5A',
-    outer: null,
   },
 ];
 
@@ -689,5 +683,5 @@ const scarves = [
 
 /** Каждый вызов возвращает свежую копию, чтобы сезоны могли менять данные независимо. */
 export function autumnData() {
-  return structuredClone({outer, layers, bottoms, shoes, headwear, scarves});
+  return structuredClone({outer, insulation, layers, bottoms, shoes, headwear, scarves});
 }

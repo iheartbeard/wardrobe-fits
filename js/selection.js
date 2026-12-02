@@ -1,14 +1,14 @@
 /**
  * Что доступно и что подсвечивать при текущем выборе. Чистые функции от модели и состояния.
  *
- * Состояние: { selection, weather, band }, где selection — { o, t, m, b, s, h, sc } с id или null,
+ * Состояние: { selection, weather, band }, где selection — { o, i, t, m, b, s, h, sc } с id или null,
  * weather — 'any' | 'dry' | 'rain', band — маска выбранной полосы температур.
  */
 import {SLOTS} from './config.js';
 import {doubleCord, evaluateColors} from './lib/color.js';
 import {lookMask, lookPairs} from './model.js';
 
-const OUTFIT_SLOTS = ['o', 't', 'm', 'b', 's'];
+const OUTFIT_SLOTS = ['o', 'i', 't', 'm', 'b', 's'];
 
 export const emptySelection = () => Object.fromEntries(SLOTS.map((slot) => [slot, null]));
 
@@ -24,6 +24,8 @@ function slotMatches(model, selection, outfit, slot) {
   switch (slot) {
     case 'o':
       return !selection.o || selection.o === outfit.o;
+    case 'i':
+      return !selection.i || selection.i === outfit.i;
     case 'b':
       return !selection.b || selection.b === outfit.b;
     case 's':
@@ -77,6 +79,9 @@ export function computeAvailability(model, state) {
     if (misses === 0) {
       if (withAccessories) {
         available.o.add(outfit.o);
+        if (outfit.i) {
+          available.i.add(outfit.i);
+        }
         available.b.add(outfit.b);
         available.s.add(outfit.s);
         if (tee) {
@@ -91,7 +96,7 @@ export function computeAvailability(model, state) {
       headTemps |= mask & scarfMask;
       scarfTemps |= mask & headMask;
     } else if (misses === 1 && withAccessories) {
-      if (missed === 'o' || missed === 'b' || missed === 's') {
+      if (missed === 'o' || missed === 'b' || missed === 's' || (missed === 'i' && outfit.i)) {
         available[missed].add(outfit[missed]);
       } else if (missed === 't' && tee) {
         available.t.add(outfit.m);
@@ -145,6 +150,9 @@ export function matchLook(model, state, look) {
   if (selection.t && !pairs.some(([slot]) => slot === 't')) {
     return null;
   }
+  if (selection.i && !pairs.some(([slot]) => slot === 'i')) {
+    return null;
+  }
   return mask;
 }
 
@@ -189,6 +197,7 @@ export function cardStates(model, state, availability) {
   const everyItem = [
     model.noJacket,
     ...model.outer,
+    ...model.insulation,
     ...model.layers,
     ...model.bottoms,
     ...model.shoes,

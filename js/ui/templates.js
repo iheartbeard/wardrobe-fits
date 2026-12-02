@@ -72,6 +72,9 @@ export function sectionsMarkup(model) {
   const others = model.layers.filter((layer) => layer.kind !== 'tee');
   return [
     `<section class="sec"><h2>Верхняя одежда</h2>${cardsGroup([model.noJacket])}${groupsMarkup(model.outer)}</section>`,
+    model.insulation.length
+      ? `<section class="sec"><h2>Утепление под куртку</h2><p class="hint hint--tight">Лайнер или пуховый жилет между курткой и средним слоем. Не обязательно; худи с ним не сочетается.</p>${groupsMarkup(model.insulation)}</section>`
+      : '',
     `<section class="sec"><h2>Средний слой</h2><p class="hint hint--tight">Футболка и слой поверх неё выбираются отдельно, в каждой группе можно выбрать одну вещь.</p>${groupsMarkup(tees)}${groupsMarkup(others)}</section>`,
     `<section class="sec"><h2>Низ</h2>${cardsGroup(model.bottoms)}</section>`,
     `<section class="sec"><h2>Обувь</h2>${groupsMarkup(model.shoes)}</section>`,
@@ -121,7 +124,7 @@ const pill = (weather) =>
 /** Готовый образ: кнопка, которая выбирает его вещи. */
 export function lookCardMarkup(model, look, index, mask) {
   const [outer, ...rest] = look.ids;
-  const ids = [outer || 'none', ...(look.tee ? [look.tee] : []), ...rest];
+  const ids = [outer || 'none', ...(look.ins ? [look.ins] : []), ...(look.tee ? [look.tee] : []), ...rest];
   const items = ids.map((id) => (id ? model.byId[id] : null));
   const body = lookBody(items, model.scale, mask, pill(look.weather), `<span class="note">${esc(look.note)}</span>`);
   return `<button type="button" class="look" data-look="${index}">${body}</button>`;

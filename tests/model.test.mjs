@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {SEASONS} from '../js/data/seasons.js';
-import {buildModel, lookMask, lookPairs} from '../js/model.js';
+import {buildModel, layerMask, lookMask, lookPairs} from '../js/model.js';
 import {cardStates, computeAvailability, emptySelection, matchLook} from '../js/selection.js';
 import {pickFive, pickRandom} from '../js/suggest.js';
 
@@ -29,6 +29,7 @@ for (const key of Object.keys(SEASONS)) {
       model.noJacket,
       model.noScarf,
       ...model.outer,
+      ...model.insulation,
       ...model.layers,
       ...model.bottoms,
       ...model.shoes,
@@ -57,8 +58,8 @@ for (const key of Object.keys(SEASONS)) {
 }
 
 test('количество сочетаний без выбора совпадает с эталоном', () => {
-  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 83097);
-  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 16538);
+  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 108072);
+  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 21480);
 });
 
 test('выбор вещи отключает несовместимые по температуре', () => {
@@ -69,10 +70,23 @@ test('выбор вещи отключает несовместимые по т�
   assert.ok(available.o.has('none'));
 });
 
-test('образ с курткой без дождевой защиты не попадает под дождь', () => {
-  const model = buildModel('winter');
-  const rxt = model.looks.find((look) => look.ids[0] === 'rxt');
-  assert.equal(matchLook(model, stateOf(model, {weather: 'rain'}), rxt), null);
+test('пуховый лайнер в дождь только под непромокаемой курткой', () => {
+  const winter = buildModel('winter');
+  const fleeceOverLiner = winter.looks.find((look) => look.ids[0] === 'rx' && look.ins === 'itai');
+  assert.equal(matchLook(winter, stateOf(winter, {weather: 'rain'}), fleeceOverLiner), null);
+  const autumn = buildModel('autumn');
+  const rain = stateOf(autumn, {weather: 'rain', selection: {...emptySelection(), o: 'rok', i: 'itai'}});
+  assert.ok(computeAvailability(autumn, rain).count > 0, 'Rokig с лайнером годится под дождь');
+});
+
+test('утепление под курткой опускает диапазон, а худи с ним не носится', () => {
+  const model = buildModel('autumn');
+  const {scale, byId} = model;
+  const plain = layerMask(scale, byId.rok, byId.wdl);
+  const lined = layerMask(scale, byId.rok, byId.wdl, byId.itai);
+  assert.ok(scale.temps(lined)[0] < scale.temps(plain)[0]);
+  assert.equal(layerMask(scale, byId.rok, byId.hc, byId.itai), 0);
+  assert.equal(layerMask(scale, byId.ma1, byId.ssn, byId.itu), 0, 'под бомбер жилет не надевается');
 });
 
 test('lookPairs вставляет футболку под слой, но не под саму футболку', () => {

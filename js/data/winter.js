@@ -30,6 +30,7 @@ export function winterData() {
       name: 'Carhartt WIP OG Detroit',
       colorName: 'Air Force Blue / Black, aged canvas',
       hex: '#4A5F78',
+      ins: ['vest'],
       wear: {
         tee: [15, 19],
         rg: [15, 19],
@@ -37,12 +38,11 @@ export function winterData() {
         hd: [10, 14],
         sw: [8, 13],
         cd: [8, 13],
-        vs: [5, 10],
         os: [11, 15],
       },
     },
     /* Retro-X — переходная вещь между осенью и зимой, описана в осеннем гардеробе */
-    ...pick(autumn.outer, ['rx', 'rxt']),
+    ...pick(autumn.outer, ['rx']),
   );
 
   const layers = pick(autumn.layers, [
@@ -66,7 +66,6 @@ export function winterData() {
     'hv',
     'cdc',
     'wdl',
-    'tuv',
   ]);
   layers.forEach((layer) => {
     if (layer.kind === 'tee') {
@@ -173,5 +172,5 @@ export function winterData() {
     scarf.range = [0, 10];
   });
 
-  return {outer, layers, bottoms, shoes, headwear, scarves};
+  return {outer, insulation: autumn.insulation, layers, bottoms, shoes, headwear, scarves};
 }

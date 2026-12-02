@@ -3,18 +3,23 @@
  * и готовые образы. Не зависит от DOM, поэтому легко проверяется в тестах.
  */
 import {SEASONS} from './data/seasons.js';
-import {LAYER_LABELS} from './config.js';
+import {INSULATION_LABELS, LAYER_LABELS} from './config.js';
 import {createScale} from './lib/temperature.js';
 import {ITEM_COLORS} from './data/colors.js';
 import {evaluateColors, colorFamily} from './lib/color.js';
 
 /**
  * Температуры, при которых слой можно носить под курткой (или без неё, если куртка — «без верхней одежды»).
+ * ins — необязательное утепление между курткой и слоем (лайнер или жилет): сдвигает диапазон вниз,
+ * а худи с ним не носится (слишком объёмно).
  * @returns {number} маска температур
  */
-export function layerMask(scale, jacket, layer) {
+export function layerMask(scale, jacket, layer, ins = null) {
   if (!jacket || jacket.isNone) {
-    return layer.outerMask;
+    return ins ? 0 : layer.outerMask;
+  }
+  if (ins && (!jacket.ins || !jacket.ins.includes(ins.kind) || layer.kind === 'hd')) {
+    return 0;
   }
   /*
    * wear у куртки: какие типы слоёв под неё можно и в каком диапазоне температур.
@@ -25,12 +30,19 @@ export function layerMask(scale, jacket, layer) {
     return 0;
   }
   const shift = layer.shift || 0;
-  return scale.mask(range[0] + shift, range[1] + shift);
+  const [insLow, insHigh] = ins ? ins.shift : [0, 0];
+  return scale.mask(range[0] + shift + insLow, range[1] + shift + insHigh);
 }
+
+/** Не годится под дождь: сама куртка или утепление, которое под этой курткой намокнет. */
+export const rainBlocked = (jacket, ins) => !!jacket.noRain || !!(ins && ins.noRain && !jacket.waterproof);
 
 function describeType(item, group) {
   if (item.slot === 'o') {
     return group === 'Жилетки' ? 'Жилетка' : 'Куртка';
+  }
+  if (item.slot === 'i') {
+    return INSULATION_LABELS[item.kind] || 'Утепление';
   }
   if (item.slot === 't' || item.slot === 'm') {
     return LAYER_LABELS[item.kind] || 'Слой';
@@ -51,12 +63,13 @@ function withSlot(items, slot) {
   return items.map((item) => ({...item, slot, type: describeType({...item, slot}, item.group)}));
 }
 
-/** Слоты образа в порядке отображения: куртка, [футболка], слой, низ, обувь, головной убор, шарф. */
+/** Слоты образа в порядке отображения: куртка, [утепление], [футболка], слой, низ, обувь, головной убор, шарф. */
 export function lookPairs(model, look) {
   const [outer, layer, bottom, shoe, head, scarf] = look.ids;
   const layerItem = model.byId[layer];
   const pairs = [
     ['o', outer],
+    ...(look.ins ? [['i', look.ins]] : []),
     [layerItem.kind === 'tee' ? 't' : 'm', layer],
     ['b', bottom],
     ['s', shoe],
@@ -64,7 +77,7 @@ export function lookPairs(model, look) {
     ['sc', scarf || 'nosc'],
   ];
   if (look.tee && layerItem.kind !== 'tee') {
-    pairs.splice(1, 0, ['t', look.tee]);
+    pairs.splice(look.ins ? 2 : 1, 0, ['t', look.tee]);
   }
   return pairs;
 }
@@ -72,9 +85,9 @@ export function lookPairs(model, look) {
 /** Температуры, при которых готовый образ работает (учитывает дождь, обувь и аксессуары). */
 export function lookMask(model, look) {
   const [outer, layer, bottom, shoe, head, scarf] = look.ids.map((id) => (id ? model.byId[id] : null));
-  let mask = layerMask(model.scale, outer, layer);
+  let mask = layerMask(model.scale, outer, layer, look.ins ? model.byId[look.ins] : null);
   if (look.weather === 'rain') {
-    if (outer.noRain || bottom.noRain) {
+    if (rainBlocked(outer, look.ins ? model.byId[look.ins] : null) || bottom.noRain) {
       return 0;
     }
     mask &= bottom.mask & shoe.rainMask;
@@ -102,7 +115,7 @@ function assignTees(model) {
     let best = null;
     let bestValue = -99;
     model.tees.forEach((tee, index) => {
-      const parts = [outer, tee.id, ...look.ids.slice(1)].filter(Boolean).map((id) => model.byId[id]);
+      const parts = [outer, look.ins, tee.id, ...look.ids.slice(1)].filter(Boolean).map((id) => model.byId[id]);
       const evaluation = evaluateColors(parts);
       if (!evaluation) {
         return;
@@ -148,6 +161,7 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
   };
 
   const outer = withSlot(data.outer, 'o');
+  const insulation = withSlot(data.insulation || [], 'i');
   const layers = data.layers.map((layer) => {
     const slot = layer.kind === 'tee' ? 't' : 'm';
     return {
@@ -167,10 +181,12 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
   const scarves = withSlot(data.scarves, 'sc').map((item) => ({...item, mask: scale.mask(...item.range)}));
 
   const byId = {};
-  [...outer, ...layers, ...bottoms, ...shoes, ...headwear, ...scarves, noJacket, noScarf].forEach((item) => {
-    byId[item.id] = item;
-    item.colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
-  });
+  [...outer, ...insulation, ...layers, ...bottoms, ...shoes, ...headwear, ...scarves, noJacket, noScarf].forEach(
+    (item) => {
+      byId[item.id] = item;
+      item.colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
+    },
+  );
 
   const model = {
     key: seasonKey,
@@ -179,6 +195,7 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
     noJacket,
     noScarf,
     outer,
+    insulation,
     layers,
     bottoms,
     shoes,
@@ -190,32 +207,39 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
     looks: season.looks.map((look) => ({
       weather: look.weather,
       ids: [look.outer, look.layer, look.bottom, look.shoe, look.head, look.scarf],
+      ins: look.ins || null,
       note: look.note,
       tee: null,
     })),
   };
 
-  for (const jacket of [noJacket, ...outer]) {
-    for (const layer of layers) {
-      const withLayer = layerMask(scale, jacket, layer);
-      if (!withLayer) {
+  /* Все комбинации: куртка × утепление (или без него) × слой × низ × обувь, с масками сухо/дождь */
+  const addOutfits = (jacket, ins, layer) => {
+    const withLayer = layerMask(scale, jacket, layer, ins);
+    if (!withLayer) {
+      return;
+    }
+    const inRain = rainBlocked(jacket, ins) ? 0 : withLayer;
+    for (const bottom of bottoms) {
+      const dryBottom = withLayer & bottom.mask;
+      /* Светлые штаны в дождь не предлагаются: брызги из-под ног */
+      const rainBottom = bottom.noRain ? 0 : inRain & bottom.mask;
+      if (!dryBottom && !rainBottom) {
         continue;
       }
-      const inRain = jacket.noRain ? 0 : withLayer;
-      for (const bottom of bottoms) {
-        const dryBottom = withLayer & bottom.mask;
-        /* Светлые штаны в дождь не предлагаются: брызги из-под ног */
-        const rainBottom = bottom.noRain ? 0 : inRain & bottom.mask;
-        if (!dryBottom && !rainBottom) {
-          continue;
+      for (const shoe of shoes) {
+        const dry = dryBottom & shoe.dryMask;
+        const rain = rainBottom & shoe.rainMask;
+        if (dry || rain) {
+          model.outfits.push({o: jacket.id, i: ins ? ins.id : null, m: layer.id, b: bottom.id, s: shoe.id, dry, rain});
         }
-        for (const shoe of shoes) {
-          const dry = dryBottom & shoe.dryMask;
-          const rain = rainBottom & shoe.rainMask;
-          if (dry || rain) {
-            model.outfits.push({o: jacket.id, m: layer.id, b: bottom.id, s: shoe.id, dry, rain});
-          }
-        }
+      }
+    }
+  };
+  for (const jacket of [noJacket, ...outer]) {
+    for (const ins of [null, ...insulation]) {
+      for (const layer of layers) {
+        addOutfits(jacket, ins, layer);
       }
     }
   }

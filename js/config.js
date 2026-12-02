@@ -1,5 +1,5 @@
 /** Слоты образа. Ключи короткие, потому что используются в data-атрибутах карточек. */
-export const SLOTS = ['o', 't', 'm', 'b', 's', 'h', 'sc'];
+export const SLOTS = ['o', 'i', 't', 'm', 'b', 's', 'h', 'sc'];
 
 /** Фильтр погоды: ключ и подпись. */
 export const WEATHER_FILTERS = [
@@ -17,8 +17,10 @@ export const LAYER_LABELS = {
   hd: 'Худи',
   rg: 'Регби',
   os: 'Овершот',
-  vs: 'Жилетка',
 };
+
+/** Подписи утепления под курткой. */
+export const INSULATION_LABELS = {liner: 'Лайнер', vest: 'Жилет под курткой'};
 
 export const STORAGE_KEYS = {
   season: 'garderob-season',
