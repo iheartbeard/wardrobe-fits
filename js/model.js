@@ -8,17 +8,20 @@ import {createScale} from './lib/temperature.js';
 import {ITEM_COLORS} from './data/colors.js';
 import {evaluateColors, colorFamily} from './lib/color.js';
 
+/** Объёмные слои, которые не надеваются вместе с утеплением под куртку. */
+const BULKY_KINDS = ['hd', 'fl'];
+
 /**
  * Температуры, при которых слой можно носить под курткой (или без неё, если куртка — «без верхней одежды»).
  * ins — необязательное утепление между курткой и слоем (лайнер или жилет): сдвигает диапазон вниз,
- * а худи с ним не носится (слишком объёмно).
+ * а худи и флиска с ним не носятся (слишком объёмно).
  * @returns {number} маска температур
  */
 export function layerMask(scale, jacket, layer, ins = null) {
   if (!jacket || jacket.isNone) {
     return ins ? 0 : layer.outerMask;
   }
-  if (ins && (!jacket.ins || !jacket.ins.includes(ins.kind) || layer.kind === 'hd')) {
+  if (ins && (!jacket.ins || !jacket.ins.includes(ins.kind) || BULKY_KINDS.includes(layer.kind))) {
     return 0;
   }
   /*

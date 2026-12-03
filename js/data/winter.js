@@ -41,7 +41,7 @@ export function winterData() {
       },
     },
     /* Retro-X — переходная вещь между осенью и зимой, описана в осеннем гардеробе */
-    ...pick(autumn.outer, ['rx']),
+    ...pick(autumn.outer, ['rx', 'rp']),
   );
 
   const layers = pick(autumn.layers, [
@@ -65,6 +65,7 @@ export function winterData() {
     'hv',
     'cdc',
     'wdl',
+    'rpl',
   ]);
   layers.forEach((layer) => {
     if (layer.kind === 'tee') {
