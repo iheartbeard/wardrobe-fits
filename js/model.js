@@ -32,6 +32,9 @@ export function layerMask(scale, jacket, layer, ins = null) {
   if (!range) {
     return 0;
   }
+  if (jacket.lightOnly && jacket.lightOnly.includes(layer.kind) && !(layer.shift > 0)) {
+    return 0;
+  }
   const shift = layer.shift || 0;
   const [insLow, insHigh] = ins ? ins.shift : [0, 0];
   return scale.mask(range[0] + shift + insLow, range[1] + shift + insHigh);
