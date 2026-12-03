@@ -31,7 +31,7 @@ const outer = [
     hex: '#262B22',
     ins: ['vest'],
     waterproof: true,
-    wear: {tee: [14, 19], rg: [14, 19], ss: [10, 15], sw: [7, 12], cd: [7, 12], os: [10, 15]},
+    wear: {tee: [14, 19], rg: [14, 19], ss: [10, 15], sw: [7, 12], cd: [7, 12]},
   },
   {
     id: 'for',
@@ -83,7 +83,6 @@ const outer = [
       hd: [10, 14],
       sw: [8, 13],
       cd: [8, 13],
-      os: [11, 15],
     },
   },
   {
