@@ -13,18 +13,34 @@ export const esc = (value) => String(value).replace(/[&<>"']/g, (ch) => ESCAPES[
 export const mainColorShare = (count) => (count === 2 ? 60 : 52);
 
 /**
- * Фон плашки цвета: один цвет или основной сверху и детали снизу равными долями.
- * @param {{hex: string|null, colors?: string[]}} item
+ * Доли цветов плашки, %: цвета с заданной долей (мелкий акцент, например пуллеры молнии) получают её,
+ * остальное делится по обычному правилу: основной 60% при двух цветах, 52% при трёх и больше, детали поровну.
+ * @param {(number|null)[]} fixed Заданные доли или null
+ */
+function colorShares(fixed) {
+  const free = fixed.map((share, i) => (share == null ? i : -1)).filter((i) => i >= 0);
+  const rest = 100 - fixed.reduce((sum, share) => sum + (share || 0), 0);
+  const main = free.length === 1 ? rest : (rest * mainColorShare(free.length)) / 100;
+  const detail = free.length > 1 ? (rest - main) / (free.length - 1) : 0;
+  return fixed.map((share, i) => (share != null ? share : i === free[0] ? main : detail));
+}
+
+/**
+ * Фон плашки цвета: один цвет или основной сверху и детали снизу.
+ * @param {{hex: string|null, colors?: string[], colorShares?: (number|null)[]}} item
  */
 export function swatchBackground(item) {
   const colors = item.colors && item.colors.length ? item.colors : item.hex ? [item.hex] : [];
   if (colors.length < 2) {
     return colors[0] || null;
   }
-  const main = mainColorShare(colors.length);
-  const detail = (100 - main) / (colors.length - 1);
-  const edges = [0, main, ...colors.slice(2).map((_, i) => main + detail * (i + 1)), 100];
-  const stops = colors.map((hex, i) => `${hex} ${+edges[i].toFixed(2)}% ${+edges[i + 1].toFixed(2)}%`);
+  const shares = colorShares(item.colorShares || colors.map(() => null));
+  let edge = 0;
+  const stops = colors.map((hex, i) => {
+    const from = edge;
+    edge = i === colors.length - 1 ? 100 : edge + shares[i];
+    return `${hex} ${+from.toFixed(2)}% ${+edge.toFixed(2)}%`;
+  });
   return `linear-gradient(180deg, ${stops.join(', ')})`;
 }
 

@@ -123,7 +123,7 @@ test('дополнительные цвета: первый совпадает �
     Object.values(model.byId).forEach((item) => {
       known.add(item.id);
       if (ITEM_COLORS[item.id]) {
-        assert.equal(ITEM_COLORS[item.id][0], item.hex, `${item.id}: первый цвет должен совпадать с hex`);
+        assert.equal(item.colors[0], item.hex, `${item.id}: первый цвет должен совпадать с hex`);
       }
       if (item.hex) {
         assert.ok(item.colors.length >= 1);

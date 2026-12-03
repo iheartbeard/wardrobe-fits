@@ -190,7 +190,11 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
   [...outer, ...insulation, ...layers, ...bottoms, ...shoes, ...headwear, ...scarves, noJacket, noScarf].forEach(
     (item) => {
       byId[item.id] = item;
-      item.colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
+      const colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
+      item.colors = colors.map((color) => (typeof color === 'string' ? color : color.hex));
+      if (colors.some((color) => typeof color !== 'string')) {
+        item.colorShares = colors.map((color) => (typeof color === 'string' ? null : color.share));
+      }
     },
   );
 
