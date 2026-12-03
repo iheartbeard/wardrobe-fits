@@ -50,6 +50,8 @@ export function winterData() {
     'tg',
     'tg2',
     'tm',
+    'lhb',
+    'lhw',
     'swd',
     'swf',
     'sws',
