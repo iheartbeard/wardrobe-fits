@@ -41,7 +41,7 @@ export function winterData() {
       },
     },
     /* Retro-X — переходная вещь между осенью и зимой, описана в осеннем гардеробе */
-    ...pick(autumn.outer, ['rx', 'rp']),
+    ...pick(autumn.outer, ['rx', 'ufl', 'rp']),
   );
 
   const layers = pick(autumn.layers, [

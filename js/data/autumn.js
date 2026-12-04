@@ -115,6 +115,15 @@ const outer = [
     wear: {tee: [8, 13], rg: [8, 13], ss: [4, 10], hd: [3, 9], sw: [0, 7], cd: [0, 7]},
   },
   {
+    id: 'ufl',
+    group: 'Переходные (осень–зима)',
+    name: 'Uniqlo Windproof Outer Fleece',
+    colorName: '32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной',
+    hex: '#7D6C4C',
+    ins: ['liner', 'vest'],
+    wear: {tee: [9, 14], rg: [9, 14], ss: [5, 11], hd: [4, 10], sw: [1, 8], cd: [1, 8]},
+  },
+  {
     id: 'rp',
     group: 'Переходные (осень–зима)',
     name: 'Patagonia Retro Pile',

@@ -7,6 +7,8 @@
 export const ITEM_COLORS = {
   /* Куртки и жилеты */
   rok: ['#B8AE98', '#3F4A4C'],
+  /* Uniqlo Windproof Fleece: шерпа и тёмный нейлоновый карман */
+  ufl: ['#7D6C4C', {hex: '#5E5240', share: 20}],
   /* Retro Pile: рыжие пуллеры молнии — небольшой акцент */
   rp: ['#3D4B3F', {hex: '#D9762B', share: 20}],
   rpl: ['#3D4B3F', {hex: '#D9762B', share: 20}],
