@@ -691,6 +691,14 @@ const headwear = [
     range: [7, 15],
     cord: true,
   },
+  {
+    id: 'cPt',
+    group: 'Кепки',
+    name: 'P&Co Classic Cotton Wool 5 Panel',
+    colorName: 'Puppytooth, коричневая шерстяная мелкая гусиная лапка',
+    hex: '#6E5440',
+    range: [3, 15],
+  },
   {id: 'cG', group: 'Кепки', name: 'Gramicci Nylon Cap', colorName: 'brown / dune', hex: '#8C6C4B', range: [10, 22]},
   {id: 'cS', group: 'Кепки', name: 'Service Works Home Comforts', colorName: 'Rust', hex: '#B0602E', range: [10, 22]},
   {

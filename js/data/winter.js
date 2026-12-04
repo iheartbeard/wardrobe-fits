@@ -161,7 +161,7 @@ export function winterData() {
     },
   ];
 
-  const headwear = pick(autumn.headwear, ['b1', 'b2', 'b3', 'cDi']);
+  const headwear = pick(autumn.headwear, ['b1', 'b2', 'b3', 'cDi', 'cPt']);
   headwear.forEach((item) => {
     if (item.group.startsWith('Шапки')) {
       item.group = 'Шапки (0…+12)';

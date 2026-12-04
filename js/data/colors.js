@@ -64,6 +64,7 @@ export const ITEM_COLORS = {
   cK: ['#1C1C1C', '#F3F3F0'],
   cPa: ['#D8CDB6', '#2F4A3A'],
   cDi: ['#8E2E2B', '#F3F3F0'],
+  cPt: ['#6E5440', '#C9A57A', '#1E1A17', '#EDE3CF'],
   cSl: ['#7F8A5C', '#E9E0C8'],
   sc1: ['#5A5B3A', '#26324D', '#6B4B3A', '#C9A13A'],
   sc2: ['#A98B63', '#6B4B3A', '#26324D', '#9C9EA0', '#E9E0C8'],
