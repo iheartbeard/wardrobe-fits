@@ -484,6 +484,14 @@ const bottoms = [
   {id: 'g3', name: 'Gramicci G-Pants', colorName: 'greige', hex: '#A9A394', range: [8, 22], noRain: true},
   {id: 'mb', name: 'Muji Relaxed Elasticated', colorName: 'Beige', hex: '#CDBFA3', range: [10, 22]},
   {id: 'ue', name: 'Uniqlo Easy Pants', colorName: 'серый', hex: '#8B8E92', range: [10, 22]},
+  {
+    id: 'bcs',
+    name: 'Carhartt WIP Chase Sweat Pant',
+    colorName: 'Grey Heather / Gold, флис с начёсом',
+    hex: '#A5A6A6',
+    range: [5, 16],
+    noRain: true,
+  },
 ];
 
 /* Обувь. dry и rain: допустимые температуры для сухой и дождливой погоды */
