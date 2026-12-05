@@ -205,21 +205,35 @@ export function cardStates(model, state, availability) {
     model.noScarf,
     ...model.scarves,
   ];
-  for (const item of everyItem) {
+  /*
+   * Золото — лучший вариант в группе: вещи из подходящих готовых образов, а если таких нет,
+   * все вещи с максимальным счётом по цвету среди улучшающих сочетание. Синее — остальные улучшающие.
+   */
+  const rows = everyItem.map((item) => {
     const slot = item.slot;
     const chosen = selection[slot] === item.id;
     const evaluation = chosen ? null : evaluateColors(item.isNone ? parts : [...parts, item]);
     const disabled = !chosen && (selection[slot] !== null || !availability.available[slot].has(item.id) || !evaluation);
-    const isIdeal = highlights(slot) && !chosen && !disabled && ideal[slot].has(item.id);
-    const isFit =
-      highlights(slot) &&
-      !chosen &&
-      !disabled &&
-      !isIdeal &&
-      !!evaluation &&
-      !doubleCord([...parts, item]) &&
-      evaluation.score - baseScore >= 1;
-    states.set(`${slot}:${item.id}`, {chosen, disabled, ideal: isIdeal, fit: isFit});
+    const open = highlights(slot) && !chosen && !disabled;
+    const fromLook = open && ideal[slot].has(item.id);
+    const improves = open && !!evaluation && !doubleCord([...parts, item]) && evaluation.score - baseScore >= 1;
+    return {item, slot, chosen, disabled, fromLook, improves, score: evaluation ? evaluation.score : -Infinity};
+  });
+  const best = {};
+  for (const row of rows) {
+    const current = best[row.slot] || {look: false, score: -Infinity};
+    if (row.fromLook) {
+      current.look = true;
+    } else if (row.improves) {
+      current.score = Math.max(current.score, row.score);
+    }
+    best[row.slot] = current;
+  }
+  for (const row of rows) {
+    const slotBest = best[row.slot];
+    const isIdeal = slotBest.look ? row.fromLook : row.improves && row.score === slotBest.score;
+    const isFit = !isIdeal && row.improves;
+    states.set(`${row.slot}:${row.item.id}`, {chosen: row.chosen, disabled: row.disabled, ideal: isIdeal, fit: isFit});
   }
   return states;
 }

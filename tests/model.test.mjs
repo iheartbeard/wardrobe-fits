@@ -132,3 +132,19 @@ test('дополнительные цвета: первый совпадает �
   }
   Object.keys(ITEM_COLORS).forEach((id) => assert.ok(known.has(id), `нет вещи ${id}`));
 });
+
+test('золото — лучшие по цвету в группе, если готового образа нет; остальные улучшающие — синие', () => {
+  const model = buildModel('autumn');
+  const state = stateOf(model, {selection: {...emptySelection(), o: 'tai', m: 'ha2', s: 'gnyc'}});
+  const states = cardStates(model, state, computeAvailability(model, state));
+  const bottoms = [...states].filter(([key]) => key.startsWith('b:')).map(([, value]) => value);
+  assert.ok(
+    bottoms.some((value) => value.ideal),
+    'есть лучший вариант',
+  );
+  assert.ok(
+    bottoms.some((value) => value.fit),
+    'есть и просто подходящие',
+  );
+  assert.ok(!bottoms.some((value) => value.ideal && value.fit));
+});
