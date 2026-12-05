@@ -176,3 +176,15 @@ test('сумки доступны при любой температуре и п
   const chosen = pickFive(model, withBag, computeAvailability(model, withBag).hits, rng);
   chosen.forEach((pick) => assert.equal(pick.slots.bg, 'tps'));
 });
+
+test('бегунок Topologie перекликается с красной кепкой, но не с коричневой курткой', async () => {
+  const {bagEcho, evaluateColors} = await import('../js/lib/color.js');
+  const model = buildModel('autumn');
+  const bag = model.byId.tps;
+  assert.ok(bagEcho([bag, model.byId.cDi]));
+  assert.ok(bagEcho([bag, model.byId.cP1]));
+  assert.ok(!bagEcho([bag, model.byId.cK]));
+  const look = [model.byId.cP1, model.byId.bn3];
+  assert.ok(evaluateColors([...look, bag]).reasons.includes('цвет сумки перекликается с образом'));
+  assert.ok(!evaluateColors([...look, model.byId.bvg]).reasons.includes('цвет сумки перекликается с образом'));
+});

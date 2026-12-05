@@ -127,6 +127,33 @@ function accentGroup(family) {
   return ACCENT_FAMILIES.includes(family) ? family : null;
 }
 
+/** Цвет, который может «перекликаться»: заметно окрашенный, не чёрный и не почти белый. */
+function echoable(hex) {
+  const {s, l} = toHsl(hex);
+  return s >= 0.18 && l >= 0.17 && l <= 0.86;
+}
+
+/**
+ * Сумка перекликается с образом: любой её цвет (корпус или акцент, например бегунок шнура)
+ * близок по тону (до 15°), насыщенности (до 0,25) и светлоте (до 0,15) к основному цвету другой вещи.
+ */
+export function bagEcho(parts) {
+  const bag = parts.find((p) => p.slot === 'bg' && p.hex);
+  if (!bag) {
+    return false;
+  }
+  const bagColors = (bag.colors && bag.colors.length ? bag.colors : [bag.hex]).filter(echoable).map(toHsl);
+  return parts.some((p) => {
+    if (p === bag || !p.hex || !echoable(p.hex)) {
+      return false;
+    }
+    const other = toHsl(p.hex);
+    return bagColors.some(
+      (c) => hueGap(c.h, other.h) <= 15 && Math.abs(c.s - other.s) <= 0.25 && Math.abs(c.l - other.l) <= 0.15,
+    );
+  });
+}
+
 /** Две вельветовые вещи в образе: не запрещено, но не подсвечивается и не попадает в подборки. */
 export const doubleCord = (parts) => parts.filter((p) => p.cord).length > 1;
 
@@ -180,6 +207,11 @@ export function evaluateColors(parts, palettes = WADA_PALETTES) {
   if (shoeFamily && shoeFamily !== 'black' && shoeFamily !== 'grey' && otherFamilies.includes(shoeFamily)) {
     score += 1;
     reasons.push('цвет обуви повторяется в образе');
+  }
+
+  if (bagEcho(parts)) {
+    score += 1;
+    reasons.push('цвет сумки перекликается с образом');
   }
 
   /* Тон-в-тон: серый или чёрный верх к обуви того же нейтрального цвета, если в образе есть хотя бы один цвет */

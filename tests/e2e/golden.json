@@ -603,6 +603,7 @@
     "b:bu",
     "b:ue",
     "bg:bvg",
+    "bg:bvs",
     "h:cK",
     "h:cP2",
     "m:ssn",
@@ -1012,6 +1013,7 @@
    "ideal": [
     "b:bn1",
     "bg:bvg",
+    "bg:bvs",
     "h:b1",
     "m:swf",
     "s:gnyc",
@@ -1233,6 +1235,7 @@
    "ideal": [
     "b:bn2",
     "bg:bvg",
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "h:cP1",
@@ -1460,7 +1463,6 @@
    ],
    "ideal": [
     "b:bu",
-    "bg:bvg",
     "bg:bvs",
     "h:cPa",
     "m:ssm",
@@ -1476,6 +1478,7 @@
     "b:bw",
     "b:g1",
     "b:mb",
+    "bg:bvg",
     "h:b2",
     "h:b3",
     "h:cDi",
@@ -1638,6 +1641,7 @@
    "ideal": [
     "b:bn2",
     "bg:bvg",
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "h:cP1",
@@ -2272,7 +2276,6 @@
    ],
    "ideal": [
     "b:bm",
-    "bg:bvs",
     "bg:tps",
     "h:b2",
     "i:itu",
@@ -2293,6 +2296,7 @@
     "b:g3",
     "b:mb",
     "b:ue",
+    "bg:bvs",
     "h:b1",
     "h:b3",
     "h:cDi",
@@ -3442,7 +3446,6 @@
    ],
    "ideal": [
     "b:g3",
-    "bg:bvs",
     "bg:tps",
     "h:cP1",
     "i:itu",
@@ -3463,6 +3466,7 @@
     "b:g2",
     "b:mb",
     "b:ue",
+    "bg:bvs",
     "h:b1",
     "h:b2",
     "h:b3",
@@ -4035,7 +4039,6 @@
    ],
    "ideal": [
     "bg:bvg",
-    "bg:bvs",
     "h:cDi",
     "m:ha2",
     "m:ssn",
@@ -4046,6 +4049,7 @@
     "sc:nosc"
    ],
    "fit": [
+    "bg:bvs",
     "h:b3",
     "h:cP1",
     "h:cP2",
@@ -4640,7 +4644,6 @@
    ],
    "ideal": [
     "bg:bvg",
-    "bg:bvs",
     "h:cG",
     "h:cSl",
     "m:r1",
@@ -4650,6 +4653,7 @@
     "sc:nosc"
    ],
    "fit": [
+    "bg:bvs",
     "h:b2",
     "h:b3",
     "h:cDi",
@@ -5067,8 +5071,6 @@
    "ideal": [
     "b:g3",
     "bg:bvg",
-    "bg:bvs",
-    "bg:tps",
     "h:cP2",
     "m:ssm",
     "o:none"
@@ -5082,6 +5084,8 @@
     "b:g1",
     "b:g2",
     "b:ue",
+    "bg:bvs",
+    "bg:tps",
     "h:cDi",
     "h:cK",
     "h:cP1",
@@ -5725,6 +5729,7 @@
    "ideal": [
     "b:mb",
     "bg:bvg",
+    "bg:bvs",
     "h:cPa",
     "m:swd",
     "m:swl",
@@ -6203,6 +6208,7 @@
    "ideal": [
     "b:bn2",
     "bg:bvg",
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "h:cP1",
@@ -7060,7 +7066,6 @@
    "ideal": [
     "b:be",
     "b:bn2",
-    "bg:bvs",
     "bg:tps",
     "i:itu",
     "m:swf",
@@ -7082,6 +7087,7 @@
     "b:g3",
     "b:mb",
     "b:ue",
+    "bg:bvs",
     "m:cdc",
     "m:ha2",
     "m:hc",
@@ -7238,7 +7244,6 @@
    ],
    "ideal": [
     "b:bn2",
-    "bg:bvg",
     "bg:bvs",
     "i:itu",
     "m:swd",
@@ -7265,6 +7270,7 @@
     "b:bw",
     "b:g1",
     "b:mb",
+    "bg:bvg",
     "m:cdc",
     "m:ha1",
     "m:o1",
@@ -7391,7 +7397,6 @@
    "ideal": [
     "b:bd",
     "b:mb",
-    "bg:bvs",
     "bg:tps",
     "i:itu",
     "m:ssu",
@@ -7413,6 +7418,7 @@
     "b:g2",
     "b:g3",
     "b:ue",
+    "bg:bvs",
     "m:cdc",
     "m:ha2",
     "m:hc",
@@ -7484,7 +7490,6 @@
    ],
    "ideal": [
     "b:g3",
-    "bg:bvs",
     "bg:tps",
     "i:itu",
     "m:r2",
@@ -7504,6 +7509,7 @@
     "b:g2",
     "b:mb",
     "b:ue",
+    "bg:bvs",
     "m:cdc",
     "m:ha2",
     "m:hc",
@@ -7814,6 +7820,7 @@
    ],
    "ideal": [
     "b:g1",
+    "bg:bvg",
     "m:r1",
     "o:none",
     "s:rc",
@@ -7968,6 +7975,7 @@
    "ideal": [
     "b:bm",
     "b:bn2",
+    "bg:bvg",
     "h:b2",
     "h:b3",
     "m:swd",
@@ -8017,7 +8025,6 @@
    ],
    "ideal": [
     "b:bn2",
-    "bg:bvg",
     "bg:bvs",
     "h:b3",
     "h:cDi",
@@ -8044,6 +8051,7 @@
     "b:bw",
     "b:g1",
     "b:mb",
+    "bg:bvg",
     "h:b2",
     "h:cG",
     "h:cP2",
@@ -8405,6 +8413,7 @@
     "h:cPa",
     "h:cS",
     "h:cSl",
+    "i:itai",
     "i:itu",
     "m:ha2",
     "m:hc",
@@ -8463,6 +8472,8 @@
     "m:ssc",
     "m:ssh",
     "m:wdl",
+    "o:ufl",
+    "s:bos",
     "s:c90",
     "s:n990s",
     "s:tim",
@@ -8843,6 +8854,7 @@
     "s:w2"
    ],
    "ideal": [
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "h:cP1",
@@ -8916,6 +8928,7 @@
    ],
    "ideal": [
     "bg:bvg",
+    "bg:bvs",
     "h:cK",
     "m:swd",
     "m:swl",
@@ -9317,7 +9330,9 @@
    "ideal": [
     "bg:bvs"
    ],
-   "fit": [],
+   "fit": [
+    "bg:tps"
+   ],
    "looks": [
     "Футболка — Uniqlo U · чёрный Регби — МЕЧ · коралловый и кремовый, тонкая чёрная полоса Штаны — Gramicci G-Pants · greige Обувь — Clarks Wallabee Lite · Maple Suede Кепка — P&Co Script Cotton 5 Panel · Brick Red сухо +16…+20 °C Коралл и кирпич на песочной замше и серо-бежевых штанах."
    ],
@@ -10067,7 +10082,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Футболка — Uniqlo U · чёрный Регби — МЕЧ · navy, кремовый и красный Штаны — Gramicci G-Pants · olive Обувь — Reebok Club C 85 Vintage · Chalk / Glen Green Кепка — Slow Sundays Cotton 5 Panel · Green сухо +16…+18 °C Тёмно-синее регби с кремовыми и красными полосами, оливковые штаны и зелёные детали Club C."
@@ -10157,6 +10174,7 @@
     "t:tm"
    ],
    "ideal": [
+    "bg:bvs",
     "m:swd",
     "m:swl"
    ],
@@ -10257,6 +10275,7 @@
    ],
    "ideal": [
     "bg:bvg",
+    "bg:bvs",
     "m:swd",
     "m:swl"
    ],
@@ -10601,7 +10620,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — Vans Classic Slip-on · чёрно-белая шашка Кепка — Dickies Williston · Tibetan Red, вельвет сухо +9…+14 °C Коричневая жилетка, серое худи, оливковые штаны и красная кепка Dickies."
@@ -10710,7 +10731,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Жилетка — Carhartt WIP Classic Vest · H Brown Футболка — Uniqlo U · чёрный Свитшот — Mango · navy Штаны — Universal Works Pleated Track · чёрный Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +11…+15 °C Карамельная жилетка на navy свитшоте, чёрные штаны и синие Palermo."
@@ -10819,7 +10842,9 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +5…+9 °C Лайнер Light Mocha поверх navy свитера, чёрные Newel, серые NYC и чёрная шапка."
@@ -11257,7 +11282,10 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:tps"
+   ],
    "fit": [],
    "looks": [
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Keen Jasper Zionic · Black / Alloy Шапка — P&Co Deck Beanie · Brick Red Шарф — Barbour tartan · olive, navy, brown, mustard сухо +5…+10 °C Жилетка на navy свитере, светлые Newel Maitland и чёрные Jasper."
@@ -11475,7 +11503,8 @@
     "t:tw"
    ],
    "ideal": [
-    "bg:bvg"
+    "bg:bvg",
+    "bg:bvs"
    ],
    "fit": [],
    "looks": [
@@ -11584,7 +11613,9 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · белый Свитшот — Carhartt WIP Nelson · Black Garment Dyed Штаны — Gramicci Winter Twill · Deep Olive Обувь — Stepney Workers Club Amiel S-Strike · Cordura Black Кепка — Dickies Williston · Tibetan Red, вельвет дождь +10…+15 °C Тёмный свитшот Nelson, оливковые штаны, SWC и красная кепка."
@@ -11691,7 +11722,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Barbour Rokig (mac) · Washed Stone & Highland Loch Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 2002R Protection Pack · Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige) Кепка — P&Co Varsity Cotton 5 Panel · Ecru & Navy дождь +10…+15 °C Жёлтый свитер под маком, чёрные штаны и серо-бежевые Shipyard."
@@ -11799,7 +11832,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:tps"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Edwin Dun Textured · красный Штаны — Muji Corduroy · Dark Brown Обувь — Blundstone 585 · Rustic Brown Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard дождь +7…+10 °C Красный свитер под Transport, вельвет Muji, тартан и коричневые Blundstone."
@@ -11888,6 +11923,7 @@
    ],
    "ideal": [
     "bg:bvg",
+    "bg:bvs",
     "m:swd",
     "m:swl"
    ],
@@ -12699,6 +12735,7 @@
     "b:be",
     "b:bn1",
     "bg:bvg",
+    "bg:bvs",
     "h:b1",
     "h:b2",
     "m:swf",
@@ -12948,6 +12985,7 @@
    "ideal": [
     "b:bn2",
     "bg:bvg",
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "m:ssm",
@@ -13118,7 +13156,6 @@
    ],
    "ideal": [
     "b:bu",
-    "bg:bvg",
     "bg:bvs",
     "h:b1",
     "m:ssm",
@@ -13132,6 +13169,7 @@
     "b:bn2",
     "b:bn3",
     "b:bw",
+    "bg:bvg",
     "h:b2",
     "h:b3",
     "h:cDi",
@@ -13260,6 +13298,7 @@
     "b:be",
     "b:bn1",
     "bg:bvg",
+    "bg:bvs",
     "h:b1",
     "h:b2",
     "m:swf",
@@ -13754,7 +13793,6 @@
    ],
    "ideal": [
     "b:bn1",
-    "bg:bvs",
     "bg:tps",
     "h:b1",
     "h:b2",
@@ -13776,6 +13814,7 @@
     "b:bn2",
     "b:bn3",
     "b:bu",
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "h:cPt",
@@ -14760,7 +14799,6 @@
    ],
    "ideal": [
     "bg:bvg",
-    "bg:bvs",
     "h:b1",
     "h:b2",
     "m:ha2",
@@ -14772,6 +14810,7 @@
     "sc:nosc"
    ],
    "fit": [
+    "bg:bvs",
     "h:b3",
     "h:cDi",
     "m:swd",
@@ -15982,7 +16021,6 @@
    ],
    "ideal": [
     "b:be",
-    "bg:bvs",
     "bg:tps",
     "i:itu",
     "m:hv",
@@ -15998,6 +16036,7 @@
     "b:bn2",
     "b:bn3",
     "b:bu",
+    "bg:bvs",
     "m:cdc",
     "m:ha2",
     "m:hc",
@@ -16117,7 +16156,6 @@
    ],
    "ideal": [
     "b:bn2",
-    "bg:bvg",
     "bg:bvs",
     "i:itu",
     "m:swd",
@@ -16135,6 +16173,7 @@
     "b:bm",
     "b:bn3",
     "b:bw",
+    "bg:bvg",
     "m:cdc",
     "m:ha1",
     "m:ssc",
@@ -16252,6 +16291,7 @@
    "ideal": [
     "b:bm",
     "b:bn1",
+    "bg:bvg",
     "h:b2",
     "m:swd",
     "m:swl",
@@ -16286,7 +16326,6 @@
    ],
    "ideal": [
     "b:be",
-    "bg:bvg",
     "bg:bvs",
     "h:b2",
     "i:itai",
@@ -16299,6 +16338,7 @@
     "b:bn2",
     "b:bn3",
     "b:bw",
+    "bg:bvg",
     "h:b3",
     "h:cDi",
     "h:cPt",
@@ -16618,6 +16658,7 @@
     "m:ssc",
     "m:ssh",
     "m:wdl",
+    "o:ufl",
     "s:tim"
    ],
    "looks": [
@@ -16774,6 +16815,7 @@
    "ideal": [
     "b:be",
     "bg:bvg",
+    "bg:bvs",
     "h:b2",
     "m:swl",
     "sc:nosc",
@@ -16979,7 +17021,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Patagonia Classic Retro-X · Natural, флис Лайнер — Taion Military Zip · пуховый лайнер под курткой Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour large block-check · brown, camel, navy, grey сухо 0…+1 °C Кремовый Retro-X поверх лайнера Taion и navy свитер. Индиго и тёмно-синие 990v3, коричневая шапка и клетчатый шарф Barbour для самых холодных дней."
@@ -17054,7 +17098,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Patagonia Classic Retro-X · Natural, флис Лайнер — Taion Military Zip · пуховый лайнер под курткой Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — Stepney Workers Club Amiel S-Strike · Cordura Black Шапка — P&Co Deck Beanie · чёрная Шарф — United Colors of Benetton · чёрный, ребристый сухо 0…+3 °C Retro-X поверх лайнера на светло-зелёном свитере. Чёрные Newel, SWC, шапка и шарф держат всё остальное тёмным."
@@ -17130,6 +17176,7 @@
    ],
    "ideal": [
     "bg:bvs",
+    "bg:tps",
     "i:itu"
    ],
    "fit": [],
@@ -17281,7 +17328,9 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +5…+9 °C Лайнер Light Mocha поверх navy свитера, чёрные Newel, серые NYC и чёрная шапка."
@@ -17357,7 +17406,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Edwin Loose Tapered · Blue Rinsed Обувь — Nike Jordan Era CMFT · Obsidian / Lucky Green / Chile Red / Pale Ivory Шапка — P&Co Deck Beanie · коричневая сухо +9…+12 °C Лайнер Light Mocha на жёлтом свитере, индиго и тёмно-синие Jordan Era. Коричневая шапка поддерживает тёплый верх."
@@ -17735,7 +17786,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · чёрная сухо +9…+12 °C Коричневая жилетка на сером худи, оливковые штаны и тёмно-синие 990v3."
@@ -17812,7 +17865,8 @@
     "t:tm"
    ],
    "ideal": [
-    "bg:bvg"
+    "bg:bvg",
+    "bg:bvs"
    ],
    "fit": [],
    "looks": [
@@ -17968,7 +18022,9 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:tps"
+   ],
    "fit": [],
    "looks": [
     "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка."
@@ -18198,7 +18254,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Gramicci Winter Twill · Deep Olive Обувь — Stepney Workers Club Amiel S-Strike · Cordura Black Шапка — P&Co Deck Beanie · коричневая дождь +3…+10 °C Оливково-хаки Chore на светло-зелёном свитере, оливковые штаны, SWC и коричневая шапка."
