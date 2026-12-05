@@ -68,6 +68,10 @@ export const ITEM_COLORS = {
   cDi: ['#8E2E2B', '#F3F3F0'],
   cPt: ['#8C6C4B', '#C9A57A', '#1E1A17', '#EDE3CF'],
   cSl: ['#7F8A5C', '#E9E0C8'],
+  /* Сумки: корпус и стропа; у Topologie мох, шалфейный шнур и красно-оранжевый бегунок */
+  bvg: ['#66733F', {hex: '#7E7868', share: 25}],
+  bvs: ['#A89663', {hex: '#7E7868', share: 25}],
+  tps: ['#8C8E7A', {hex: '#9DAB95', share: 30}, {hex: '#D2451F', share: 10}],
   sc1: ['#5A5B3A', '#26324D', '#6B4B3A', '#C9A13A'],
   sc2: ['#A98B63', '#6B4B3A', '#26324D', '#9C9EA0', '#E9E0C8'],
 };

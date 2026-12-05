@@ -1,7 +1,7 @@
 /**
  * Что доступно и что подсвечивать при текущем выборе. Чистые функции от модели и состояния.
  *
- * Состояние: { selection, weather, band }, где selection — { o, i, t, m, b, s, h, sc } с id или null,
+ * Состояние: { selection, weather, band }, где selection — { o, i, t, m, b, s, h, sc, bg } с id или null,
  * weather — 'any' | 'dry' | 'rain', band — маска выбранной полосы температур.
  */
 import {SLOTS} from './config.js';
@@ -119,6 +119,10 @@ export function computeAvailability(model, state) {
       available.sc.add(item.id);
     }
   });
+  /* Сумка не зависит от температуры и погоды: доступна, если есть хоть одно сочетание */
+  if (count) {
+    [model.noBag, ...model.bags].forEach((item) => available.bg.add(item.id));
+  }
   if (model.scarves.some((item) => available.sc.has(item.id))) {
     available.sc.add(model.noScarf.id); /* если ни один шарф не подходит, весь раздел недоступен */
   }
@@ -204,6 +208,8 @@ export function cardStates(model, state, availability) {
     ...model.headwear,
     model.noScarf,
     ...model.scarves,
+    model.noBag,
+    ...model.bags,
   ];
   /*
    * Золото — лучший вариант в группе: вещи из подходящих готовых образов, а если таких нет,

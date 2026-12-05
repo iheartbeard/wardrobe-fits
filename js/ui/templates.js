@@ -94,7 +94,7 @@ export function sectionsMarkup(model) {
     `<section class="sec"><h2>Средний слой</h2><p class="hint hint--tight">Футболка и слой поверх неё выбираются отдельно, в каждой группе можно выбрать одну вещь.</p>${groupsMarkup(tees)}${groupsMarkup(others)}</section>`,
     `<section class="sec"><h2>Низ</h2>${cardsGroup(model.bottoms)}</section>`,
     `<section class="sec"><h2>Обувь</h2>${groupsMarkup(model.shoes)}</section>`,
-    `<section class="sec"><h2>Аксессуары</h2>${groupsMarkup(model.headwear)}${cardsGroup([model.noScarf, ...model.scarves], `Шарфы (${model.season.scarfRange})`)}</section>`,
+    `<section class="sec"><h2>Аксессуары</h2>${groupsMarkup(model.headwear)}${cardsGroup([model.noScarf, ...model.scarves], `Шарфы (${model.season.scarfRange})`)}${model.bags.length ? cardsGroup([model.noBag, ...model.bags], 'Сумки через плечо') : ''}</section>`,
   ].join('');
 }
 

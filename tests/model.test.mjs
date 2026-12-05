@@ -28,6 +28,7 @@ for (const key of Object.keys(SEASONS)) {
     const total = [
       model.noJacket,
       model.noScarf,
+      model.noBag,
       ...model.outer,
       ...model.insulation,
       ...model.layers,
@@ -35,6 +36,7 @@ for (const key of Object.keys(SEASONS)) {
       ...model.shoes,
       ...model.headwear,
       ...model.scarves,
+      ...model.bags,
     ];
     assert.equal(ids.length, total.length);
     for (const look of model.looks) {
@@ -147,4 +149,30 @@ test('золото — лучшие по цвету в группе, если г
     'есть и просто подходящие',
   );
   assert.ok(!bottoms.some((value) => value.ideal && value.fit));
+});
+
+test('сумки доступны при любой температуре и подбираются к образам по цвету', () => {
+  for (const key of Object.keys(SEASONS)) {
+    const model = buildModel(key);
+    assert.equal(model.bags.length, 3);
+    const state = stateOf(model, {band: model.scale.mask(model.scale.min, model.scale.min)});
+    const {available} = computeAvailability(model, state);
+    model.bags.forEach((bag) => assert.ok(available.bg.has(bag.id), `${key}: ${bag.id} недоступна`));
+  }
+  const model = buildModel('autumn');
+  const state = stateOf(model);
+  const {hits} = computeAvailability(model, state);
+  let seed = 7;
+  const rng = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const picks = pickFive(model, state, hits, rng);
+  assert.ok(picks.length);
+  picks.forEach((pick) => assert.ok(pick.slots.bg, 'у образа есть решение по сумке'));
+  assert.ok(
+    picks.some((pick) => pick.parts.some((item) => item.slot === 'bg')),
+    'хотя бы к одному образу подобрана сумка',
+  );
+
+  const withBag = stateOf(model, {selection: {...emptySelection(), bg: 'tps'}});
+  const chosen = pickFive(model, withBag, computeAvailability(model, withBag).hits, rng);
+  chosen.forEach((pick) => assert.equal(pick.slots.bg, 'tps'));
 });

@@ -62,6 +62,9 @@ function describeType(item, group) {
   if (item.slot === 'h') {
     return group === 'Кепки' ? 'Кепка' : 'Шапка';
   }
+  if (item.slot === 'bg') {
+    return 'Сумка';
+  }
   return 'Шарф';
 }
 
@@ -166,6 +169,16 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
     mask: scale.all,
   };
 
+  const noBag = {
+    id: 'nobg',
+    slot: 'bg',
+    type: 'Сумка',
+    isNone: true,
+    name: 'Без сумки',
+    colorName: 'пропустить сумку',
+    hex: null,
+  };
+
   const outer = withSlot(data.outer, 'o');
   const insulation = withSlot(data.insulation || [], 'i');
   const layers = data.layers.map((layer) => {
@@ -185,18 +198,29 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
   }));
   const headwear = withSlot(data.headwear, 'h').map((item) => ({...item, mask: scale.mask(...item.range)}));
   const scarves = withSlot(data.scarves, 'sc').map((item) => ({...item, mask: scale.mask(...item.range)}));
+  const bags = withSlot(data.bags || [], 'bg');
 
   const byId = {};
-  [...outer, ...insulation, ...layers, ...bottoms, ...shoes, ...headwear, ...scarves, noJacket, noScarf].forEach(
-    (item) => {
-      byId[item.id] = item;
-      const colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
-      item.colors = colors.map((color) => (typeof color === 'string' ? color : color.hex));
-      if (colors.some((color) => typeof color !== 'string')) {
-        item.colorShares = colors.map((color) => (typeof color === 'string' ? null : color.share));
-      }
-    },
-  );
+  [
+    ...outer,
+    ...insulation,
+    ...layers,
+    ...bottoms,
+    ...shoes,
+    ...headwear,
+    ...scarves,
+    ...bags,
+    noJacket,
+    noScarf,
+    noBag,
+  ].forEach((item) => {
+    byId[item.id] = item;
+    const colors = ITEM_COLORS[item.id] || (item.hex ? [item.hex] : []);
+    item.colors = colors.map((color) => (typeof color === 'string' ? color : color.hex));
+    if (colors.some((color) => typeof color !== 'string')) {
+      item.colorShares = colors.map((color) => (typeof color === 'string' ? null : color.share));
+    }
+  });
 
   const model = {
     key: seasonKey,
@@ -204,6 +228,7 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
     scale,
     noJacket,
     noScarf,
+    noBag,
     outer,
     insulation,
     layers,
@@ -211,6 +236,7 @@ export function buildModel(seasonKey, season = SEASONS[seasonKey]) {
     shoes,
     headwear,
     scarves,
+    bags,
     tees: layers.filter((layer) => layer.kind === 'tee'),
     byId,
     outfits: [],

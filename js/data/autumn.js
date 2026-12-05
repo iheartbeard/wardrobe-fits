@@ -747,7 +747,19 @@ const scarves = [
   {id: 'sc3', name: 'United Colors of Benetton', colorName: 'чёрный, ребристый', hex: '#1E1E1E', range: [5, 10]},
 ];
 
+/* Сумки через плечо. Подходят к любой погоде и температуре, влияют только на сочетание цветов */
+const bags = [
+  {id: 'bvg', name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Ranger Green', hex: '#66733F'},
+  {id: 'bvs', name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Safari', hex: '#A89663'},
+  {
+    id: 'tps',
+    name: 'Topologie Phone Sacoche 90 + 6.0mm Rope',
+    colorName: 'Moss / Papery, ремешок Sage Reflective',
+    hex: '#8C8E7A',
+  },
+];
+
 /** Каждый вызов возвращает свежую копию, чтобы сезоны могли менять данные независимо. */
 export function autumnData() {
-  return structuredClone({outer, insulation, layers, bottoms, shoes, headwear, scarves});
+  return structuredClone({outer, insulation, layers, bottoms, shoes, headwear, scarves, bags});
 }

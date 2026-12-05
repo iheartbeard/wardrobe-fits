@@ -1,5 +1,5 @@
 /** Слоты образа. Ключи короткие, потому что используются в data-атрибутах карточек. */
-export const SLOTS = ['o', 'i', 't', 'm', 'b', 's', 'h', 'sc'];
+export const SLOTS = ['o', 'i', 't', 'm', 'b', 's', 'h', 'sc', 'bg'];
 
 /** Фильтр погоды: ключ и подпись. */
 export const WEATHER_FILTERS = [

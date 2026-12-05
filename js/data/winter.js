@@ -174,5 +174,5 @@ export function winterData() {
     scarf.range = [0, 10];
   });
 
-  return {outer, insulation: autumn.insulation, layers, bottoms, shoes, headwear, scarves};
+  return {outer, insulation: autumn.insulation, layers, bottoms, shoes, headwear, scarves, bags: autumn.bags};
 }

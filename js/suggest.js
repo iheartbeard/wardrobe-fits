@@ -17,6 +17,46 @@ const sample = (list, rng) => list[Math.floor(rng() * list.length)];
 const popcount = (model, mask) => model.scale.temps(mask).length;
 
 /**
+ * Сумка к образу: выбранная, иначе лучшая по цвету из тех, что не ухудшают сочетание.
+ * @returns {object|null}
+ */
+export function pickBag(model, selection, parts) {
+  if (selection.bg) {
+    const chosen = model.byId[selection.bg];
+    return chosen.isNone ? null : chosen;
+  }
+  const base = evaluateColors(parts);
+  if (!base) {
+    return null;
+  }
+  let best = null;
+  let bestScore = base.score;
+  model.bags.forEach((bag) => {
+    const evaluation = evaluateColors([...parts, bag]);
+    if (evaluation && evaluation.score >= bestScore) {
+      bestScore = evaluation.score;
+      best = bag;
+    }
+  });
+  return best;
+}
+
+/** Добавляет сумку к кандидату; null, если выбранная сумка ломает сочетание цветов. */
+function withBag(model, selection, candidate) {
+  const bag = pickBag(model, selection, candidate.parts);
+  if (!bag) {
+    candidate.slots.bg = selection.bg || 'nobg';
+    return candidate;
+  }
+  const parts = [...candidate.parts, bag];
+  const evaluation = evaluateColors(parts);
+  if (!evaluation) {
+    return null;
+  }
+  return {...candidate, parts, evaluation, slots: {...candidate.slots, bg: bag.id}};
+}
+
+/**
  * Случайная сборка поверх подходящей комбинации: головной убор, шарф и футболка под слой.
  * @returns {{parts: object[], mask: number, outfit: object, head: object, scarf: object|null, tee: object|null} | null}
  */
@@ -75,12 +115,11 @@ function fiveCandidates(model, state, hits, rng) {
     });
     const parts = pairs.map(([, id]) => model.byId[id]).filter((item) => item && !item.isNone);
     const evaluation = evaluateColors(parts);
-    if (evaluation) {
+    const ready = evaluation && withBag(model, state.selection, {slots, parts, evaluation});
+    if (ready) {
       push({
-        slots,
-        parts,
+        ...ready,
         mask,
-        evaluation,
         fromLook: true,
         dry: look.weather === 'dry',
         rain: look.weather === 'rain',
@@ -109,11 +148,13 @@ function fiveCandidates(model, state, hits, rng) {
       h: candidate.head.id,
       sc: candidate.scarf ? candidate.scarf.id : 'nosc',
     };
+    const ready = withBag(model, state.selection, {slots, parts: candidate.parts, evaluation});
+    if (!ready) {
+      continue;
+    }
     push({
-      slots,
-      parts: candidate.parts,
+      ...ready,
       mask: candidate.mask,
-      evaluation,
       fromLook: false,
       dry: state.weather !== 'rain' && !!(outfit.dry & candidate.mask),
       rain: state.weather !== 'dry' && !!(outfit.rain & candidate.mask),
@@ -208,10 +249,14 @@ export function pickRandom(model, state, hits, rng = Math.random) {
     if (!evaluation || doubleCord(candidate.parts)) {
       continue;
     }
-    if (pool.length < RANDOM_POOL_LIMIT) {
-      pool.push({parts: candidate.parts, mask: candidate.mask, evaluation});
+    const ready = withBag(model, state.selection, {slots: {}, parts: candidate.parts, evaluation});
+    if (!ready) {
+      continue;
     }
-    bestScore = Math.max(bestScore, evaluation.score);
+    if (pool.length < RANDOM_POOL_LIMIT) {
+      pool.push({parts: ready.parts, mask: candidate.mask, evaluation: ready.evaluation});
+    }
+    bestScore = Math.max(bestScore, ready.evaluation.score);
   }
   pool = pool.filter((c) => c.evaluation.score >= bestScore - 1);
   return pool.length ? sample(pool, rng) : null;
