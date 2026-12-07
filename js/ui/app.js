@@ -60,7 +60,33 @@ export function createApp(doc) {
       tomorrow: null,
     },
     hits: [],
+    /* Прогноз получен (из кэша или свежий): тогда по умолчанию выбрана полоса «Сейчас» */
+    hasWeather: false,
+    /* Полосу выбрали вручную: прогноз её больше не переключает */
+    bandChosen: false,
   };
+
+  /** Полоса по умолчанию: «Сейчас», когда известна погода и она в пределах сезона, иначе весь диапазон. */
+  function defaultBandKey() {
+    const now = state.bands.find((b) => b.key === 'now');
+    return state.hasWeather && now && now.mask ? 'now' : 'all';
+  }
+
+  function applyDefaultBand() {
+    state.bandChosen = false;
+    state.bandKey = defaultBandKey();
+    state.band = state.bands.find((b) => b.key === state.bandKey).mask;
+    state.weather = 'any';
+    syncWeatherFilter();
+  }
+
+  /** Полоса и фильтр погоды такие же, как по умолчанию. */
+  function isDefaultBand() {
+    if (defaultBandKey() === 'now') {
+      return state.bandKey === 'now' && state.weather === (state.forecast.now.rain ? 'rain' : 'dry');
+    }
+    return state.bandKey === 'all' && state.weather === 'any';
+  }
 
   /* Полосы температур: весь диапазон, полосы сезона и полосы погоды («Сейчас», «Сегодня до 23:00», «Завтра») */
   function buildBands() {
@@ -163,7 +189,7 @@ export function createApp(doc) {
     $('count').textContent = `Сочетаний: ${availability.count.toLocaleString('ru-RU')}`;
     const chips = SLOTS.filter((slot) => selection[slot]).map((slot) => chipMarkup(model.byId[selection[slot]]));
     $('chips').innerHTML = chips.join('') || '<span class="note">Ничего не выбрано. Нажми на любую карточку.</span>';
-    $('reset').disabled = !SLOTS.some((slot) => selection[slot]) && state.bandKey === 'all' && state.weather === 'any';
+    $('reset').disabled = !SLOTS.some((slot) => selection[slot]) && isDefaultBand();
     renderLooks();
     $('rndout').innerHTML = '';
     $('fiveout').innerHTML = '';
@@ -183,9 +209,8 @@ export function createApp(doc) {
     state.model = buildModel(key);
     state.selection = emptySelection();
     state.bandKey = 'all';
-    state.band = state.model.scale.all;
-    state.weather = 'any';
     buildBands();
+    applyDefaultBand();
     doc.body.dataset.season = key;
     doc.title = 'Гардероб';
     $('h1').textContent = state.model.season.title;
@@ -213,6 +238,7 @@ export function createApp(doc) {
   }
 
   function onBandClick(button) {
+    state.bandChosen = true;
     state.bandKey = button.dataset.band;
     state.band = state.bands.find((b) => b.key === state.bandKey).mask;
     syncWeatherFilter();
@@ -266,9 +292,7 @@ export function createApp(doc) {
 
   $('reset').addEventListener('click', () => {
     resetSelection();
-    state.bandKey = 'all';
-    state.band = state.model.scale.all;
-    state.weather = 'any';
+    applyDefaultBand();
     render();
   });
 
@@ -307,7 +331,12 @@ export function createApp(doc) {
       state.forecast.today = day(weather.today);
       state.forecast.tomorrow = day(weather.tomorrow);
       updateWeatherBands();
-      if (['now', 'today', 'tomorrow'].includes(state.bandKey)) {
+      const first = !state.hasWeather;
+      state.hasWeather = true;
+      /* Первый прогноз переключает на «Сейчас», если полосу ещё не выбирали вручную и ничего не выбрано */
+      if (first && !state.bandChosen && state.bandKey === 'all' && !SLOTS.some((slot) => state.selection[slot])) {
+        applyDefaultBand();
+      } else if (['now', 'today', 'tomorrow'].includes(state.bandKey)) {
         syncWeatherFilter();
         resetSelection();
       }
