@@ -470,7 +470,7 @@ const bottoms = [
     hex: '#34507A',
     range: [5, 15],
   },
-  {id: 'be', name: 'Edwin Loose Tapered', colorName: 'Blue Rinsed', hex: '#2C4166', range: [5, 15]},
+  {id: 'be', name: 'Edwin Loose Tapered', colorName: 'Blue Rinsed, тёмный индиго', hex: '#1F2A44', range: [5, 15]},
   {
     id: 'bd',
     name: 'Carhartt WIP Double Knee',
