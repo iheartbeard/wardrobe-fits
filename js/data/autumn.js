@@ -466,8 +466,8 @@ const bottoms = [
   {
     id: 'bel',
     name: 'Edwin Loose Fit',
-    colorName: 'Blue - mid used, средне-тёмный потёртый',
-    hex: '#34507A',
+    colorName: 'Blue - mid used, насыщенный средний синий стоунвош',
+    hex: '#2F4E86',
     range: [5, 15],
   },
   {id: 'be', name: 'Edwin Loose Tapered', colorName: 'Blue Rinsed, тёмный индиго', hex: '#1F2A44', range: [5, 15]},
