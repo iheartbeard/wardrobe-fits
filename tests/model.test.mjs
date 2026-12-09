@@ -184,7 +184,7 @@ test('бегунок Topologie перекликается с красной ке
   assert.ok(bagEcho([bag, model.byId.cDi]));
   assert.ok(bagEcho([bag, model.byId.cP1]));
   assert.ok(!bagEcho([bag, model.byId.cK]));
-  const look = [model.byId.cP1, model.byId.bn3];
+  const look = [model.byId.cP1, model.byId.bel];
   assert.ok(evaluateColors([...look, bag]).reasons.includes('цвет сумки перекликается с образом'));
   assert.ok(!evaluateColors([...look, model.byId.bvg]).reasons.includes('цвет сумки перекликается с образом'));
 });
