@@ -142,6 +142,15 @@ export function winterData() {
       rain: [0, 15],
     },
     {
+      id: 'kpd',
+      group: 'Круглый год',
+      name: 'Kleman Padror',
+      colorName: 'Noir, гладкая чёрная кожа, чёрная подошва',
+      hex: '#1C1C1C',
+      dry: [0, 15],
+      rain: [0, 15],
+    },
+    {
       id: 'bl5',
       group: 'Дождь и сухо',
       name: 'Blundstone 585',

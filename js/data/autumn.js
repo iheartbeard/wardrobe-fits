@@ -687,6 +687,15 @@ const shoes = [
     dry: [5, 22],
     rain: [5, 22],
   },
+  {
+    id: 'kpd',
+    group: 'Круглый год',
+    name: 'Kleman Padror',
+    colorName: 'Noir, гладкая чёрная кожа, чёрная подошва',
+    hex: '#1C1C1C',
+    dry: [5, 22],
+    rain: [5, 22],
+  },
 ];
 
 /* Шапки и кепки. range: допустимые температуры */
