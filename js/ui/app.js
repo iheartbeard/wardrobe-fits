@@ -287,8 +287,41 @@ export function createApp(doc) {
     const look = target.closest('.look[data-look]');
     if (look) {
       onLookClick(look);
+      return;
+    }
+    const chip = target.closest('.chip[data-goto]');
+    if (chip) {
+      scrollToItem(chip.dataset.goto);
     }
   });
+
+  /** Высота закреплённой панели (на телефоне закреплена сводка, на широком экране вся панель). */
+  function stickyOffset() {
+    const sticky = [doc.querySelector('.bar'), doc.querySelector('.sum')].find(
+      (el) => el && getComputedStyle(el).position === 'sticky',
+    );
+    return sticky ? sticky.getBoundingClientRect().height : 0;
+  }
+
+  /** Подскролл к группе с карточкой вещи и короткая подсветка самой карточки. */
+  function scrollToItem(id) {
+    const card = doc.querySelector(`.card[data-id="${CSS.escape(id)}"]`);
+    if (!card) {
+      return;
+    }
+    /* Группа с подзаголовком, иначе весь раздел, чтобы был виден его заголовок */
+    const grp = card.closest('.grp');
+    const sec = card.closest('.sec');
+    const group = (grp && grp.querySelector('h3') ? grp : sec && sec.querySelector('h2')) || card;
+    const view = doc.defaultView;
+    const reduce = view.matchMedia && view.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const top = group.getBoundingClientRect().top + view.scrollY - stickyOffset() - 12;
+    view.scrollTo({top: Math.max(0, top), behavior: reduce ? 'auto' : 'smooth'});
+    card.classList.remove('flash');
+    void card.offsetWidth;
+    card.classList.add('flash');
+    setTimeout(() => card.classList.remove('flash'), 1600);
+  }
 
   $('reset').addEventListener('click', () => {
     resetSelection();

@@ -255,10 +255,39 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  font: inherit;
   font-size: 12px;
+  color: inherit;
   background: var(--sel);
+  border: 0;
   border-radius: 999px;
   padding: 3px 10px 3px 4px;
+  cursor: pointer;
+}
+.chip:hover {
+  filter: brightness(0.96);
+}
+.chip:focus-visible {
+  outline: 2px solid var(--accent, currentColor);
+  outline-offset: 2px;
+}
+/* Карточка, к которой подскроллили по тапу на выбранную вещь */
+.card.flash {
+  animation: card-flash 1.5s ease-out;
+}
+@keyframes card-flash {
+  0%,
+  35% {
+    box-shadow: 0 0 0 3px var(--accent, #3d5a45);
+  }
+  100% {
+    box-shadow: 0 0 0 3px transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.flash {
+    animation: none;
+  }
 }
 main {
   padding-block: 8px 8px;

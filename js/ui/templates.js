@@ -52,7 +52,7 @@ const swatchAttr = (item) => {
 export const dotMarkup = (item) => `<span class="dot${item.hex ? '' : ' nc'}"${swatchAttr(item)}></span>`;
 
 export const chipMarkup = (item) =>
-  `<span class="chip"><i class="cd${item.hex ? '' : ' nc'}"${swatchAttr(item)}></i>${esc(item.name)}</span>`;
+  `<button type="button" class="chip" data-goto="${esc(item.id)}" title="Показать в списке"><i class="cd${item.hex ? '' : ' nc'}"${swatchAttr(item)}></i>${esc(item.name)}</button>`;
 
 export function cardMarkup(item) {
   return (
