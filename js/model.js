@@ -37,7 +37,10 @@ export function layerMask(scale, jacket, layer, ins = null) {
   }
   const shift = layer.shift || 0;
   const [insLow, insHigh] = ins ? ins.shift : [0, 0];
-  return scale.mask(range[0] + shift + insLow, range[1] + shift + insHigh);
+  /* floor: ниже этой температуры куртку не носят, даже с самым тёплым слоем */
+  const low = Math.max(range[0] + shift + insLow, jacket.floor ?? -Infinity);
+  const high = range[1] + shift + insHigh;
+  return low > high ? 0 : scale.mask(low, high);
 }
 
 /** Не годится под дождь: сама куртка или утепление, которое под этой курткой намокнет. */
