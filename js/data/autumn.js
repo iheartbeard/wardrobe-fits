@@ -455,8 +455,7 @@ const layers = [
     kind: 'os',
     group: 'Овершоты',
     name: 'Шерстяной Barbour Woodlane',
-    colorName:
-      'Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить; 54% полиэстер, 25% акрил, 21% шерсть, начёс',
+    colorName: 'Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить',
     hex: '#22293A',
     outer: [14, 18],
     shift: -1,
