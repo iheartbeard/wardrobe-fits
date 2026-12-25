@@ -85,9 +85,14 @@ const cardsGroup = (items, title = '') =>
 
 export function sectionsMarkup(model) {
   const tees = model.layers.filter((layer) => layer.kind === 'tee');
-  const others = model.layers.filter((layer) => layer.kind !== 'tee');
+  /* Верхние вещи, которые показываются среди слоёв (овершот поверх свитера), а не в куртках */
+  const jackets = model.outer.filter((item) => !item.showWithLayers);
+  const others = [
+    ...model.layers.filter((layer) => layer.kind !== 'tee'),
+    ...model.outer.filter((item) => item.showWithLayers),
+  ];
   return [
-    `<section class="sec"><h2>Верхняя одежда</h2>${cardsGroup([model.noJacket])}${groupsMarkup(model.outer)}</section>`,
+    `<section class="sec"><h2>Верхняя одежда</h2>${cardsGroup([model.noJacket])}${groupsMarkup(jackets)}</section>`,
     model.insulation.length
       ? `<section class="sec"><h2>Утепление под куртку</h2><p class="hint hint--tight">Лайнер или пуховый жилет между курткой и средним слоем. Не обязательно; худи с ним не сочетается.</p>${groupsMarkup(model.insulation)}</section>`
       : '',

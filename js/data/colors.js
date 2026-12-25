@@ -17,6 +17,7 @@ export const ITEM_COLORS = {
   tra: ['#262B22', '#4A2B22'],
   for: ['#6F6A48', '#4E5636'],
   urs: ['#5A2529', '#3E2A20'],
+  urso: ['#5A2529', '#3E2A20'],
   chd: ['#7C7857'],
   det: ['#8B5E3C', '#5A3E2C'],
   det2: ['#4A5F78', '#1E1E1E'],

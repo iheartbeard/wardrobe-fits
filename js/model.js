@@ -47,6 +47,9 @@ export function layerMask(scale, jacket, layer, ins = null) {
 export const rainBlocked = (jacket, ins) => !!jacket.noRain || !!(ins && ins.noRain && !jacket.waterproof);
 
 function describeType(item, group) {
+  if (item.slot === 'o' && item.showWithLayers) {
+    return 'Овершот';
+  }
   if (item.slot === 'o') {
     return group === 'Жилетки' ? 'Жилетка' : 'Куртка';
   }

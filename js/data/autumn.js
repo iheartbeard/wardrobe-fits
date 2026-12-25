@@ -51,6 +51,21 @@ const outer = [
       os: [11, 15],
     },
   },
+  /*
+   * Тот же Barbour Ursula, но как верхний слой поверх свитера или свитшота (без худи и без куртки).
+   * Карточка показывается в «Овершотах» рядом с обычной Ursula. Нижняя граница +8 даже с самым тёплым слоем.
+   */
+  {
+    id: 'urso',
+    group: 'Овершоты',
+    showWithLayers: true,
+    name: 'Канвасный Barbour Ursula',
+    colorName: 'Chestnut, поверх свитера или свитшота',
+    hex: '#5A2529',
+    cord: true,
+    floor: 8,
+    wear: {ss: [9, 14], sw: [8, 13]},
+  },
   {
     id: 'ma1',
     group: 'Куртки',
@@ -452,7 +467,7 @@ const layers = [
     kind: 'os',
     group: 'Овершоты',
     name: 'Канвасный Barbour Ursula',
-    colorName: 'Chestnut, бордовый канвас, тёмно-коричневый вельветовый воротник',
+    colorName: 'Chestnut, на футболку или под куртку',
     hex: '#5A2529',
     outer: [12, 15],
     shift: 0,
