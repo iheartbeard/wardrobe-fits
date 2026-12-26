@@ -188,3 +188,14 @@ test('бегунок Topologie перекликается с красной ке
   assert.ok(evaluateColors([...look, bag]).reasons.includes('цвет сумки перекликается с образом'));
   assert.ok(!evaluateColors([...look, model.byId.bvg]).reasons.includes('цвет сумки перекликается с образом'));
 });
+
+test('если ни одна кепка не улучшает сочетание, золотом подсвечиваются лучшие из не ухудшающих', () => {
+  const model = buildModel('autumn');
+  const state = stateOf(model, {selection: {...emptySelection(), o: 'urso', m: 'ssn', b: 'be'}});
+  const states = cardStates(model, state, computeAvailability(model, state));
+  const caps = model.headwear.map((item) => states.get(`h:${item.id}`));
+  assert.ok(
+    caps.some((st) => st.ideal),
+    'хотя бы одна кепка подсвечена',
+  );
+});

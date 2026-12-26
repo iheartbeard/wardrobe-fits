@@ -956,6 +956,9 @@
    ],
    "ideal": [
     "b:mb",
+    "bg:bvg",
+    "bg:bvs",
+    "bg:tps",
     "h:cPa",
     "s:n990t",
     "t:tw"
@@ -1041,6 +1044,9 @@
     "sc:sc3"
    ],
    "ideal": [
+    "bg:bvg",
+    "bg:bvs",
+    "bg:tps",
     "h:cP1",
     "h:cS",
     "s:kj2",
@@ -8152,7 +8158,10 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Футболка — Uniqlo AIRism · серый Регби — Uniqlo · тёмно-зелёный и navy, кремовые полоски Штаны — Uniqlo Easy Pants · серый Обувь — Nike P-6000 · Flat Pewter Кепка — Patagonia Graphic Maclure · Pumice сухо +16…+20 °C Тёмно-зелёное и синее регби в полоску, серые штаны, серые P-6000 и кремовая кепка Patagonia."
@@ -8380,7 +8389,10 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Футболка — Uniqlo U · чёрный Худи — Camber USA · Ash Gray Штаны — Gramicci G-Pants · black Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +13…+17 °C Серое худи и чёрные штаны. Синий Palermo даёт единственный яркий акцент."
@@ -9454,6 +9466,9 @@
    ],
    "ideal": [
     "b:be",
+    "bg:bvg",
+    "bg:bvs",
+    "bg:tps",
     "h:b3",
     "m:hv",
     "s:n990n",
@@ -9499,6 +9514,9 @@
     "b:be",
     "b:bn1",
     "b:bw",
+    "bg:bvg",
+    "bg:bvs",
+    "bg:tps",
     "h:b1",
     "h:b2",
     "i:itu",
@@ -14269,7 +14287,10 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Patagonia Classic Retro-X · Natural, флис Футболка — Uniqlo U · чёрный Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — Saucony Cross 90 · кремовый Шапка — P&Co Deck Beanie · чёрная сухо 0…+7 °C Кремовый флис на светло-зелёном свитере, чёрные Newel и кремовые Cross 90. Мягкая светлая палитра с чёрной шапкой."
@@ -14506,7 +14527,10 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:tps"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Edwin Dun Textured · красный Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — Stepney Workers Club Amiel S-Strike · Cordura Black Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +3…+10 °C Оливково-хаки Chore на красном свитере, чёрные Newel и SWC. Коричневая шапка и тартановый шарф Barbour."
@@ -14584,7 +14608,10 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg",
+    "bg:tps"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Alpha Industries MA-1 Heritage · Vintage Green Футболка — Uniqlo U · белый Худи — Velour Garments 450 GSM · Jet Black Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · Brick Red сухо +5…+11 °C Зелёный бомбер MA-1 на чёрном худи, индиго и тёмно-синие 990v3. Кирпичная шапка в пару к зелёному."
@@ -14739,7 +14766,9 @@
     "t:tm",
     "t:tw"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvg"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport на жёлтом свитере, вельвет Muji, серые NYC, коричневая шапка и тартан."
@@ -15448,6 +15477,8 @@
     "t:tm"
    ],
    "ideal": [
+    "bg:bvg",
+    "bg:bvs",
     "m:swd",
     "m:swl"
    ],
@@ -15610,7 +15641,9 @@
     "t:tg2",
     "t:tm"
    ],
-   "ideal": [],
+   "ideal": [
+    "bg:bvs"
+   ],
    "fit": [],
    "looks": [
     "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Жилет под курткой — Taion x Universal Works Reversible Down Vest · пуховый жилет под курткой, цветной стороной наружу Футболка — Uniqlo U · белый Свитер — Edwin Dun Textured · красный Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Шапка — P&Co Deck Beanie · чёрная дождь +2…+8 °C Transport поверх жилета Taion x UW, красный свитер и тёмный индиго. Чёрная шапка и Padror обрамляют красный акцент."

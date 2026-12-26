@@ -167,6 +167,9 @@ export function selectedParts(model, selection) {
     .filter((item) => !item.isNone);
 }
 
+/** Группы аксессуаров: кепки и шапки, шарфы, сумки */
+const ACCESSORY_SLOTS = ['h', 'sc', 'bg'];
+
 /**
  * Состояние каждой карточки: недоступна, «идеально» (есть в готовом образе), «подходит по цвету».
  * «Без верхней одежды» сама по себе цвета не несёт, подсветка начинается, когда выбрано что-то ещё.
@@ -222,22 +225,34 @@ export function cardStates(model, state, availability) {
     const disabled = !chosen && (selection[slot] !== null || !availability.available[slot].has(item.id) || !evaluation);
     const open = highlights(slot) && !chosen && !disabled;
     const fromLook = open && ideal[slot].has(item.id);
-    const improves = open && !!evaluation && !doubleCord([...parts, item]) && evaluation.score - baseScore >= 1;
-    return {item, slot, chosen, disabled, fromLook, improves, score: evaluation ? evaluation.score : -Infinity};
+    const clean = open && !!evaluation && !doubleCord([...parts, item]);
+    const improves = clean && evaluation.score - baseScore >= 1;
+    /* Аксессуар, который не ухудшает сочетание: запасной кандидат в лучшие, если улучшающих нет */
+    const keeps = clean && !item.isNone && ACCESSORY_SLOTS.includes(slot) && evaluation.score >= baseScore;
+    return {item, slot, chosen, disabled, fromLook, improves, keeps, score: evaluation ? evaluation.score : -Infinity};
   });
   const best = {};
   for (const row of rows) {
-    const current = best[row.slot] || {look: false, score: -Infinity};
+    const current = best[row.slot] || {look: false, score: -Infinity, keepScore: -Infinity};
     if (row.fromLook) {
       current.look = true;
     } else if (row.improves) {
       current.score = Math.max(current.score, row.score);
     }
+    if (row.keeps) {
+      current.keepScore = Math.max(current.keepScore, row.score);
+    }
     best[row.slot] = current;
   }
   for (const row of rows) {
     const slotBest = best[row.slot];
-    const isIdeal = slotBest.look ? row.fromLook : row.improves && row.score === slotBest.score;
+    /* Если в группе аксессуаров нет ни образа, ни улучшающих, золото у лучших из не ухудшающих */
+    const fallback = !slotBest.look && slotBest.score === -Infinity;
+    const isIdeal = slotBest.look
+      ? row.fromLook
+      : fallback
+        ? row.keeps && row.score === slotBest.keepScore
+        : row.improves && row.score === slotBest.score;
     const isFit = !isIdeal && row.improves;
     states.set(`${row.slot}:${row.item.id}`, {chosen: row.chosen, disabled: row.disabled, ideal: isIdeal, fit: isFit});
   }
