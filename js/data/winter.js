@@ -107,6 +107,14 @@ export function winterData() {
       dry: [0, 15],
     },
     {
+      id: 'n992b',
+      group: WINTER_SHOES,
+      name: 'New Balance 992',
+      colorName: 'Black / Turtledove, U992LB, чёрная замша, светлая сетка, navy вставки',
+      hex: '#1E1E20',
+      dry: [0, 15],
+    },
+    {
       id: 'swc',
       group: WINTER_SHOES,
       name: 'Stepney Workers Club Amiel S-Strike',

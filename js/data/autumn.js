@@ -605,6 +605,14 @@ const shoes = [
     dry: [5, 18],
   },
   {
+    id: 'n992b',
+    group: 'Холодная осень (+5…+18)',
+    name: 'New Balance 992',
+    colorName: 'Black / Turtledove, U992LB, чёрная замша, светлая сетка, navy вставки',
+    hex: '#1E1E20',
+    dry: [5, 18],
+  },
+  {
     id: 'kj1',
     group: 'Холодная осень (+5…+18)',
     name: 'Keen Jasper Zionic',

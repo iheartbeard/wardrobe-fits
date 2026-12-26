@@ -43,6 +43,7 @@ export const ITEM_COLORS = {
   n990s: ['#9C2B3D', '#B9BBBD', '#EDE6D3'],
   n990t: ['#8B8A5C', '#E3D9C2', '#26324D'],
   n990g: ['#AEB0B3', '#6E7174', '#F2F2F2'],
+  n992b: ['#1E1E20', '#D6CAB2', '#26304A', '#B8925F'],
   kj1: ['#1F1F1F', '#6B6E70'],
   kj2: ['#5C5B3B', '#1E1E1E', '#E9E0C8'],
   rc: ['#EAE5D6', '#2F5E3D'],
