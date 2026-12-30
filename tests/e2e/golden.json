@@ -1,7 +1,7 @@
 {
  "autumn": {
   "init": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -59,9 +59,9 @@
    "bands": "Весь диапазон|0…+5|+5…+10|+10…+15|+15…+18|+18…+22|Сейчас · Эрандио: +17 ощущ.*|Сегодня до 23:00 · Эрандио: +17 ощущ.|Завтра · Эрандио: +9…+14 ощущ.",
    "h1": "Осенний гардероб"
   },
-  "static": "o:none|Без верхней одежды только средний слой\no:rok|Barbour Rokig (mac) Washed Stone & Highland Loch\no:tra|Barbour OS Transport тёмно-зелёный, почти чёрный\no:for|Foret Act Chore хаки и армейский\no:ma1|Alpha Industries MA-1 Heritage Vintage Green\no:chd|Dickies Lined Canvas Chore оливково-хаки\no:det|Carhartt WIP OG Detroit Hamilton Brown\no:tai|Taion Military Zip (лайнер) Light Mocha\no:eis|Dickies Eisenhower чёрный\no:rx|Patagonia Classic Retro-X Natural, флис\no:ufl|Uniqlo Windproof Outer Fleece 32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной\no:rp|Patagonia Retro Pile Basin Green, двусторонний флис-шерпа без ветрозащиты\no:vd|Dickies Duck Canvas Gilet тёмно-коричневый\no:vc|Carhartt WIP Classic Vest H Brown\no:tu|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как верхний слой\ni:itai|Taion Military Zip пуховый лайнер под курткой\ni:itu|Taion x Universal Works Reversible Down Vest пуховый жилет под курткой, цветной стороной наружу\nt:tb|Uniqlo U чёрный\nt:tw|Uniqlo U белый\nt:tg|Uniqlo U / AIRism светло-серый\nt:tg2|Uniqlo AIRism серый\nt:tm|Muji коричневый\nt:lhb|Uniqlo Heattech чёрный, лонгслив\nt:lhw|Uniqlo Heattech белый, лонгслив\nm:swd|Edwin Dun Textured красный\nm:swf|Finisterre Mora Navy\nm:sws|Uniqlo Soufflé Yarn Light Green\nm:swl|Uniqlo Lambswool Yellow\nm:ssm|Mango navy\nm:ssu|Uniqlo crewneck светло-серый меланж\nm:ssh|Carhartt WIP Hudson розовый\nm:ssn|Carhartt WIP Nelson Black Garment Dyed\nm:ssc|Carhartt WIP Chase коричневый\nm:hc|Camber USA Ash Gray\nm:ha1|A&F Essential Popover 2.0 Mauve\nm:ha2|A&F Essential Popover 2.0 Gris Oscuro\nm:hv|Velour Garments 450 GSM Jet Black\nm:r1|МЕЧ navy, кремовый и красный\nm:r2|МЕЧ коралловый и кремовый, тонкая чёрная полоса\nm:r3|Uniqlo тёмно-зелёный и navy, кремовые полоски\nm:cdc|Frizmworks Wool Deck Zip-Up Cardigan Choco Brown, ребристая шерстяная смесь, на молнии\nm:o1|Вельветовый Uniqlo navy\nm:o2|Вельветовый Uniqlo cream\nm:wdl|Шерстяной Barbour Woodlane Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить\nm:urs|Канвасный Barbour Ursula Chestnut, на футболку или под куртку\no:urso|Канвасный Barbour Ursula Chestnut, поверх свитера или свитшота\nm:rpl|Patagonia Retro Pile Basin Green, флис под курткой (под дождевик)\nb:bw|Gramicci Winter Twill Deep Olive\nb:bn1|Carhartt WIP Newel Black Stone Washed\nb:bn2|Carhartt WIP Newel Maitland, Blue Stone Bleached\nb:bel|Edwin Loose Fit Blue - mid used, насыщенный средний синий стоунвош\nb:be|Edwin Loose Tapered Blue Rinsed, тёмный индиго\nb:bd|Carhartt WIP Double Knee Wax Rinsed, молочно-белый\nb:bu|Universal Works Pleated Track чёрный\nb:bm|Muji Corduroy Dark Brown\nb:g1|Gramicci G-Pants olive\nb:g2|Gramicci G-Pants black\nb:g3|Gramicci G-Pants greige, светлый тёпло-серый камень\nb:mb|Muji Relaxed Elasticated Beige\nb:ue|Uniqlo Easy Pants серый\nb:bcs|Carhartt WIP Chase Sweat Pant Grey Heather / Gold, флис с начёсом\ns:w1|Clarks Wallabee 2604 Green Suede\ns:w2|Clarks Wallabee Lite Maple Suede\ns:p6|Nike P-6000 Flat Pewter\ns:g11|ASICS GEL-1130 x HAL Studio Forest\ns:pog|Saucony Pro Omni Grid 9 x FootPatrol Blue / Brown\ns:n860|New Balance 860v2 Mars-Timberwolf\ns:gt2|Tomo Kogarashi x ASICS GT-2160 Glacier Grey / Steel Grey\ns:n990s|New Balance 990v3 Scarlet / Marblehead, бордово-красная замша с серым\ns:n990t|New Balance 990v3 оливково-хаки замша\ns:n990g|New Balance 990v4 Grey, M990GR4, серая замша, белые шнурки\ns:n992b|New Balance 992 Black / Turtledove, U992LB, чёрная замша, светлая сетка, navy вставки\ns:kj1|Keen Jasper Zionic Black / Alloy\ns:kj2|Keen Jasper Zionic Dark Olive / Birch\ns:rc|Reebok Club C 85 Vintage Chalk / Glen Green\ns:van|Vans Classic Slip-on чёрно-белая шашка\ns:pal|Puma Palermo Vintage Hyperlink Blue / Frosted Ivory\ns:bos|Birkenstock Boston Tobacco Brown\ns:gnyc|ASICS GEL-NYC Steeple Grey\ns:bl5|Blundstone 585 Rustic Brown\ns:bl7|Blundstone 587 Rustic Black\ns:swc|Stepney Workers Club Amiel S-Strike Cordura Black\ns:sh6|Saucony Shadow 6000 GTX Black / Grey, GORE-TEX\ns:shp|New Balance 2002R Protection Pack Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige)\ns:c90|Saucony Cross 90 кремовый\ns:tim|Timberland Authentic 3-Eye Boat Shoe Burgundy, красно-коричневая кожа, медовая подошва\ns:kpd|Kleman Padror Noir, гладкая чёрная кожа, чёрная подошва\ns:kmc|Kleman Major V Camel, рыже-коричневая замша, бежевая подошва\nh:b1|P&Co Deck Beanie чёрная\nh:b2|P&Co Deck Beanie коричневая\nh:b3|P&Co Deck Beanie Brick Red\nh:cDi|Dickies Williston Tibetan Red, вельвет\nh:cPt|P&Co Classic Cotton Wool 5 Panel Puppytooth, коричневая шерстяная мелкая гусиная лапка\nh:cG|Gramicci Nylon Cap brown / dune\nh:cS|Service Works Home Comforts Rust\nh:cP1|P&Co Script Cotton 5 Panel Brick Red\nh:cP2|P&Co Varsity Cotton 5 Panel Ecru & Navy\nh:cK|Maison Kitsuné Handwriting чёрная\nh:cPa|Patagonia Graphic Maclure Pumice\nh:cSl|Slow Sundays Cotton 5 Panel Green\nsc:nosc|Без шарфа пропустить шарф\nsc:sc1|Barbour tartan olive, navy, brown, mustard\nsc:sc2|Barbour large block-check brown, camel, navy, grey\nsc:sc3|United Colors of Benetton чёрный, ребристый\nbg:nobg|Без сумки пропустить сумку\nbg:bvg|Bellroy Venture Ready Sling 2.5L Ranger Green\nbg:bvs|Bellroy Venture Ready Sling 2.5L Safari\nbg:tps|Topologie Phone Sacoche 90 + 6.0mm Rope Moss / Papery, ремешок Sage Reflective",
+  "static": "o:none|Без верхней одежды только средний слой\no:rok|Barbour Rokig (mac) Washed Stone & Highland Loch\no:tra|Barbour OS Transport тёмно-зелёный, почти чёрный\no:for|Foret Act Chore хаки и армейский\no:ma1|Alpha Industries MA-1 Heritage Vintage Green\no:chd|Dickies Lined Canvas Chore оливково-хаки\no:det|Carhartt WIP OG Detroit Hamilton Brown\no:tai|Taion Military Zip (лайнер) Light Mocha\no:eis|Dickies Eisenhower чёрный\no:rx|Patagonia Classic Retro-X Natural, флис\no:ufl|Uniqlo Windproof Outer Fleece 32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной\no:rp|Patagonia Retro Pile Basin Green, двусторонний флис-шерпа без ветрозащиты\no:vd|Dickies Duck Canvas Gilet тёмно-коричневый\no:vc|Carhartt WIP Classic Vest H Brown\no:tu|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как верхний слой\ni:itai|Taion Military Zip пуховый лайнер под курткой\ni:itu|Taion x Universal Works Reversible Down Vest пуховый жилет под курткой, цветной стороной наружу\nt:tb|Uniqlo U чёрный\nt:tw|Uniqlo U белый\nt:tg|Uniqlo U / AIRism светло-серый\nt:tg2|Uniqlo AIRism серый\nt:tm|Muji коричневый\nt:lhb|Uniqlo Heattech чёрный, лонгслив\nt:lhw|Uniqlo Heattech белый, лонгслив\nm:swd|Edwin Dun Textured красный\nm:swf|Finisterre Mora Navy\nm:sws|Uniqlo Soufflé Yarn Light Green\nm:swl|Uniqlo Lambswool Yellow\nm:ssm|Mango navy\nm:ssu|Uniqlo crewneck светло-серый меланж\nm:ssh|Carhartt WIP Hudson розовый\nm:ssn|Carhartt WIP Nelson Black Garment Dyed\nm:ssc|Carhartt WIP Chase коричневый\nm:hc|Camber USA Ash Gray\nm:ha1|A&F Essential Popover 2.0 Mauve\nm:ha2|A&F Essential Popover 2.0 Gris Oscuro\nm:hv|Velour Garments 450 GSM Jet Black\nm:r1|МЕЧ navy, кремовый и красный\nm:r2|МЕЧ коралловый и кремовый, тонкая чёрная полоса\nm:r3|Uniqlo тёмно-зелёный и navy, кремовые полоски\nm:cdc|Frizmworks Wool Deck Zip-Up Cardigan Choco Brown, ребристая шерстяная смесь, на молнии\nm:o1|Вельветовый Uniqlo navy\nm:o2|Вельветовый Uniqlo cream\nm:wdl|Шерстяной Barbour Woodlane Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить\nm:urs|Канвасный Barbour Ursula Chestnut, на футболку или под куртку\no:urso|Канвасный Barbour Ursula Chestnut, поверх свитера или свитшота\nm:rpl|Patagonia Retro Pile Basin Green, флис под курткой (под дождевик)\nb:bw|Gramicci Winter Twill Deep Olive\nb:bn1|Carhartt WIP Newel Black Stone Washed\nb:bn2|Carhartt WIP Newel Maitland, Blue Stone Bleached\nb:bel|Edwin Loose Fit Blue - mid used, насыщенный средний синий стоунвош\nb:be|Edwin Loose Tapered Blue Rinsed, тёмный индиго\nb:bd|Carhartt WIP Double Knee Wax Rinsed, молочно-белый\nb:bu|Universal Works Pleated Track чёрный\nb:bm|Muji Corduroy Dark Brown\nb:g1|Gramicci G-Pants olive\nb:g2|Gramicci G-Pants black\nb:g3|Gramicci G-Pants greige, светлый тёпло-серый камень\nb:mb|Muji Relaxed Elasticated Beige\nb:ue|Uniqlo Easy Pants серый\nb:bcs|Carhartt WIP Chase Sweat Pant Grey Heather / Gold, флис с начёсом\ns:w1|Clarks Wallabee 2604 Green Suede\ns:w2|Clarks Wallabee Lite Maple Suede\ns:p6|Nike P-6000 Flat Pewter\ns:g11|ASICS GEL-1130 x HAL Studio Forest\ns:pog|Saucony Pro Omni Grid 9 x FootPatrol Blue / Brown\ns:n860|New Balance 860v2 Mars-Timberwolf\ns:gt2|Tomo Kogarashi x ASICS GT-2160 Glacier Grey / Steel Grey\ns:n990s|New Balance 990v3 Scarlet / Marblehead, бордово-красная замша с серым\ns:n990t|New Balance 990v3 оливково-хаки замша\ns:n990g|New Balance 990v4 Grey, M990GR4, серая замша, белые шнурки\ns:n992b|New Balance 992 Black / Turtledove, U992LB, чёрная замша, светлая сетка, navy вставки\ns:kj1|Keen Jasper Zionic Black / Alloy\ns:rc|Reebok Club C 85 Vintage Chalk / Glen Green\ns:van|Vans Classic Slip-on чёрно-белая шашка\ns:pal|Puma Palermo Vintage Hyperlink Blue / Frosted Ivory\ns:bos|Birkenstock Boston Tobacco Brown\ns:gnyc|ASICS GEL-NYC Steeple Grey\ns:bl5|Blundstone 585 Rustic Brown\ns:bl7|Blundstone 587 Rustic Black\ns:swc|Stepney Workers Club Amiel S-Strike Cordura Black\ns:sh6|Saucony Shadow 6000 GTX Black / Grey, GORE-TEX\ns:shp|New Balance 2002R Protection Pack Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige)\ns:c90|Saucony Cross 90 кремовый\ns:tim|Timberland Authentic 3-Eye Boat Shoe Burgundy, красно-коричневая кожа, медовая подошва\ns:kpd|Kleman Padror Noir, гладкая чёрная кожа, чёрная подошва\ns:kmc|Kleman Major V Camel, рыже-коричневая замша, бежевая подошва\nh:b1|P&Co Deck Beanie чёрная\nh:b2|P&Co Deck Beanie коричневая\nh:b3|P&Co Deck Beanie Brick Red\nh:cDi|Dickies Williston Tibetan Red, вельвет\nh:cPt|P&Co Classic Cotton Wool 5 Panel Puppytooth, коричневая шерстяная мелкая гусиная лапка\nh:cG|Gramicci Nylon Cap brown / dune\nh:cS|Service Works Home Comforts Rust\nh:cP1|P&Co Script Cotton 5 Panel Brick Red\nh:cP2|P&Co Varsity Cotton 5 Panel Ecru & Navy\nh:cK|Maison Kitsuné Handwriting чёрная\nh:cPa|Patagonia Graphic Maclure Pumice\nh:cSl|Slow Sundays Cotton 5 Panel Green\nsc:nosc|Без шарфа пропустить шарф\nsc:sc1|Barbour tartan olive, navy, brown, mustard\nsc:sc2|Barbour large block-check brown, camel, navy, grey\nsc:sc3|United Colors of Benetton чёрный, ребристый\nbg:nobg|Без сумки пропустить сумку\nbg:bvg|Bellroy Venture Ready Sling 2.5L Ranger Green\nbg:bvs|Bellroy Venture Ready Sling 2.5L Safari\nbg:tps|Topologie Phone Sacoche 90 + 6.0mm Rope Moss / Papery, ремешок Sage Reflective",
   "band_all": {
-   "count": "Сочетаний: 146 111",
+   "count": "Сочетаний: 138 614",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -87,8 +87,6 @@
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — Vans Classic Slip-on · чёрно-белая шашка Кепка — Dickies Williston · Tibetan Red, вельвет сухо +9…+14 °C Коричневая жилетка, серое худи, оливковые штаны и красная кепка Dickies.",
     "Жилетка — Carhartt WIP Classic Vest · H Brown Футболка — Uniqlo U · чёрный Свитшот — Mango · navy Штаны — Universal Works Pleated Track · чёрный Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +11…+15 °C Карамельная жилетка на navy свитшоте, чёрные штаны и синие Palermo.",
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +5…+9 °C Лайнер Light Mocha поверх navy свитера, чёрные Newel, серые NYC и чёрная шапка.",
-    "Куртка — Dickies Eisenhower · чёрный Футболка — Uniqlo U · чёрный Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — Service Works Home Comforts · Rust сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee и оливковые Jasper.",
-    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 990v4 · Grey, M990GR4, серая замша, белые шнурки Шапка — P&Co Deck Beanie · чёрная Шарф — United Colors of Benetton · чёрный, ребристый сухо +5…+10 °C Оливково-хаки куртка на светло-зелёном свитере. Остальное чёрное, кроссовки серые.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Keen Jasper Zionic · Black / Alloy Шапка — P&Co Deck Beanie · Brick Red Шарф — Barbour tartan · olive, navy, brown, mustard сухо +5…+10 °C Жилетка на navy свитере, светлые Newel Maitland и чёрные Jasper.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Кепка — Maison Kitsuné Handwriting · чёрная сухо +7…+10 °C Цветная сторона жилета Taion x Universal Works на navy свитере. Терракота и тёмно-синий дополняют друг друга, чёрные штаны и кепка держат образ.",
@@ -107,7 +105,7 @@
    "h1": "Осенний гардероб"
   },
   "band_0": {
-   "count": "Сочетаний: 24 246",
+   "count": "Сочетаний: 22 788",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:g1",
@@ -155,7 +153,7 @@
    "h1": "Осенний гардероб"
   },
   "band_5": {
-   "count": "Сочетаний: 81 664",
+   "count": "Сочетаний: 76 560",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "o:none",
@@ -178,8 +176,6 @@
     "Куртка — Carhartt WIP OG Detroit · Hamilton Brown Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Reebok Club C 85 Vintage · Chalk / Glen Green Шапка — P&Co Deck Beanie · Brick Red сухо +6…+11 °C Коричневая Detroit поверх navy свитера, индиго и светлые Club C.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — Vans Classic Slip-on · чёрно-белая шашка Кепка — Dickies Williston · Tibetan Red, вельвет сухо +9…+14 °C Коричневая жилетка, серое худи, оливковые штаны и красная кепка Dickies.",
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +5…+9 °C Лайнер Light Mocha поверх navy свитера, чёрные Newel, серые NYC и чёрная шапка.",
-    "Куртка — Dickies Eisenhower · чёрный Футболка — Uniqlo U · чёрный Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — Service Works Home Comforts · Rust сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee и оливковые Jasper.",
-    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 990v4 · Grey, M990GR4, серая замша, белые шнурки Шапка — P&Co Deck Beanie · чёрная Шарф — United Colors of Benetton · чёрный, ребристый сухо +5…+10 °C Оливково-хаки куртка на светло-зелёном свитере. Остальное чёрное, кроссовки серые.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Keen Jasper Zionic · Black / Alloy Шапка — P&Co Deck Beanie · Brick Red Шарф — Barbour tartan · olive, navy, brown, mustard сухо +5…+10 °C Жилетка на navy свитере, светлые Newel Maitland и чёрные Jasper.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Кепка — Maison Kitsuné Handwriting · чёрная сухо +7…+10 °C Цветная сторона жилета Taion x Universal Works на navy свитере. Терракота и тёмно-синий дополняют друг друга, чёрные штаны и кепка держат образ.",
@@ -197,7 +193,7 @@
    "h1": "Осенний гардероб"
   },
   "band_10": {
-   "count": "Сочетаний: 129 290",
+   "count": "Сочетаний: 122 766",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -215,8 +211,6 @@
     "Куртка — Carhartt WIP OG Detroit · Hamilton Brown Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Reebok Club C 85 Vintage · Chalk / Glen Green Шапка — P&Co Deck Beanie · Brick Red сухо +6…+11 °C Коричневая Detroit поверх navy свитера, индиго и светлые Club C.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — Vans Classic Slip-on · чёрно-белая шашка Кепка — Dickies Williston · Tibetan Red, вельвет сухо +9…+14 °C Коричневая жилетка, серое худи, оливковые штаны и красная кепка Dickies.",
     "Жилетка — Carhartt WIP Classic Vest · H Brown Футболка — Uniqlo U · чёрный Свитшот — Mango · navy Штаны — Universal Works Pleated Track · чёрный Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +11…+15 °C Карамельная жилетка на navy свитшоте, чёрные штаны и синие Palermo.",
-    "Куртка — Dickies Eisenhower · чёрный Футболка — Uniqlo U · чёрный Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — Service Works Home Comforts · Rust сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee и оливковые Jasper.",
-    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 990v4 · Grey, M990GR4, серая замша, белые шнурки Шапка — P&Co Deck Beanie · чёрная Шарф — United Colors of Benetton · чёрный, ребристый сухо +5…+10 °C Оливково-хаки куртка на светло-зелёном свитере. Остальное чёрное, кроссовки серые.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Keen Jasper Zionic · Black / Alloy Шапка — P&Co Deck Beanie · Brick Red Шарф — Barbour tartan · olive, navy, brown, mustard сухо +5…+10 °C Жилетка на navy свитере, светлые Newel Maitland и чёрные Jasper.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Кепка — Maison Kitsuné Handwriting · чёрная сухо +7…+10 °C Цветная сторона жилета Taion x Universal Works на navy свитере. Терракота и тёмно-синий дополняют друг друга, чёрные штаны и кепка держат образ.",
@@ -234,7 +228,7 @@
    "h1": "Осенний гардероб"
   },
   "band_15": {
-   "count": "Сочетаний: 75 919",
+   "count": "Сочетаний: 72 616",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "h:b1",
@@ -266,7 +260,6 @@
     "Куртка — Foret Act Chore · хаки и армейский Футболка — Uniqlo U · белый Штаны — Muji Relaxed Elasticated · Beige Обувь — New Balance 990v3 · оливково-хаки замша Кепка — Patagonia Graphic Maclure · Pumice сухо +15…+18 °C Foret поверх белой футболки, бежевые штаны, 990v3 оливково-хаки. Всё светлое и тёплое.",
     "Куртка — Barbour Rokig (mac) · Washed Stone & Highland Loch Футболка — Uniqlo U · чёрный Штаны — Uniqlo Easy Pants · серый Обувь — ASICS GEL-NYC · Steeple Grey Кепка — Maison Kitsuné Handwriting · чёрная сухо +15…+18 °C Мак поверх чёрной футболки, серые штаны и серые NYC.",
     "Жилетка — Carhartt WIP Classic Vest · H Brown Футболка — Uniqlo U · чёрный Свитшот — Mango · navy Штаны — Universal Works Pleated Track · чёрный Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +11…+15 °C Карамельная жилетка на navy свитшоте, чёрные штаны и синие Palermo.",
-    "Куртка — Dickies Eisenhower · чёрный Футболка — Uniqlo U · чёрный Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — Service Works Home Comforts · Rust сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee и оливковые Jasper.",
     "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Mango · navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Кепка — Maison Kitsuné Handwriting · чёрная сухо +10…+15 °C Чёрный Eisenhower, navy свитшот и светлые Newel. Чёрные Padror и кепка Kitsuné перекликаются с курткой.",
     "Футболка — Uniqlo U · чёрный Регби — МЕЧ · navy, кремовый и красный Штаны — Gramicci G-Pants · greige, светлый тёпло-серый камень Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Кепка — P&Co Varsity Cotton 5 Panel · Ecru & Navy сухо +16…+21 °C Navy регби МЕЧ, серо-бежевые G-Pants и кепка Ecru & Navy. Чёрные Padror делают тёплый образ чуть наряднее."
    ],
@@ -278,7 +271,7 @@
    "h1": "Осенний гардероб"
   },
   "band_18": {
-   "count": "Сочетаний: 8 610",
+   "count": "Сочетаний: 8 200",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -347,7 +340,7 @@
    "h1": "Осенний гардероб"
   },
   "band_now": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -406,7 +399,7 @@
    "h1": "Осенний гардероб"
   },
   "band_today": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -465,7 +458,7 @@
    "h1": "Осенний гардероб"
   },
   "band_tomorrow": {
-   "count": "Сочетаний: 103 948",
+   "count": "Сочетаний: 97 747",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -488,8 +481,6 @@
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Худи — A&F Essential Popover 2.0 · Gris Oscuro Штаны — Gramicci Winter Twill · Deep Olive Обувь — Vans Classic Slip-on · чёрно-белая шашка Кепка — Dickies Williston · Tibetan Red, вельвет сухо +9…+14 °C Коричневая жилетка, серое худи, оливковые штаны и красная кепка Dickies.",
     "Жилетка — Carhartt WIP Classic Vest · H Brown Футболка — Uniqlo U · чёрный Свитшот — Mango · navy Штаны — Universal Works Pleated Track · чёрный Обувь — Puma Palermo Vintage · Hyperlink Blue / Frosted Ivory Кепка — Patagonia Graphic Maclure · Pumice сухо +11…+15 °C Карамельная жилетка на navy свитшоте, чёрные штаны и синие Palermo.",
     "Куртка — Taion Military Zip (лайнер) · Light Mocha Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +5…+9 °C Лайнер Light Mocha поверх navy свитера, чёрные Newel, серые NYC и чёрная шапка.",
-    "Куртка — Dickies Eisenhower · чёрный Футболка — Uniqlo U · чёрный Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — Service Works Home Comforts · Rust сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee и оливковые Jasper.",
-    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Футболка — Uniqlo AIRism · серый Свитер — Uniqlo Soufflé Yarn · Light Green Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 990v4 · Grey, M990GR4, серая замша, белые шнурки Шапка — P&Co Deck Beanie · чёрная Шарф — United Colors of Benetton · чёрный, ребристый сухо +5…+10 °C Оливково-хаки куртка на светло-зелёном свитере. Остальное чёрное, кроссовки серые.",
     "Жилетка — Dickies Duck Canvas Gilet · тёмно-коричневый Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Maitland, Blue Stone Bleached Обувь — Keen Jasper Zionic · Black / Alloy Шапка — P&Co Deck Beanie · Brick Red Шарф — Barbour tartan · olive, navy, brown, mustard сухо +5…+10 °C Жилетка на navy свитере, светлые Newel Maitland и чёрные Jasper.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Muji · коричневый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — ASICS GEL-NYC · Steeple Grey Кепка — Maison Kitsuné Handwriting · чёрная сухо +7…+10 °C Цветная сторона жилета Taion x Universal Works на navy свитере. Терракота и тёмно-синий дополняют друг друга, чёрные штаны и кепка держат образ.",
@@ -507,7 +498,7 @@
    "h1": "Осенний гардероб"
   },
   "wx_dry": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -603,7 +594,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990g",
@@ -635,7 +625,7 @@
    "h1": "Осенний гардероб"
   },
   "wx_any": {
-   "count": "Сочетаний: 13 407",
+   "count": "Сочетаний: 12 862",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "b:bcs",
@@ -693,7 +683,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:none": {
-   "count": "Сочетаний: 2 185",
+   "count": "Сочетаний: 2 090",
    "chips": "Без верхней одежды",
    "off": [
     "b:bcs",
@@ -759,7 +749,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:rok": {
-   "count": "Сочетаний: 1 610",
+   "count": "Сочетаний: 1 540",
    "chips": "Barbour Rokig (mac)",
    "off": [
     "b:bcs",
@@ -839,7 +829,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -861,7 +850,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:tra": {
-   "count": "Сочетаний: 1 150",
+   "count": "Сочетаний: 1 100",
    "chips": "Barbour OS Transport",
    "off": [
     "b:bcs",
@@ -936,7 +925,6 @@
    "fit": [
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -950,7 +938,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:for": {
-   "count": "Сочетаний: 1 610",
+   "count": "Сочетаний: 1 540",
    "chips": "Foret Act Chore",
    "off": [
     "b:bcs",
@@ -1024,7 +1012,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:pal",
@@ -1044,7 +1031,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:ma1": {
-   "count": "Сочетаний: 920",
+   "count": "Сочетаний: 880",
    "chips": "Alpha Industries MA-1 Heritage",
    "off": [
     "b:bcs",
@@ -1112,7 +1099,6 @@
     "bg:tps",
     "h:cP1",
     "h:cS",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:pal"
@@ -1127,7 +1113,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:det": {
-   "count": "Сочетаний: 1 380",
+   "count": "Сочетаний: 1 320",
    "chips": "Carhartt WIP OG Detroit",
    "off": [
     "b:bcs",
@@ -1210,7 +1196,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pal",
@@ -1228,7 +1213,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:eis": {
-   "count": "Сочетаний: 920",
+   "count": "Сочетаний: 880",
    "chips": "Dickies Eisenhower",
    "off": [
     "b:bcs",
@@ -1303,7 +1288,6 @@
    "fit": [
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -1317,7 +1301,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:vd": {
-   "count": "Сочетаний: 920",
+   "count": "Сочетаний: 880",
    "chips": "Dickies Duck Canvas Gilet",
    "off": [
     "b:bcs",
@@ -1401,7 +1385,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pal",
@@ -1419,7 +1402,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:vc": {
-   "count": "Сочетаний: 920",
+   "count": "Сочетаний: 880",
    "chips": "Carhartt WIP Classic Vest",
    "off": [
     "b:bcs",
@@ -1505,7 +1488,6 @@
     "m:r3",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:pal",
     "s:pog",
@@ -1521,7 +1503,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_o:tu": {
-   "count": "Сочетаний: 920",
+   "count": "Сочетаний: 880",
    "chips": "Taion x Universal Works Reversible Down Vest",
    "off": [
     "b:bcs",
@@ -1605,7 +1587,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990t",
@@ -1624,7 +1605,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tb": {
-   "count": "Сочетаний: 7 245",
+   "count": "Сочетаний: 6 930",
    "chips": "Uniqlo U",
    "off": [
     "b:bcs",
@@ -1700,7 +1681,6 @@
     "o:for",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:tim",
@@ -1720,7 +1700,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tw": {
-   "count": "Сочетаний: 7 245",
+   "count": "Сочетаний: 6 930",
    "chips": "Uniqlo U",
    "off": [
     "b:bcs",
@@ -1786,7 +1766,6 @@
     "o:ma1",
     "s:g11",
     "s:gt2",
-    "s:kj2",
     "s:n990s",
     "s:pal",
     "s:tim",
@@ -1803,7 +1782,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tg": {
-   "count": "Сочетаний: 7 245",
+   "count": "Сочетаний: 6 930",
    "chips": "Uniqlo U / AIRism",
    "off": [
     "b:bcs",
@@ -1868,7 +1847,6 @@
     "m:sws",
     "s:g11",
     "s:gt2",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -1882,7 +1860,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tg2": {
-   "count": "Сочетаний: 7 245",
+   "count": "Сочетаний: 6 930",
    "chips": "Uniqlo AIRism",
    "off": [
     "b:bcs",
@@ -1948,7 +1926,6 @@
     "o:for",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:pal",
@@ -1966,7 +1943,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:tm": {
-   "count": "Сочетаний: 7 245",
+   "count": "Сочетаний: 6 930",
    "chips": "Muji",
    "off": [
     "b:bcs",
@@ -2051,7 +2028,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:n990t",
@@ -2072,7 +2048,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:lhb": {
-   "count": "Сочетаний: 6 785",
+   "count": "Сочетаний: 6 490",
    "chips": "Uniqlo Heattech",
    "off": [
     "b:bcs",
@@ -2136,7 +2112,6 @@
     "m:ssh",
     "m:sws",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -2150,7 +2125,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_t:lhw": {
-   "count": "Сочетаний: 6 785",
+   "count": "Сочетаний: 6 490",
    "chips": "Uniqlo Heattech",
    "off": [
     "b:bcs",
@@ -2215,7 +2190,6 @@
     "m:sws",
     "s:g11",
     "s:gt2",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -2229,7 +2203,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:sws": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Uniqlo Soufflé Yarn",
    "off": [
     "b:bcs",
@@ -2336,7 +2310,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:swl": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Uniqlo Lambswool",
    "off": [
     "b:bcs",
@@ -2429,7 +2403,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kpd",
     "s:n990g",
     "s:n990t",
@@ -2455,7 +2428,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssm": {
-   "count": "Сочетаний: 460",
+   "count": "Сочетаний: 440",
    "chips": "Mango",
    "off": [
     "b:bcs",
@@ -2539,7 +2512,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -2561,7 +2533,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssu": {
-   "count": "Сочетаний: 460",
+   "count": "Сочетаний: 440",
    "chips": "Uniqlo crewneck",
    "off": [
     "b:bcs",
@@ -2634,7 +2606,6 @@
    "fit": [
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -2648,7 +2619,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssh": {
-   "count": "Сочетаний: 230",
+   "count": "Сочетаний: 220",
    "chips": "Carhartt WIP Hudson",
    "off": [
     "b:bcs",
@@ -2759,7 +2730,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssn": {
-   "count": "Сочетаний: 230",
+   "count": "Сочетаний: 220",
    "chips": "Carhartt WIP Nelson",
    "off": [
     "b:bcs",
@@ -2834,7 +2805,6 @@
    "fit": [
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -2848,7 +2818,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ssc": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Carhartt WIP Chase",
    "off": [
     "b:bcs",
@@ -2931,7 +2901,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pal",
@@ -2949,7 +2918,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:hc": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Camber USA",
    "off": [
     "b:bcs",
@@ -3027,7 +2996,6 @@
     "h:cS",
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:tim",
@@ -3044,7 +3012,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ha1": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "A&F Essential Popover 2.0",
    "off": [
     "b:bcs",
@@ -3146,7 +3114,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:ha2": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "A&F Essential Popover 2.0",
    "off": [
     "b:bcs",
@@ -3221,7 +3189,6 @@
    "fit": [
     "h:cSl",
     "s:g11",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -3235,7 +3202,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:r1": {
-   "count": "Сочетаний: 1 150",
+   "count": "Сочетаний: 1 100",
    "chips": "МЕЧ",
    "off": [
     "b:bcs",
@@ -3319,7 +3286,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -3342,7 +3308,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:r2": {
-   "count": "Сочетаний: 1 150",
+   "count": "Сочетаний: 1 100",
    "chips": "МЕЧ",
    "off": [
     "b:bcs",
@@ -3432,7 +3398,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n990g",
@@ -3464,7 +3429,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:r3": {
-   "count": "Сочетаний: 1 150",
+   "count": "Сочетаний: 1 100",
    "chips": "Uniqlo",
    "off": [
     "b:bcs",
@@ -3566,7 +3531,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:cdc": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Frizmworks Wool Deck Zip-Up Cardigan",
    "off": [
     "b:bcs",
@@ -3649,7 +3614,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pal",
@@ -3667,7 +3631,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:o1": {
-   "count": "Сочетаний: 230",
+   "count": "Сочетаний: 220",
    "chips": "Вельветовый Uniqlo",
    "off": [
     "b:bcs",
@@ -3750,7 +3714,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990t",
@@ -3770,7 +3733,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:o2": {
-   "count": "Сочетаний: 230",
+   "count": "Сочетаний: 220",
    "chips": "Вельветовый Uniqlo",
    "off": [
     "b:bcs",
@@ -3854,7 +3817,6 @@
     "h:cSl",
     "s:bl5",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pog",
@@ -3870,7 +3832,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_m:wdl": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Шерстяной Barbour Woodlane",
    "off": [
     "b:bcs",
@@ -3953,7 +3915,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990t",
@@ -3973,7 +3934,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:g1": {
-   "count": "Сочетаний: 2 507",
+   "count": "Сочетаний: 2 398",
    "chips": "Gramicci G-Pants",
    "off": [
     "b:bcs",
@@ -4046,7 +4007,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:n990t",
@@ -4067,7 +4027,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:g2": {
-   "count": "Сочетаний: 2 507",
+   "count": "Сочетаний: 2 398",
    "chips": "Gramicci G-Pants",
    "off": [
     "b:bcs",
@@ -4130,7 +4090,6 @@
     "o:for",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:tim",
@@ -4147,7 +4106,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:g3": {
-   "count": "Сочетаний: 2 507",
+   "count": "Сочетаний: 2 398",
    "chips": "Gramicci G-Pants",
    "off": [
     "b:bcs",
@@ -4226,7 +4185,6 @@
     "o:vd",
     "s:bl5",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:n990t",
@@ -4248,7 +4206,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:mb": {
-   "count": "Сочетаний: 2 507",
+   "count": "Сочетаний: 2 398",
    "chips": "Muji Relaxed Elasticated",
    "off": [
     "b:bcs",
@@ -4324,7 +4282,6 @@
     "o:vd",
     "s:bl5",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -4345,7 +4302,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_b:ue": {
-   "count": "Сочетаний: 2 507",
+   "count": "Сочетаний: 2 398",
    "chips": "Uniqlo Easy Pants",
    "off": [
     "b:bcs",
@@ -4410,7 +4367,6 @@
     "o:for",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:pal",
@@ -4467,7 +4423,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -4577,7 +4532,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -4685,7 +4639,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -4776,7 +4729,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -4882,7 +4834,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -4986,7 +4937,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n990g",
@@ -5081,7 +5031,6 @@
     "s:g11",
     "s:gnyc",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5170,7 +5119,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5276,7 +5224,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5373,7 +5320,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5460,7 +5406,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5546,7 +5491,6 @@
     "s:g11",
     "s:gnyc",
     "s:gt2",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5595,98 +5539,6 @@
    "bands": "Весь диапазон|0…+5|+5…+10|+10…+15|+15…+18|+18…+22|Сейчас · Эрандио: +17 ощущ.*|Сегодня до 23:00 · Эрандио: +17 ощущ.|Завтра · Эрандио: +9…+14 ощущ.",
    "h1": "Осенний гардероб"
   },
-  "sel_s:kj2": {
-   "count": "Сочетаний: 545",
-   "chips": "Keen Jasper Zionic",
-   "off": [
-    "b:bcs",
-    "b:bd",
-    "b:be",
-    "b:bel",
-    "b:bm",
-    "b:bn1",
-    "b:bn2",
-    "b:bu",
-    "b:bw",
-    "h:b1",
-    "h:b2",
-    "h:b3",
-    "h:cDi",
-    "h:cPt",
-    "i:itai",
-    "i:itu",
-    "m:hv",
-    "m:rpl",
-    "m:swd",
-    "m:swf",
-    "m:urs",
-    "o:chd",
-    "o:rp",
-    "o:rx",
-    "o:tai",
-    "o:ufl",
-    "o:urso",
-    "s:bl5",
-    "s:bl7",
-    "s:bos",
-    "s:c90",
-    "s:g11",
-    "s:gnyc",
-    "s:gt2",
-    "s:kj1",
-    "s:kmc",
-    "s:kpd",
-    "s:n860",
-    "s:n990g",
-    "s:n990s",
-    "s:n990t",
-    "s:n992b",
-    "s:p6",
-    "s:pal",
-    "s:pog",
-    "s:rc",
-    "s:sh6",
-    "s:shp",
-    "s:swc",
-    "s:tim",
-    "s:van",
-    "s:w1",
-    "s:w2",
-    "sc:nosc",
-    "sc:sc1",
-    "sc:sc2",
-    "sc:sc3"
-   ],
-   "ideal": [
-    "b:g1",
-    "bg:bvg",
-    "h:cP1",
-    "h:cS",
-    "m:swl",
-    "o:for"
-   ],
-   "fit": [
-    "h:cG",
-    "h:cSl",
-    "m:cdc",
-    "m:r2",
-    "m:ssc",
-    "m:wdl",
-    "o:det",
-    "o:ma1",
-    "o:rok",
-    "o:tu",
-    "o:vc",
-    "o:vd"
-   ],
-   "looks": [],
-   "lgridEmpty": true,
-   "reset": false,
-   "five": false,
-   "hint": "",
-   "bands": "Весь диапазон|0…+5|+5…+10|+10…+15|+15…+18|+18…+22|Сейчас · Эрандио: +17 ощущ.*|Сегодня до 23:00 · Эрандио: +17 ощущ.|Завтра · Эрандио: +9…+14 ощущ.",
-   "h1": "Осенний гардероб"
-  },
   "sel_s:rc": {
    "count": "Сочетаний: 545",
    "chips": "Reebok Club C 85 Vintage",
@@ -5726,7 +5578,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5823,7 +5674,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -5910,7 +5760,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6004,7 +5853,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6104,7 +5952,6 @@
     "s:g11",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6196,7 +6043,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6301,7 +6147,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6389,7 +6234,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -6499,7 +6343,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990g",
@@ -6592,7 +6435,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kpd",
     "s:n860",
     "s:n990g",
@@ -6659,7 +6501,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cG": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Gramicci Nylon Cap",
    "off": [
     "b:bcs",
@@ -6736,7 +6578,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990t",
     "s:pal",
@@ -6754,7 +6595,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cS": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Service Works Home Comforts",
    "off": [
     "b:bcs",
@@ -6843,7 +6684,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kpd",
     "s:n990g",
     "s:n990t",
@@ -6863,7 +6703,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cP1": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "P&Co Script Cotton 5 Panel",
    "off": [
     "b:bcs",
@@ -6950,7 +6790,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n990g",
@@ -6975,7 +6814,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cP2": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "P&Co Varsity Cotton 5 Panel",
    "off": [
     "b:bcs",
@@ -7052,7 +6891,6 @@
     "o:vd",
     "s:bl5",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:n990t",
@@ -7074,7 +6912,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cK": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Maison Kitsuné Handwriting",
    "off": [
     "b:bcs",
@@ -7136,7 +6974,6 @@
     "o:for",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:pal",
@@ -7154,7 +6991,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cPa": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Patagonia Graphic Maclure",
    "off": [
     "b:bcs",
@@ -7235,7 +7072,6 @@
     "o:vd",
     "s:bl5",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -7257,7 +7093,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_h:cSl": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Slow Sundays Cotton 5 Panel",
    "off": [
     "b:bcs",
@@ -7311,7 +7147,6 @@
    ],
    "fit": [
     "m:swl",
-    "s:kj2",
     "s:n990s",
     "s:n990t",
     "s:pal"
@@ -7327,7 +7162,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_bg:nobg": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Без сумки",
    "off": [
     "b:bcs",
@@ -7405,7 +7240,6 @@
     "m:sws",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:tim"
    ],
@@ -7427,7 +7261,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_bg:bvg": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Bellroy Venture Ready Sling 2.5L",
    "off": [
     "b:bcs",
@@ -7513,7 +7347,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n990s",
     "s:tim"
@@ -7536,7 +7369,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_bg:bvs": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Bellroy Venture Ready Sling 2.5L",
    "off": [
     "b:bcs",
@@ -7626,7 +7459,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -7651,7 +7483,7 @@
    "h1": "Осенний гардероб"
   },
   "sel_bg:tps": {
-   "count": "Сочетаний: 12 535",
+   "count": "Сочетаний: 11 990",
    "chips": "Topologie Phone Sacoche 90 + 6.0mm Rope",
    "off": [
     "b:bcs",
@@ -7729,7 +7561,6 @@
     "m:sws",
     "o:ma1",
     "s:g11",
-    "s:kj2",
     "s:n990s",
     "s:tim"
    ],
@@ -7751,7 +7582,7 @@
    "h1": "Осенний гардероб"
   },
   "combo_o:none+t:tw": {
-   "count": "Сочетаний: 1 955",
+   "count": "Сочетаний: 1 870",
    "chips": "Без верхней одежды\nUniqlo U",
    "off": [
     "b:bcs",
@@ -7823,7 +7654,6 @@
     "m:sws",
     "s:g11",
     "s:gt2",
-    "s:kj2",
     "s:n990t",
     "s:tim",
     "s:w1"
@@ -7837,7 +7667,7 @@
    "h1": "Осенний гардероб"
   },
   "combo_o:none+m:ssm": {
-   "count": "Сочетаний: 115",
+   "count": "Сочетаний: 110",
    "chips": "Без верхней одежды\nMango",
    "off": [
     "b:bcs",
@@ -7920,7 +7750,6 @@
     "s:bl5",
     "s:bos",
     "s:g11",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990s",
@@ -8003,7 +7832,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8107,7 +7935,6 @@
     "s:g11",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8226,7 +8053,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8353,7 +8179,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8471,7 +8296,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8588,7 +8412,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8704,7 +8527,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8821,7 +8643,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -8931,7 +8752,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -9044,7 +8864,6 @@
     "s:g11",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:kpd",
     "s:n860",
@@ -9169,7 +8988,6 @@
     "s:gnyc",
     "s:gt2",
     "s:kj1",
-    "s:kj2",
     "s:kmc",
     "s:n860",
     "s:n990g",
@@ -9276,6 +9094,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -9305,9 +9124,9 @@
    "bands": "Весь диапазон|0…+5|+5…+10|+10…+15|+15…+18|+18…+22|Сейчас · Эрандио: +17 ощущ.*|Сегодня до 23:00 · Эрандио: +17 ощущ.|Завтра · Эрандио: +9…+14 ощущ.",
    "h1": "Зимний гардероб"
   },
-  "static": "o:none|Без верхней одежды только средний слой\no:tra|Barbour OS Transport тёмно-зелёный, почти чёрный\no:ma1|Alpha Industries MA-1 Heritage Vintage Green\no:chd|Dickies Lined Canvas Chore оливково-хаки\no:det2|Carhartt WIP OG Detroit Air Force Blue / Black, aged canvas\no:tai|Taion Military Zip (лайнер) Light Mocha\no:eis|Dickies Eisenhower чёрный\no:rx|Patagonia Classic Retro-X Natural, флис\no:ufl|Uniqlo Windproof Outer Fleece 32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной\no:rp|Patagonia Retro Pile Basin Green, двусторонний флис-шерпа без ветрозащиты\no:vd|Dickies Duck Canvas Gilet тёмно-коричневый\no:vc|Carhartt WIP Classic Vest H Brown\no:tu|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как верхний слой\ni:itai|Taion Military Zip пуховый лайнер под курткой\ni:itu|Taion x Universal Works Reversible Down Vest пуховый жилет под курткой, цветной стороной наружу\nt:tb|Uniqlo U чёрный\nt:tw|Uniqlo U белый\nt:tg|Uniqlo U / AIRism светло-серый\nt:tg2|Uniqlo AIRism серый\nt:tm|Muji коричневый\nt:lhb|Uniqlo Heattech чёрный, лонгслив\nt:lhw|Uniqlo Heattech белый, лонгслив\nm:swd|Edwin Dun Textured красный\nm:swf|Finisterre Mora Navy\nm:sws|Uniqlo Soufflé Yarn Light Green\nm:swl|Uniqlo Lambswool Yellow\nm:ssm|Mango navy\nm:ssu|Uniqlo crewneck светло-серый меланж\nm:ssh|Carhartt WIP Hudson розовый\nm:ssn|Carhartt WIP Nelson Black Garment Dyed\nm:ssc|Carhartt WIP Chase коричневый\nm:hc|Camber USA Ash Gray\nm:ha1|A&F Essential Popover 2.0 Mauve\nm:ha2|A&F Essential Popover 2.0 Gris Oscuro\nm:hv|Velour Garments 450 GSM Jet Black\nm:r1|МЕЧ navy, кремовый и красный\nm:r2|МЕЧ коралловый и кремовый, тонкая чёрная полоса\nm:r3|Uniqlo тёмно-зелёный и navy, кремовые полоски\nm:cdc|Frizmworks Wool Deck Zip-Up Cardigan Choco Brown, ребристая шерстяная смесь, на молнии\nm:wdl|Шерстяной Barbour Woodlane Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить\nm:urs|Канвасный Barbour Ursula Chestnut, на футболку или под куртку\no:urso|Канвасный Barbour Ursula Chestnut, поверх свитера или свитшота\nm:rpl|Patagonia Retro Pile Basin Green, флис под курткой (под дождевик)\nb:bw|Gramicci Winter Twill Deep Olive\nb:bn1|Carhartt WIP Newel Black Stone Washed\nb:bn2|Carhartt WIP Newel Maitland, Blue Stone Bleached\nb:bel|Edwin Loose Fit Blue - mid used, насыщенный средний синий стоунвош\nb:be|Edwin Loose Tapered Blue Rinsed, тёмный индиго\nb:bd|Carhartt WIP Double Knee Wax Rinsed, молочно-белый\nb:bu|Universal Works Pleated Track чёрный\nb:bm|Muji Corduroy Dark Brown\nb:bcs|Carhartt WIP Chase Sweat Pant Grey Heather / Gold, флис с начёсом\ns:n990s|New Balance 990v3 Scarlet / Marblehead, бордово-красная замша с серым\ns:jor|Nike Jordan Era CMFT Obsidian / Lucky Green / Chile Red / Pale Ivory\ns:n580|New Balance 580 White / Nightwatch Green\ns:n990n|New Balance 990v3 Navy / Castlerock\ns:gnyc|ASICS GEL-NYC Steeple Grey\ns:swc|Stepney Workers Club Amiel S-Strike Cordura Black\ns:shp|New Balance 2002R Protection Pack Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige)\ns:c90|Saucony Cross 90 кремовый\ns:bl5|Blundstone 585 Rustic Brown\ns:bl7|Blundstone 587 Rustic Black\ns:tim|Timberland Authentic 3-Eye Boat Shoe Burgundy, красно-коричневая кожа, медовая подошва\ns:kpd|Kleman Padror Noir, гладкая чёрная кожа, чёрная подошва\nh:b1|P&Co Deck Beanie чёрная\nh:b2|P&Co Deck Beanie коричневая\nh:b3|P&Co Deck Beanie Brick Red\nh:cDi|Dickies Williston Tibetan Red, вельвет\nh:cPt|P&Co Classic Cotton Wool 5 Panel Puppytooth, коричневая шерстяная мелкая гусиная лапка\nsc:nosc|Без шарфа пропустить шарф\nsc:sc1|Barbour tartan olive, navy, brown, mustard\nsc:sc2|Barbour large block-check brown, camel, navy, grey\nsc:sc3|United Colors of Benetton чёрный, ребристый\nbg:nobg|Без сумки пропустить сумку\nbg:bvg|Bellroy Venture Ready Sling 2.5L Ranger Green\nbg:bvs|Bellroy Venture Ready Sling 2.5L Safari\nbg:tps|Topologie Phone Sacoche 90 + 6.0mm Rope Moss / Papery, ремешок Sage Reflective",
+  "static": "o:none|Без верхней одежды только средний слой\no:tra|Barbour OS Transport тёмно-зелёный, почти чёрный\no:ma1|Alpha Industries MA-1 Heritage Vintage Green\no:chd|Dickies Lined Canvas Chore оливково-хаки\no:det2|Carhartt WIP OG Detroit Air Force Blue / Black, aged canvas\no:tai|Taion Military Zip (лайнер) Light Mocha\no:eis|Dickies Eisenhower чёрный\no:rx|Patagonia Classic Retro-X Natural, флис\no:ufl|Uniqlo Windproof Outer Fleece 32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной\no:rp|Patagonia Retro Pile Basin Green, двусторонний флис-шерпа без ветрозащиты\no:vd|Dickies Duck Canvas Gilet тёмно-коричневый\no:vc|Carhartt WIP Classic Vest H Brown\no:tu|Taion x Universal Works Reversible Down Vest Check, цветной клетчатой стороной наружу, как верхний слой\ni:itai|Taion Military Zip пуховый лайнер под курткой\ni:itu|Taion x Universal Works Reversible Down Vest пуховый жилет под курткой, цветной стороной наружу\nt:tb|Uniqlo U чёрный\nt:tw|Uniqlo U белый\nt:tg|Uniqlo U / AIRism светло-серый\nt:tg2|Uniqlo AIRism серый\nt:tm|Muji коричневый\nt:lhb|Uniqlo Heattech чёрный, лонгслив\nt:lhw|Uniqlo Heattech белый, лонгслив\nm:swd|Edwin Dun Textured красный\nm:swf|Finisterre Mora Navy\nm:sws|Uniqlo Soufflé Yarn Light Green\nm:swl|Uniqlo Lambswool Yellow\nm:ssm|Mango navy\nm:ssu|Uniqlo crewneck светло-серый меланж\nm:ssh|Carhartt WIP Hudson розовый\nm:ssn|Carhartt WIP Nelson Black Garment Dyed\nm:ssc|Carhartt WIP Chase коричневый\nm:hc|Camber USA Ash Gray\nm:ha1|A&F Essential Popover 2.0 Mauve\nm:ha2|A&F Essential Popover 2.0 Gris Oscuro\nm:hv|Velour Garments 450 GSM Jet Black\nm:r1|МЕЧ navy, кремовый и красный\nm:r2|МЕЧ коралловый и кремовый, тонкая чёрная полоса\nm:r3|Uniqlo тёмно-зелёный и navy, кремовые полоски\nm:cdc|Frizmworks Wool Deck Zip-Up Cardigan Choco Brown, ребристая шерстяная смесь, на молнии\nm:wdl|Шерстяной Barbour Woodlane Shadow Classic Tartan: тёмно-синяя и зелёная клетка, коричневая и бордовая нить\nm:urs|Канвасный Barbour Ursula Chestnut, на футболку или под куртку\no:urso|Канвасный Barbour Ursula Chestnut, поверх свитера или свитшота\nm:rpl|Patagonia Retro Pile Basin Green, флис под курткой (под дождевик)\nb:bw|Gramicci Winter Twill Deep Olive\nb:bn1|Carhartt WIP Newel Black Stone Washed\nb:bn2|Carhartt WIP Newel Maitland, Blue Stone Bleached\nb:bel|Edwin Loose Fit Blue - mid used, насыщенный средний синий стоунвош\nb:be|Edwin Loose Tapered Blue Rinsed, тёмный индиго\nb:bd|Carhartt WIP Double Knee Wax Rinsed, молочно-белый\nb:bu|Universal Works Pleated Track чёрный\nb:bm|Muji Corduroy Dark Brown\nb:bcs|Carhartt WIP Chase Sweat Pant Grey Heather / Gold, флис с начёсом\ns:n990s|New Balance 990v3 Scarlet / Marblehead, бордово-красная замша с серым\ns:jor|Nike Jordan Era CMFT Obsidian / Lucky Green / Chile Red / Pale Ivory\ns:n580|New Balance 580 White / Nightwatch Green\ns:n990n|New Balance 990v3 Navy / Castlerock\ns:kj2|Keen Jasper Zionic Dark Olive / Birch\ns:gnyc|ASICS GEL-NYC Steeple Grey\ns:swc|Stepney Workers Club Amiel S-Strike Cordura Black\ns:shp|New Balance 2002R Protection Pack Shipyard, GORE-TEX, тон-в-тон серо-бежевый (greige)\ns:c90|Saucony Cross 90 кремовый\ns:bl5|Blundstone 585 Rustic Brown\ns:bl7|Blundstone 587 Rustic Black\ns:tim|Timberland Authentic 3-Eye Boat Shoe Burgundy, красно-коричневая кожа, медовая подошва\ns:kpd|Kleman Padror Noir, гладкая чёрная кожа, чёрная подошва\nh:b1|P&Co Deck Beanie чёрная\nh:b2|P&Co Deck Beanie коричневая\nh:b3|P&Co Deck Beanie Brick Red\nh:cDi|Dickies Williston Tibetan Red, вельвет\nh:cPt|P&Co Classic Cotton Wool 5 Panel Puppytooth, коричневая шерстяная мелкая гусиная лапка\nsc:nosc|Без шарфа пропустить шарф\nsc:sc1|Barbour tartan olive, navy, brown, mustard\nsc:sc2|Barbour large block-check brown, camel, navy, grey\nsc:sc3|United Colors of Benetton чёрный, ребристый\nbg:nobg|Без сумки пропустить сумку\nbg:bvg|Bellroy Venture Ready Sling 2.5L Ranger Green\nbg:bvs|Bellroy Venture Ready Sling 2.5L Safari\nbg:tps|Topologie Phone Sacoche 90 + 6.0mm Rope Moss / Papery, ремешок Sage Reflective",
   "band_all": {
-   "count": "Сочетаний: 35 517",
+   "count": "Сочетаний: 39 329",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -9333,7 +9152,9 @@
     "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Жилет под курткой — Taion x Universal Works Reversible Down Vest · пуховый жилет под курткой, цветной стороной наружу Футболка — Uniqlo U · белый Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · чёрная сухо +7…+12 °C Жилет Taion x Universal Works под оливково-хаки Chore поверх белой футболки. Индиго и тёмно-синие 990v3 к тёплой терракоте.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка.",
-    "Куртка — Patagonia Classic Retro-X · Natural, флис Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour large block-check · brown, camel, navy, grey сухо 0…+5 °C Кремовый Retro-X, navy свитер, тёмный индиго, коричневая шапка и клетчатый шарф Barbour. Padror для холодного, но сухого дня."
+    "Куртка — Patagonia Classic Retro-X · Natural, флис Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour large block-check · brown, camel, navy, grey сухо 0…+5 °C Кремовый Retro-X, navy свитер, тёмный индиго, коричневая шапка и клетчатый шарф Barbour. Padror для холодного, но сухого дня.",
+    "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — P&Co Classic Cotton Wool 5 Panel · Puppytooth, коричневая шерстяная мелкая гусиная лапка сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee, оливковые Jasper и кепка Puppytooth.",
+    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф."
    ],
    "lgridEmpty": false,
    "reset": false,
@@ -9343,7 +9164,7 @@
    "h1": "Зимний гардероб"
   },
   "band_0": {
-   "count": "Сочетаний: 12 483",
+   "count": "Сочетаний: 13 734",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "h:cDi",
@@ -9376,7 +9197,7 @@
    "h1": "Зимний гардероб"
   },
   "band_5": {
-   "count": "Сочетаний: 24 219",
+   "count": "Сочетаний: 26 910",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "o:none",
@@ -9399,7 +9220,9 @@
     "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +10…+12 °C Чёрный Eisenhower, светло-серый свитшот, молочные Double Knee и серые ASICS GEL-NYC.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Жилет под курткой — Taion x Universal Works Reversible Down Vest · пуховый жилет под курткой, цветной стороной наружу Футболка — Uniqlo U · белый Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · чёрная сухо +7…+12 °C Жилет Taion x Universal Works под оливково-хаки Chore поверх белой футболки. Индиго и тёмно-синие 990v3 к тёплой терракоте.",
     "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка.",
-    "Куртка — Patagonia Classic Retro-X · Natural, флис Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour large block-check · brown, camel, navy, grey сухо 0…+5 °C Кремовый Retro-X, navy свитер, тёмный индиго, коричневая шапка и клетчатый шарф Barbour. Padror для холодного, но сухого дня."
+    "Куртка — Patagonia Classic Retro-X · Natural, флис Футболка — Uniqlo U · чёрный Свитер — Finisterre Mora · Navy Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — Kleman Padror · Noir, гладкая чёрная кожа, чёрная подошва Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour large block-check · brown, camel, navy, grey сухо 0…+5 °C Кремовый Retro-X, navy свитер, тёмный индиго, коричневая шапка и клетчатый шарф Barbour. Padror для холодного, но сухого дня.",
+    "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — P&Co Classic Cotton Wool 5 Panel · Puppytooth, коричневая шерстяная мелкая гусиная лапка сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee, оливковые Jasper и кепка Puppytooth.",
+    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф."
    ],
    "lgridEmpty": false,
    "reset": false,
@@ -9409,7 +9232,7 @@
    "h1": "Зимний гардероб"
   },
   "band_10": {
-   "count": "Сочетаний: 27 702",
+   "count": "Сочетаний: 30 780",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -9429,7 +9252,9 @@
     "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +10…+12 °C Чёрный Eisenhower, светло-серый свитшот, молочные Double Knee и серые ASICS GEL-NYC.",
     "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Жилет под курткой — Taion x Universal Works Reversible Down Vest · пуховый жилет под курткой, цветной стороной наружу Футболка — Uniqlo U · белый Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · чёрная сухо +7…+12 °C Жилет Taion x Universal Works под оливково-хаки Chore поверх белой футболки. Индиго и тёмно-синие 990v3 к тёплой терракоте.",
-    "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка."
+    "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка.",
+    "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — P&Co Classic Cotton Wool 5 Panel · Puppytooth, коричневая шерстяная мелкая гусиная лапка сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee, оливковые Jasper и кепка Puppytooth.",
+    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф."
    ],
    "lgridEmpty": false,
    "reset": false,
@@ -9439,7 +9264,7 @@
    "h1": "Зимний гардероб"
   },
   "band_15": {
-   "count": "Сочетаний: 13 071",
+   "count": "Сочетаний: 14 525",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "h:b1",
@@ -9460,7 +9285,8 @@
    "ideal": [],
    "fit": [],
    "looks": [
-    "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка."
+    "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка.",
+    "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — P&Co Classic Cotton Wool 5 Panel · Puppytooth, коричневая шерстяная мелкая гусиная лапка сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee, оливковые Jasper и кепка Puppytooth."
    ],
    "lgridEmpty": false,
    "reset": false,
@@ -9532,6 +9358,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -9624,6 +9451,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -9716,6 +9544,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -9746,7 +9575,7 @@
    "h1": "Зимний гардероб"
   },
   "band_tomorrow": {
-   "count": "Сочетаний: 27 378",
+   "count": "Сочетаний: 30 420",
    "chips": "Ничего не выбрано. Нажми на любую карточку.",
    "off": [
     "s:c90",
@@ -9767,7 +9596,9 @@
     "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — ASICS GEL-NYC · Steeple Grey Шапка — P&Co Deck Beanie · чёрная сухо +10…+12 °C Чёрный Eisenhower, светло-серый свитшот, молочные Double Knee и серые ASICS GEL-NYC.",
     "Футболка — Uniqlo U · белый Худи — Camber USA · Ash Gray Штаны — Universal Works Pleated Track · чёрный Обувь — New Balance 580 · White / Nightwatch Green Кепка — Dickies Williston · Tibetan Red, вельвет сухо +13…+15 °C Серое худи без куртки на самый тёплый день зимы. Чёрные штаны, светлые 580 и красная вельветовая кепка.",
     "Куртка — Dickies Lined Canvas Chore · оливково-хаки Жилет под курткой — Taion x Universal Works Reversible Down Vest · пуховый жилет под курткой, цветной стороной наружу Футболка — Uniqlo U · белый Штаны — Edwin Loose Tapered · Blue Rinsed, тёмный индиго Обувь — New Balance 990v3 · Navy / Castlerock Шапка — P&Co Deck Beanie · чёрная сухо +7…+12 °C Жилет Taion x Universal Works под оливково-хаки Chore поверх белой футболки. Индиго и тёмно-синие 990v3 к тёплой терракоте.",
-    "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка."
+    "Жилетка — Taion x Universal Works Reversible Down Vest · Check, цветной клетчатой стороной наружу, как верхний слой Футболка — Uniqlo U · белый Свитер — Finisterre Mora · Navy Штаны — Carhartt WIP Newel · Black Stone Washed Обувь — New Balance 580 · White / Nightwatch Green Шапка — P&Co Deck Beanie · чёрная сухо +5…+10 °C Цветная сторона жилета поверх navy свитера, чёрные штаны, светлые 580 и чёрная шапка.",
+    "Куртка — Dickies Eisenhower · чёрный Футболка — Muji · коричневый Свитшот — Uniqlo crewneck · светло-серый меланж Штаны — Carhartt WIP Double Knee · Wax Rinsed, молочно-белый Обувь — Keen Jasper Zionic · Dark Olive / Birch Кепка — P&Co Classic Cotton Wool 5 Panel · Puppytooth, коричневая шерстяная мелкая гусиная лапка сухо +10…+15 °C Чёрный Eisenhower, светло-серый свитшот, Double Knee, оливковые Jasper и кепка Puppytooth.",
+    "Куртка — Barbour OS Transport · тёмно-зелёный, почти чёрный Футболка — Uniqlo U · чёрный Свитер — Uniqlo Lambswool · Yellow Штаны — Muji Corduroy · Dark Brown Обувь — Keen Jasper Zionic · Dark Olive / Birch Шапка — P&Co Deck Beanie · коричневая Шарф — Barbour tartan · olive, navy, brown, mustard сухо +9…+10 °C Тёмно-зелёный Transport поверх жёлтого свитера, вельветовые Muji и тартановый шарф."
    ],
    "lgridEmpty": false,
    "reset": false,
@@ -9839,6 +9670,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -9931,6 +9763,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",
@@ -10023,6 +9856,7 @@
     "s:c90",
     "s:gnyc",
     "s:jor",
+    "s:kj2",
     "s:kpd",
     "s:n580",
     "s:n990n",

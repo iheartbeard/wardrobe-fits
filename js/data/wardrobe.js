@@ -836,9 +836,9 @@ const shoes = [
   },
   {
     id: 'kj2',
-    vibe: ['autumn'],
-    seasons: ['autumn', 'spring'],
-    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
+    vibe: ['winter'],
+    seasons: ['winter', 'spring'],
+    group: {winter: WINTER_SHOES, spring: COOL_SPRING},
     name: 'Keen Jasper Zionic',
     colorName: 'Dark Olive / Birch',
     hex: '#5C5B3B',
