@@ -58,6 +58,7 @@ export const ITEM_COLORS = {
   shp: ['#BDB5A6', '#A39C8C', '#7A7A55'],
   c90: ['#E7DEC7', '#BFC1C3', '#E8D99A'],
   tim: ['#6A2A25', '#C48A52', '#E6DFCF'],
+  kmc: ['#AB6D46', '#DCC3A5', '#804E30'],
   jor: ['#2B3550', '#3E8E55', '#B8333A', '#EDE6D3'],
   n580: ['#EDEBE4', '#2F5E3D', '#D9C58A'],
   n990n: ['#2F3B57', '#9C9EA0', '#EDE6D3'],

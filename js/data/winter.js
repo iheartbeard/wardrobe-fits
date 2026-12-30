@@ -159,6 +159,14 @@ export function winterData() {
       rain: [0, 15],
     },
     {
+      id: 'kmc',
+      group: 'Круглый год',
+      name: 'Kleman Major V',
+      colorName: 'Camel, рыже-коричневая замша, бежевая подошва',
+      hex: '#AB6D46',
+      dry: [0, 15],
+    },
+    {
       id: 'bl5',
       group: 'Дождь и сухо',
       name: 'Blundstone 585',
