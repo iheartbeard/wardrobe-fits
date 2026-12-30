@@ -2,7 +2,8 @@
  * Общий гардероб на все сезоны. Вещь без seasons носится во все сезоны; seasons перечисляет сезоны,
  * если она носится не всегда (autumn — осень, winter — зима, spring — весна). Диапазон температур у вещи
  * один на все сезоны, страница сезона обрезает его по своей шкале. group, dry, rain и range можно задать
- * по сезонам: {autumn: '…', spring: '…'}.
+ * по сезонам: {autumn: '…', spring: '…'}. vibe: сезоны, на настроение которых вещь работает по цвету; образ, где таких вещей
+ * под текущий сезон хотя бы две, получает +1 в оценке цвета, но вне сезона вещь не скрывается.
  */
 
 const ALL_SEASONS = ['autumn', 'winter', 'spring'];
@@ -16,6 +17,7 @@ const WARM_SPRING = 'Тёплая весна (+12…+22)';
 const outer = [
   {
     id: 'rok',
+    vibe: ['autumn', 'spring'],
     seasons: ['autumn', 'spring'],
     group: 'Куртки',
     name: 'Barbour Rokig (mac)',
@@ -36,6 +38,7 @@ const outer = [
   },
   {
     id: 'tra',
+    vibe: ['winter'],
     group: 'Куртки',
     name: 'Barbour OS Transport',
     colorName: 'тёмно-зелёный, почти чёрный',
@@ -46,6 +49,7 @@ const outer = [
   },
   {
     id: 'for',
+    vibe: ['autumn', 'spring'],
     seasons: ['autumn', 'spring'],
     group: 'Куртки',
     name: 'Foret Act Chore',
@@ -68,6 +72,7 @@ const outer = [
    */
   {
     id: 'urso',
+    vibe: ['autumn'],
     group: 'Овершоты',
     showWithLayers: true,
     name: 'Канвасный Barbour Ursula',
@@ -79,6 +84,7 @@ const outer = [
   },
   {
     id: 'ma1',
+    vibe: ['winter'],
     group: 'Куртки',
     name: 'Alpha Industries MA-1 Heritage',
     colorName: 'Vintage Green',
@@ -88,6 +94,7 @@ const outer = [
   },
   {
     id: 'chd',
+    vibe: ['autumn'],
     seasons: ['autumn', 'winter'],
     group: 'Куртки',
     name: 'Dickies Lined Canvas Chore',
@@ -99,6 +106,7 @@ const outer = [
   },
   {
     id: 'det',
+    vibe: ['autumn'],
     seasons: ['autumn'],
     group: 'Куртки',
     name: 'Carhartt WIP OG Detroit',
@@ -116,6 +124,7 @@ const outer = [
   },
   {
     id: 'det2',
+    vibe: ['winter', 'spring'],
     seasons: ['winter', 'spring'],
     group: 'Куртки',
     name: 'Carhartt WIP OG Detroit',
@@ -134,6 +143,7 @@ const outer = [
   /* Лайнер Lachlan: только весна, до +15…+18 поверх лёгкого слоя */
   {
     id: 'lach',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: 'Куртки',
     name: 'Carhartt WIP Lachlan Liner',
@@ -143,6 +153,7 @@ const outer = [
   },
   {
     id: 'tai',
+    vibe: ['autumn'],
     seasons: ['autumn', 'winter'],
     group: 'Куртки',
     name: 'Taion Military Zip (лайнер)',
@@ -164,6 +175,7 @@ const outer = [
   /* Переходные вещи: носятся и поздней осенью, и зимой, в тех же диапазонах температур */
   {
     id: 'rx',
+    vibe: ['winter'],
     seasons: ['autumn', 'winter'],
     group: 'Переходные (осень–зима)',
     name: 'Patagonia Classic Retro-X',
@@ -174,6 +186,7 @@ const outer = [
   },
   {
     id: 'ufl',
+    vibe: ['winter'],
     group: 'Переходные (осень–зима)',
     name: 'Uniqlo Windproof Outer Fleece',
     colorName: '32 Beige (оливково-коричневый), шерпа с ветрозащитной мембраной',
@@ -183,6 +196,7 @@ const outer = [
   },
   {
     id: 'rp',
+    vibe: ['spring'],
     group: 'Переходные (осень–зима)',
     name: 'Patagonia Retro Pile',
     colorName: 'Basin Green, двусторонний флис-шерпа без ветрозащиты',
@@ -194,6 +208,7 @@ const outer = [
   },
   {
     id: 'vd',
+    vibe: ['autumn'],
     group: 'Жилетки',
     name: 'Dickies Duck Canvas Gilet',
     colorName: 'тёмно-коричневый',
@@ -202,6 +217,7 @@ const outer = [
   },
   {
     id: 'vc',
+    vibe: ['autumn'],
     group: 'Жилетки',
     name: 'Carhartt WIP Classic Vest',
     colorName: 'H Brown',
@@ -210,6 +226,7 @@ const outer = [
   },
   {
     id: 'tu',
+    vibe: ['autumn'],
     group: 'Жилетки',
     name: 'Taion x Universal Works Reversible Down Vest',
     colorName: 'Check, цветной клетчатой стороной наружу, как верхний слой',
@@ -222,6 +239,7 @@ const outer = [
 const insulation = [
   {
     id: 'itai',
+    vibe: ['autumn'],
     seasons: ['autumn', 'winter'],
     kind: 'liner',
     group: 'Утепление под куртку',
@@ -234,6 +252,7 @@ const insulation = [
   },
   {
     id: 'itu',
+    vibe: ['autumn'],
     kind: 'vest',
     group: 'Утепление под куртку',
     name: 'Taion x Universal Works Reversible Down Vest',
@@ -256,6 +275,7 @@ const layers = [
   },
   {
     id: 'tw',
+    vibe: ['spring'],
     kind: 'tee',
     group: 'Футболки',
     name: 'Uniqlo U',
@@ -265,6 +285,7 @@ const layers = [
   },
   {
     id: 'tg',
+    vibe: ['spring'],
     kind: 'tee',
     group: 'Футболки',
     name: 'Uniqlo U / AIRism',
@@ -283,6 +304,7 @@ const layers = [
   },
   {
     id: 'tm',
+    vibe: ['autumn'],
     kind: 'tee',
     group: 'Футболки',
     name: 'Muji',
@@ -312,6 +334,7 @@ const layers = [
   },
   {
     id: 'swd',
+    vibe: ['autumn'],
     kind: 'sw',
     group: 'Свитеры',
     name: 'Edwin Dun Textured',
@@ -321,6 +344,7 @@ const layers = [
   },
   {
     id: 'swf',
+    vibe: ['winter'],
     kind: 'sw',
     group: 'Свитеры',
     name: 'Finisterre Mora',
@@ -331,6 +355,7 @@ const layers = [
   },
   {
     id: 'sws',
+    vibe: ['winter', 'spring'],
     kind: 'sw',
     group: 'Свитеры',
     name: 'Uniqlo Soufflé Yarn',
@@ -340,6 +365,7 @@ const layers = [
   },
   {
     id: 'swl',
+    vibe: ['autumn'],
     kind: 'sw',
     group: 'Свитеры',
     name: 'Uniqlo Lambswool',
@@ -370,6 +396,7 @@ const layers = [
   },
   {
     id: 'ssh',
+    vibe: ['spring'],
     kind: 'ss',
     group: 'Свитшоты',
     name: 'Carhartt WIP Hudson',
@@ -379,6 +406,7 @@ const layers = [
   },
   {
     id: 'ssn',
+    vibe: ['winter'],
     kind: 'ss',
     group: 'Свитшоты',
     name: 'Carhartt WIP Nelson',
@@ -388,6 +416,7 @@ const layers = [
   },
   {
     id: 'ssc',
+    vibe: ['autumn'],
     kind: 'ss',
     group: 'Свитшоты',
     name: 'Carhartt WIP Chase',
@@ -407,6 +436,7 @@ const layers = [
   },
   {
     id: 'ha1',
+    vibe: ['spring'],
     kind: 'hd',
     group: 'Худи',
     name: 'A&F Essential Popover 2.0',
@@ -427,6 +457,7 @@ const layers = [
   },
   {
     id: 'hv',
+    vibe: ['winter'],
     kind: 'hd',
     group: 'Худи',
     name: 'Velour Garments 450 GSM',
@@ -446,6 +477,7 @@ const layers = [
   },
   {
     id: 'r2',
+    vibe: ['autumn'],
     kind: 'rg',
     group: 'Регби',
     name: 'МЕЧ',
@@ -455,6 +487,7 @@ const layers = [
   },
   {
     id: 'r3',
+    vibe: ['spring'],
     kind: 'rg',
     group: 'Регби',
     name: 'Uniqlo',
@@ -464,6 +497,7 @@ const layers = [
   },
   {
     id: 'cdc',
+    vibe: ['autumn'],
     kind: 'cd',
     group: 'Кардиганы',
     name: 'Frizmworks Wool Deck Zip-Up Cardigan',
@@ -485,6 +519,7 @@ const layers = [
   },
   {
     id: 'o2',
+    vibe: ['spring'],
     seasons: ['autumn'],
     kind: 'os',
     group: 'Овершоты',
@@ -497,6 +532,8 @@ const layers = [
   },
   {
     id: 'wdl',
+    seasons: ['autumn', 'winter'],
+    vibe: ['autumn', 'winter'],
     kind: 'os',
     group: 'Овершоты',
     name: 'Шерстяной Barbour Woodlane',
@@ -508,6 +545,7 @@ const layers = [
   /* Канвасный овершот с вельветовым воротником: один поверх футболки до +15, под курткой как обычный слой */
   {
     id: 'urs',
+    vibe: ['autumn'],
     kind: 'os',
     group: 'Овершоты',
     name: 'Канвасный Barbour Ursula',
@@ -530,29 +568,60 @@ const layers = [
 
 /* Низ. range: допустимые температуры */
 const bottoms = [
-  {id: 'bw', name: 'Gramicci Winter Twill', colorName: 'Deep Olive', hex: '#4B5230', range: [0, 15]},
-  {id: 'bn1', name: 'Carhartt WIP Newel', colorName: 'Black Stone Washed', hex: '#232323', range: [0, 15]},
-  {id: 'bn2', name: 'Carhartt WIP Newel', colorName: 'Maitland, Blue Stone Bleached', hex: '#6286AE', range: [0, 15]},
+  {id: 'bw', vibe: ['autumn'], name: 'Gramicci Winter Twill', colorName: 'Deep Olive', hex: '#4B5230', range: [0, 15]},
+  {
+    id: 'bn1',
+    vibe: ['winter'],
+    name: 'Carhartt WIP Newel',
+    colorName: 'Black Stone Washed',
+    hex: '#232323',
+    range: [0, 15],
+  },
+  {
+    id: 'bn2',
+    vibe: ['spring'],
+    name: 'Carhartt WIP Newel',
+    colorName: 'Maitland, Blue Stone Bleached',
+    hex: '#6286AE',
+    range: [0, 15],
+  },
   /* Свободный крой, высокая посадка, слегка зауженный низ; диапазон как у остальных джинсов */
   {
     id: 'bel',
+    vibe: ['spring'],
     name: 'Edwin Loose Fit',
     colorName: 'Blue - mid used, насыщенный средний синий стоунвош',
     hex: '#2F4E86',
     range: [0, 15],
   },
-  {id: 'be', name: 'Edwin Loose Tapered', colorName: 'Blue Rinsed, тёмный индиго', hex: '#1F2A44', range: [0, 15]},
+  {
+    id: 'be',
+    vibe: ['winter'],
+    name: 'Edwin Loose Tapered',
+    colorName: 'Blue Rinsed, тёмный индиго',
+    hex: '#1F2A44',
+    range: [0, 15],
+  },
   {
     id: 'bd',
+    vibe: ['spring'],
     name: 'Carhartt WIP Double Knee',
     colorName: 'Wax Rinsed, молочно-белый',
     hex: '#EDE8DC',
     range: [0, 15],
     noRain: true,
   },
-  {id: 'bu', name: 'Universal Works Pleated Track', colorName: 'чёрный', hex: '#1D1D1D', range: [0, 15]},
+  {
+    id: 'bu',
+    vibe: ['winter'],
+    name: 'Universal Works Pleated Track',
+    colorName: 'чёрный',
+    hex: '#1D1D1D',
+    range: [0, 15],
+  },
   {
     id: 'bm',
+    vibe: ['autumn'],
     seasons: ['autumn', 'winter'],
     name: 'Muji Corduroy',
     colorName: 'Dark Brown',
@@ -562,6 +631,7 @@ const bottoms = [
   },
   {
     id: 'g1',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     name: 'Gramicci G-Pants',
     colorName: 'olive',
@@ -578,6 +648,7 @@ const bottoms = [
   },
   {
     id: 'g3',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     name: 'Gramicci G-Pants',
     colorName: 'greige, светлый тёпло-серый камень',
@@ -587,6 +658,7 @@ const bottoms = [
   },
   {
     id: 'mb',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     name: 'Muji Relaxed Elasticated',
     colorName: 'Beige',
@@ -595,6 +667,7 @@ const bottoms = [
   },
   {
     id: 'ue',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     name: 'Uniqlo Easy Pants',
     colorName: 'серый',
@@ -603,6 +676,7 @@ const bottoms = [
   },
   {
     id: 'bcs',
+    vibe: ['winter'],
     name: 'Carhartt WIP Chase Sweat Pant',
     colorName: 'Grey Heather / Gold, флис с начёсом',
     hex: '#A5A6A6',
@@ -615,6 +689,7 @@ const bottoms = [
 const shoes = [
   {
     id: 'w1',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Тёплая осень (+15…+20)', spring: COOL_SPRING},
     name: 'Clarks Wallabee 2604',
@@ -624,6 +699,7 @@ const shoes = [
   },
   {
     id: 'w2',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Тёплая осень (+15…+20)', spring: COOL_SPRING},
     name: 'Clarks Wallabee Lite',
@@ -633,6 +709,7 @@ const shoes = [
   },
   {
     id: 'p6',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Тёплая осень (+15…+20)', spring: WARM_SPRING},
     name: 'Nike P-6000',
@@ -642,6 +719,7 @@ const shoes = [
   },
   {
     id: 'gt2',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Тёплая осень (+12…+20)', spring: WARM_SPRING},
     name: 'Tomo Kogarashi x ASICS GT-2160',
@@ -651,6 +729,7 @@ const shoes = [
   },
   {
     id: 'g11',
+    vibe: ['autumn'],
     seasons: ['autumn'],
     group: 'Тёплая осень (+15…+20)',
     name: 'ASICS GEL-1130 x HAL Studio',
@@ -669,6 +748,7 @@ const shoes = [
   },
   {
     id: 'n860',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Тёплая осень (+15…+20)', spring: WARM_SPRING},
     name: 'New Balance 860v2',
@@ -678,8 +758,9 @@ const shoes = [
   },
   {
     id: 'n990s',
-    seasons: ['autumn', 'spring'],
-    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
+    vibe: ['autumn', 'winter'],
+    seasons: ['autumn', 'winter'],
+    group: {autumn: 'Холодная осень (+5…+18)', winter: WINTER_SHOES},
     name: 'New Balance 990v3',
     colorName: 'Scarlet / Marblehead, бордово-красная замша с серым',
     hex: '#9C2B3D',
@@ -687,6 +768,7 @@ const shoes = [
   },
   {
     id: 'n990t',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 990v3',
@@ -705,6 +787,7 @@ const shoes = [
   },
   {
     id: 'n992b',
+    vibe: ['winter'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 992',
@@ -714,6 +797,7 @@ const shoes = [
   },
   {
     id: 'jor',
+    vibe: ['winter'],
     seasons: ['winter'],
     group: WINTER_SHOES,
     name: 'Nike Jordan Era CMFT',
@@ -723,6 +807,7 @@ const shoes = [
   },
   {
     id: 'n580',
+    vibe: ['winter'],
     seasons: ['winter'],
     group: WINTER_SHOES,
     name: 'New Balance 580',
@@ -732,6 +817,7 @@ const shoes = [
   },
   {
     id: 'n990n',
+    vibe: ['winter'],
     seasons: ['winter', 'spring'],
     group: {winter: WINTER_SHOES, spring: COOL_SPRING},
     name: 'New Balance 990v3',
@@ -750,6 +836,7 @@ const shoes = [
   },
   {
     id: 'kj2',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Keen Jasper Zionic',
@@ -759,6 +846,7 @@ const shoes = [
   },
   {
     id: 'rc',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Reebok Club C 85 Vintage',
@@ -769,6 +857,7 @@ const shoes = [
   },
   {
     id: 'van',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Vans Classic Slip-on',
@@ -778,6 +867,7 @@ const shoes = [
   },
   {
     id: 'pal',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Puma Palermo Vintage',
@@ -787,6 +877,7 @@ const shoes = [
   },
   {
     id: 'bos',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Birkenstock Boston',
@@ -796,6 +887,7 @@ const shoes = [
   },
   {
     id: 'gnyc',
+    vibe: ['winter'],
     seasons: ['autumn', 'winter'],
     group: {autumn: 'Холодная осень (+5…+18)', winter: WINTER_SHOES},
     name: 'ASICS GEL-NYC',
@@ -805,6 +897,7 @@ const shoes = [
   },
   {
     id: 'n990o',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: COOL_SPRING,
     name: 'New Balance 990v4',
@@ -814,6 +907,7 @@ const shoes = [
   },
   {
     id: 'n992a',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: COOL_SPRING,
     name: 'New Balance 992 Joe Freshgoods',
@@ -823,6 +917,7 @@ const shoes = [
   },
   {
     id: 'peg',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: COOL_SPRING,
     name: 'Nike Air Peg 2K5 Bicoastal',
@@ -832,6 +927,7 @@ const shoes = [
   },
   {
     id: 'n2002',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: WARM_SPRING,
     name: 'New Balance 2002R',
@@ -841,6 +937,7 @@ const shoes = [
   },
   {
     id: 'gnyi',
+    vibe: ['spring'],
     seasons: ['spring'],
     group: WARM_SPRING,
     name: 'ASICS GEL-NYC',
@@ -850,6 +947,7 @@ const shoes = [
   },
   {
     id: 'bl5',
+    vibe: ['autumn'],
     group: 'Дождь и сухо',
     name: 'Blundstone 585',
     colorName: 'Rustic Brown',
@@ -859,6 +957,7 @@ const shoes = [
   },
   {
     id: 'bl7',
+    vibe: ['winter'],
     group: 'Дождь и сухо',
     name: 'Blundstone 587',
     colorName: 'Rustic Black',
@@ -868,6 +967,7 @@ const shoes = [
   },
   {
     id: 'swc',
+    vibe: ['winter'],
     group: {autumn: 'Дождь', winter: WINTER_SHOES},
     name: 'Stepney Workers Club Amiel S-Strike',
     colorName: 'Cordura Black',
@@ -893,6 +993,7 @@ const shoes = [
   },
   {
     id: 'c90',
+    vibe: ['spring'],
     group: {autumn: 'Дождь', winter: WINTER_SHOES},
     name: 'Saucony Cross 90',
     colorName: 'кремовый',
@@ -901,6 +1002,7 @@ const shoes = [
   },
   {
     id: 'tim',
+    vibe: ['autumn'],
     group: 'Круглый год',
     name: 'Timberland Authentic 3-Eye Boat Shoe',
     colorName: 'Burgundy, красно-коричневая кожа, медовая подошва',
@@ -910,6 +1012,7 @@ const shoes = [
   },
   {
     id: 'kpd',
+    vibe: ['winter'],
     group: 'Круглый год',
     name: 'Kleman Padror',
     colorName: 'Noir, гладкая чёрная кожа, чёрная подошва',
@@ -919,6 +1022,7 @@ const shoes = [
   },
   {
     id: 'kmc',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: 'Круглый год',
     name: 'Kleman Major V',
@@ -932,6 +1036,7 @@ const shoes = [
 const headwear = [
   {
     id: 'b1',
+    vibe: ['winter'],
     group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
     name: 'P&Co Deck Beanie',
     colorName: 'чёрная',
@@ -940,6 +1045,7 @@ const headwear = [
   },
   {
     id: 'b2',
+    vibe: ['autumn'],
     group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
     name: 'P&Co Deck Beanie',
     colorName: 'коричневая',
@@ -948,6 +1054,7 @@ const headwear = [
   },
   {
     id: 'b3',
+    vibe: ['autumn'],
     group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
     name: 'P&Co Deck Beanie',
     colorName: 'Brick Red',
@@ -956,6 +1063,7 @@ const headwear = [
   },
   {
     id: 'cDi',
+    vibe: ['autumn'],
     seasons: ['autumn', 'winter'],
     group: 'Кепки',
     name: 'Dickies Williston',
@@ -966,6 +1074,7 @@ const headwear = [
   },
   {
     id: 'cPt',
+    vibe: ['autumn'],
     group: 'Кепки',
     name: 'P&Co Classic Cotton Wool 5 Panel',
     colorName: 'Puppytooth, коричневая шерстяная мелкая гусиная лапка',
@@ -974,6 +1083,7 @@ const headwear = [
   },
   {
     id: 'cG',
+    vibe: ['autumn'],
     seasons: ['autumn'],
     group: 'Кепки',
     name: 'Gramicci Nylon Cap',
@@ -983,6 +1093,7 @@ const headwear = [
   },
   {
     id: 'cS',
+    vibe: ['autumn'],
     seasons: ['autumn'],
     group: 'Кепки',
     name: 'Service Works Home Comforts',
@@ -992,6 +1103,7 @@ const headwear = [
   },
   {
     id: 'cP1',
+    vibe: ['autumn'],
     seasons: ['autumn', 'spring'],
     group: 'Кепки',
     name: 'P&Co Script Cotton 5 Panel',
@@ -1001,6 +1113,7 @@ const headwear = [
   },
   {
     id: 'cP2',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: 'Кепки',
     name: 'P&Co Varsity Cotton 5 Panel',
@@ -1019,6 +1132,7 @@ const headwear = [
   },
   {
     id: 'cPa',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: 'Кепки',
     name: 'Patagonia Graphic Maclure',
@@ -1028,6 +1142,7 @@ const headwear = [
   },
   {
     id: 'cSl',
+    vibe: ['spring'],
     seasons: ['autumn', 'spring'],
     group: 'Кепки',
     name: 'Slow Sundays Cotton 5 Panel',
@@ -1039,17 +1154,41 @@ const headwear = [
 
 /* Шарфы. range: допустимые температуры */
 const scarves = [
-  {id: 'sc1', name: 'Barbour tartan', colorName: 'olive, navy, brown, mustard', hex: '#5A5B3A', range: [0, 10]},
-  {id: 'sc2', name: 'Barbour large block-check', colorName: 'brown, camel, navy, grey', hex: '#A98B63', range: [0, 10]},
-  {id: 'sc3', name: 'United Colors of Benetton', colorName: 'чёрный, ребристый', hex: '#1E1E1E', range: [0, 10]},
+  {
+    id: 'sc1',
+    seasons: ['autumn', 'winter'],
+    vibe: ['autumn', 'winter'],
+    name: 'Barbour tartan',
+    colorName: 'olive, navy, brown, mustard',
+    hex: '#5A5B3A',
+    range: [0, 10],
+  },
+  {
+    id: 'sc2',
+    seasons: ['autumn', 'winter'],
+    vibe: ['autumn', 'winter'],
+    name: 'Barbour large block-check',
+    colorName: 'brown, camel, navy, grey',
+    hex: '#A98B63',
+    range: [0, 10],
+  },
+  {
+    id: 'sc3',
+    vibe: ['winter'],
+    name: 'United Colors of Benetton',
+    colorName: 'чёрный, ребристый',
+    hex: '#1E1E1E',
+    range: [0, 10],
+  },
 ];
 
 /* Сумки через плечо. Подходят к любой погоде и температуре, влияют только на сочетание цветов */
 const bags = [
-  {id: 'bvg', name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Ranger Green', hex: '#66733F'},
-  {id: 'bvs', name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Safari', hex: '#A89663'},
+  {id: 'bvg', vibe: ['autumn'], name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Ranger Green', hex: '#66733F'},
+  {id: 'bvs', vibe: ['spring'], name: 'Bellroy Venture Ready Sling 2.5L', colorName: 'Safari', hex: '#A89663'},
   {
     id: 'tps',
+    vibe: ['spring'],
     name: 'Topologie Phone Sacoche 90 + 6.0mm Rope',
     colorName: 'Moss / Papery, ремешок Sage Reflective',
     hex: '#8C8E7A',
@@ -1074,6 +1213,10 @@ export function dataForSeason(season) {
       .filter((item) => (item.seasons || ALL_SEASONS).includes(season))
       .map((item) => {
         delete item.seasons;
+        if (item.vibe) {
+          item.seasonVibe = item.vibe.includes(season);
+          delete item.vibe;
+        }
         BY_SEASON_FIELDS.forEach((field) => {
           const value = item[field];
           if (value && typeof value === 'object' && !Array.isArray(value)) {

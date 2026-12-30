@@ -209,6 +209,12 @@ export function evaluateColors(parts, palettes = WADA_PALETTES) {
     reasons.push('цвет обуви повторяется в образе');
   }
 
+  /* Вайб сезона: хотя бы две вещи с цветовым настроением текущего сезона */
+  if (parts.filter((p) => p.seasonVibe).length >= 2) {
+    score += 1;
+    reasons.push('в настроении сезона');
+  }
+
   if (bagEcho(parts)) {
     score += 1;
     reasons.push('цвет сумки перекликается с образом');
