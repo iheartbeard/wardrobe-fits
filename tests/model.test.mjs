@@ -60,9 +60,9 @@ for (const key of Object.keys(SEASONS)) {
 }
 
 test('количество сочетаний без выбора совпадает с эталоном', () => {
-  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 165321);
-  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 43005);
-  assert.equal(computeAvailability(buildModel('spring'), stateOf(buildModel('spring'))).count, 131310);
+  assert.equal(computeAvailability(buildModel('autumn'), stateOf(buildModel('autumn'))).count, 166428);
+  assert.equal(computeAvailability(buildModel('winter'), stateOf(buildModel('winter'))).count, 43035);
+  assert.equal(computeAvailability(buildModel('spring'), stateOf(buildModel('spring'))).count, 131574);
 });
 
 test('выбор вещи отключает несовместимые по температуре', () => {
@@ -199,4 +199,15 @@ test('если ни одна кепка не улучшает сочетание
     caps.some((st) => st.ideal),
     'хотя бы одна кепка подсвечена',
   );
+});
+
+test('сезон по дате следует климату Бискайи', async () => {
+  const {seasonForDate} = await import('../js/data/seasons.js');
+  const on = (m, d) => seasonForDate(new Date(2027, m - 1, d));
+  assert.equal(on(11, 14), 'autumn');
+  assert.equal(on(11, 15), 'winter');
+  assert.equal(on(3, 15), 'winter');
+  assert.equal(on(3, 16), 'spring');
+  assert.equal(on(7, 10), 'spring', 'лета пока нет, вместо него весна');
+  assert.equal(on(9, 25), 'autumn');
 });

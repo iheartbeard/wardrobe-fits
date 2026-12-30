@@ -1037,7 +1037,7 @@ const headwear = [
   {
     id: 'b1',
     vibe: ['winter'],
-    group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
+    group: 'Шапки (0…+12)',
     name: 'P&Co Deck Beanie',
     colorName: 'чёрная',
     hex: '#1D1D1D',
@@ -1046,7 +1046,7 @@ const headwear = [
   {
     id: 'b2',
     vibe: ['autumn'],
-    group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
+    group: 'Шапки (0…+12)',
     name: 'P&Co Deck Beanie',
     colorName: 'коричневая',
     hex: '#5A3E2C',
@@ -1055,7 +1055,7 @@ const headwear = [
   {
     id: 'b3',
     vibe: ['autumn'],
-    group: {autumn: 'Шапки (+5…+12)', winter: 'Шапки (0…+12)'},
+    group: 'Шапки (0…+12)',
     name: 'P&Co Deck Beanie',
     colorName: 'Brick Red',
     hex: '#9B3A2D',
