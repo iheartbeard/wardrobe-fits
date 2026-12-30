@@ -51,3 +51,14 @@ export const SEASONS = {
 };
 
 export const DEFAULT_SEASON = 'autumn';
+
+/**
+ * Сезон по дате: декабрь–февраль зима, март–май весна, июнь–август лето, сентябрь–ноябрь осень.
+ * Пока весны и лета на странице нет, вместо них показывается осень: по погоде она ближе всего.
+ * @param {Date} [date]
+ */
+export function seasonForDate(date = new Date()) {
+  const month = date.getMonth() + 1;
+  const key = month === 12 || month <= 2 ? 'winter' : month <= 5 ? 'spring' : month <= 8 ? 'summer' : 'autumn';
+  return SEASONS[key] ? key : DEFAULT_SEASON;
+}

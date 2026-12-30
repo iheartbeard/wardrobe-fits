@@ -3,7 +3,7 @@
  * Вся работа с DOM собрана здесь, расчёты лежат в model.js, selection.js и suggest.js.
  */
 import {SLOTS, WEATHER_FILTERS, STORAGE_KEYS, DEFAULT_LOCATION} from '../config.js';
-import {SEASONS, DEFAULT_SEASON} from '../data/seasons.js';
+import {SEASONS, seasonForDate} from '../data/seasons.js';
 import {buildModel, lookPairs} from '../model.js';
 import {formatTemp} from '../lib/temperature.js';
 import {cardStates, computeAvailability, emptySelection, matchLook} from '../selection.js';
@@ -47,7 +47,7 @@ export function createApp(doc) {
   const $ = (id) => doc.getElementById(id);
 
   const state = {
-    seasonKey: DEFAULT_SEASON,
+    seasonKey: seasonForDate(),
     model: null,
     bands: [],
     bandKey: 'all',
@@ -222,6 +222,12 @@ export function createApp(doc) {
     state.selection = emptySelection();
   }
 
+  /** Сегодняшняя дата по местному времени: 2026-12-30. */
+  function todayKey() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+
   /* Обработчики */
   function onCardClick(card) {
     const {slot, id} = card.dataset;
@@ -233,7 +239,8 @@ export function createApp(doc) {
     if (button.dataset.season === state.seasonKey) {
       return;
     }
-    writeStorage(STORAGE_KEYS.season, button.dataset.season);
+    /* Ручной выбор сезона действует до конца дня, потом снова сезон по дате */
+    writeStorage(STORAGE_KEYS.season, `${button.dataset.season}|${todayKey()}`);
     applySeason(button.dataset.season);
   }
 
@@ -347,8 +354,8 @@ export function createApp(doc) {
       : emptyMarkup('Под текущий выбор не нашлось сочетания, которое проходит проверку по цвету.');
   });
 
-  const saved = readStorage(STORAGE_KEYS.season);
-  applySeason(saved && SEASONS[saved] ? saved : DEFAULT_SEASON);
+  const [savedSeason, savedDay] = String(readStorage(STORAGE_KEYS.season) || '').split('|');
+  applySeason(savedDay === todayKey() && SEASONS[savedSeason] ? savedSeason : seasonForDate());
 
   return {
     /**
