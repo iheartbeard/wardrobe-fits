@@ -1,12 +1,16 @@
 /**
  * Общий гардероб на все сезоны. Вещь без seasons носится во все сезоны; seasons перечисляет сезоны,
  * если она носится не всегда (autumn — осень, winter — зима, spring — весна). Диапазон температур у вещи
- * один на все сезоны, страница сезона обрезает его по своей шкале. group может зависеть от сезона:
- * {autumn: '…', winter: '…'}.
+ * один на все сезоны, страница сезона обрезает его по своей шкале. group, dry, rain и range можно задать
+ * по сезонам: {autumn: '…', spring: '…'}.
  */
 
 const ALL_SEASONS = ['autumn', 'winter', 'spring'];
+/* Поля, которые можно задать по сезонам объектом {autumn: …, spring: …}; чего нет для сезона, берётся из осени */
+const BY_SEASON_FIELDS = ['group', 'dry', 'rain', 'range'];
 const WINTER_SHOES = 'Зима (0…+15)';
+const COOL_SPRING = 'Прохладная весна (+5…+18)';
+const WARM_SPRING = 'Тёплая весна (+12…+22)';
 
 /* Верхняя одежда. ins: какое утепление (liner — лайнер, vest — пуховый жилет) можно надеть под неё вторым слоем, тогда худи и флиска под ней не носятся. lightOnly: типы слоёв, из которых под неё идут только лёгкие вещи (shift > 0). wear: какие типы слоёв можно под неё и при какой температуре (tee футболка, rg регби, ss свитшот, hd худи, sw свитер, cd кардиган, os овершот, fl флиска); тип, которого нет в wear, под эту куртку не надевается */
 const outer = [
@@ -126,6 +130,16 @@ const outer = [
       sw: [8, 13],
       cd: [8, 13],
     },
+  },
+  /* Лайнер Lachlan: только весна, до +15…+18 поверх лёгкого слоя */
+  {
+    id: 'lach',
+    seasons: ['spring'],
+    group: 'Куртки',
+    name: 'Carhartt WIP Lachlan Liner',
+    colorName: 'Fleur de Sel, стёганый',
+    hex: '#DCD6C8',
+    wear: {tee: [13, 18], rg: [12, 17], ss: [10, 15]},
   },
   {
     id: 'tai',
@@ -540,7 +554,15 @@ const bottoms = [
     noRain: true,
   },
   {id: 'bu', name: 'Universal Works Pleated Track', colorName: 'чёрный', hex: '#1D1D1D', range: [0, 15]},
-  {id: 'bm', name: 'Muji Corduroy', colorName: 'Dark Brown', hex: '#4B3527', range: [0, 15], cord: true},
+  {
+    id: 'bm',
+    seasons: ['autumn', 'winter'],
+    name: 'Muji Corduroy',
+    colorName: 'Dark Brown',
+    hex: '#4B3527',
+    range: [0, 15],
+    cord: true,
+  },
   {
     id: 'g1',
     seasons: ['autumn', 'spring'],
@@ -597,38 +619,38 @@ const shoes = [
   {
     id: 'w1',
     seasons: ['autumn', 'spring'],
-    group: 'Тёплая осень (+15…+20)',
+    group: {autumn: 'Тёплая осень (+15…+20)', spring: COOL_SPRING},
     name: 'Clarks Wallabee 2604',
     colorName: 'Green Suede',
     hex: '#607A2F',
-    dry: [15, 20],
+    dry: {autumn: [15, 20], spring: [8, 18]},
   },
   {
     id: 'w2',
     seasons: ['autumn', 'spring'],
-    group: 'Тёплая осень (+15…+20)',
+    group: {autumn: 'Тёплая осень (+15…+20)', spring: COOL_SPRING},
     name: 'Clarks Wallabee Lite',
     colorName: 'Maple Suede',
     hex: '#C9A06A',
-    dry: [15, 20],
+    dry: {autumn: [15, 20], spring: [8, 18]},
   },
   {
     id: 'p6',
     seasons: ['autumn', 'spring'],
-    group: 'Тёплая осень (+15…+20)',
+    group: {autumn: 'Тёплая осень (+15…+20)', spring: WARM_SPRING},
     name: 'Nike P-6000',
     colorName: 'Flat Pewter',
     hex: '#9DA1A5',
-    dry: [15, 20],
+    dry: {autumn: [15, 20], spring: [12, 22]},
   },
   {
     id: 'gt2',
     seasons: ['autumn', 'spring'],
-    group: 'Тёплая осень (+12…+20)',
+    group: {autumn: 'Тёплая осень (+12…+20)', spring: WARM_SPRING},
     name: 'Tomo Kogarashi x ASICS GT-2160',
     colorName: 'Glacier Grey / Steel Grey',
     hex: '#C9CED3',
-    dry: [12, 20],
+    dry: {autumn: [12, 20], spring: [12, 22]},
   },
   {
     id: 'g11',
@@ -651,16 +673,16 @@ const shoes = [
   {
     id: 'n860',
     seasons: ['autumn', 'spring'],
-    group: 'Тёплая осень (+15…+20)',
+    group: {autumn: 'Тёплая осень (+15…+20)', spring: WARM_SPRING},
     name: 'New Balance 860v2',
     colorName: 'Mars-Timberwolf',
     hex: '#CFC7B1',
-    dry: [15, 20],
+    dry: {autumn: [15, 20], spring: [12, 22]},
   },
   {
     id: 'n990s',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 990v3',
     colorName: 'Scarlet / Marblehead, бордово-красная замша с серым',
     hex: '#9C2B3D',
@@ -669,7 +691,7 @@ const shoes = [
   {
     id: 'n990t',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 990v3',
     colorName: 'оливково-хаки замша',
     hex: '#8B8A5C',
@@ -678,7 +700,7 @@ const shoes = [
   {
     id: 'n990g',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 990v4',
     colorName: 'Grey, M990GR4, серая замша, белые шнурки',
     hex: '#AEB0B3',
@@ -686,11 +708,12 @@ const shoes = [
   },
   {
     id: 'n992b',
-    group: {autumn: 'Холодная осень (+5…+18)', winter: WINTER_SHOES},
+    seasons: ['autumn', 'spring'],
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'New Balance 992',
     colorName: 'Black / Turtledove, U992LB, чёрная замша, светлая сетка, navy вставки',
     hex: '#1E1E20',
-    dry: [0, 18],
+    dry: [5, 18],
   },
   {
     id: 'jor',
@@ -722,7 +745,7 @@ const shoes = [
   {
     id: 'kj1',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Keen Jasper Zionic',
     colorName: 'Black / Alloy',
     hex: '#1F1F1F',
@@ -731,7 +754,7 @@ const shoes = [
   {
     id: 'kj2',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Keen Jasper Zionic',
     colorName: 'Dark Olive / Birch',
     hex: '#5C5B3B',
@@ -740,7 +763,7 @@ const shoes = [
   {
     id: 'rc',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Reebok Club C 85 Vintage',
     colorName: 'Chalk / Glen Green',
     hex: '#EAE5D6',
@@ -750,7 +773,7 @@ const shoes = [
   {
     id: 'van',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Vans Classic Slip-on',
     colorName: 'чёрно-белая шашка',
     hex: '#2B2B2B',
@@ -759,16 +782,16 @@ const shoes = [
   {
     id: 'pal',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Puma Palermo Vintage',
     colorName: 'Hyperlink Blue / Frosted Ivory',
     hex: '#2F5FAA',
-    dry: [5, 18],
+    dry: {autumn: [5, 18], spring: [8, 18]},
   },
   {
     id: 'bos',
     seasons: ['autumn', 'spring'],
-    group: 'Холодная осень (+5…+18)',
+    group: {autumn: 'Холодная осень (+5…+18)', spring: COOL_SPRING},
     name: 'Birkenstock Boston',
     colorName: 'Tobacco Brown',
     hex: '#7B6B50',
@@ -776,11 +799,57 @@ const shoes = [
   },
   {
     id: 'gnyc',
+    seasons: ['autumn', 'winter'],
     group: {autumn: 'Холодная осень (+5…+18)', winter: WINTER_SHOES},
     name: 'ASICS GEL-NYC',
     colorName: 'Steeple Grey',
     hex: '#9C9C9E',
     dry: [0, 18],
+  },
+  {
+    id: 'n990o',
+    seasons: ['spring'],
+    group: COOL_SPRING,
+    name: 'New Balance 990v4',
+    colorName: 'Olive Incense, U990GT4, светлая шалфейная замша, бежевая сетка',
+    hex: '#A9AE8D',
+    dry: [8, 18],
+  },
+  {
+    id: 'n992a',
+    seasons: ['spring'],
+    group: COOL_SPRING,
+    name: 'New Balance 992 Joe Freshgoods',
+    colorName: 'Aged Well, U992JG1, пыльно-розовая и глиняная замша, серая сетка',
+    hex: '#D2A99C',
+    dry: [8, 18],
+  },
+  {
+    id: 'peg',
+    seasons: ['spring'],
+    group: COOL_SPRING,
+    name: 'Nike Air Peg 2K5 Bicoastal',
+    colorName: 'Coconut Milk / Soft Yellow, кремовая основа, бирюзово-зелёные вставки',
+    hex: '#EEE7D6',
+    dry: [8, 18],
+  },
+  {
+    id: 'n2002',
+    seasons: ['spring'],
+    group: WARM_SPRING,
+    name: 'New Balance 2002R',
+    colorName: 'Rain Cloud, M2002RDA, серая замша и сетка',
+    hex: '#9C9FA3',
+    dry: [12, 22],
+  },
+  {
+    id: 'gnyi',
+    seasons: ['spring'],
+    group: WARM_SPRING,
+    name: 'ASICS GEL-NYC',
+    colorName: 'Ivy / Smoke Grey, шалфейно-мятная замша и сетка, кремовые полосы',
+    hex: '#B3C2A8',
+    dry: [12, 22],
   },
   {
     id: 'bl5',
@@ -890,6 +959,7 @@ const headwear = [
   },
   {
     id: 'cDi',
+    seasons: ['autumn', 'winter'],
     group: 'Кепки',
     name: 'Dickies Williston',
     colorName: 'Tibetan Red, вельвет',
@@ -1007,9 +1077,13 @@ export function dataForSeason(season) {
       .filter((item) => (item.seasons || ALL_SEASONS).includes(season))
       .map((item) => {
         delete item.seasons;
-        return item.group && typeof item.group === 'object'
-          ? {...item, group: item.group[season] ?? item.group.autumn}
-          : item;
+        BY_SEASON_FIELDS.forEach((field) => {
+          const value = item[field];
+          if (value && typeof value === 'object' && !Array.isArray(value)) {
+            item[field] = value[season] ?? value.autumn;
+          }
+        });
+        return item;
       });
   return Object.fromEntries(Object.entries(all).map(([key, list]) => [key, pickSeason(list)]));
 }

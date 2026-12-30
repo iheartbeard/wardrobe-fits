@@ -56,7 +56,7 @@ export async function takeSnapshot(url) {
     if (!(await p.$eval('#reset', (e) => e.disabled))) await p.click('#reset');
   };
   const res = {};
-  for (const season of ['autumn', 'winter']) {
+  for (const season of ['autumn', 'winter', 'spring']) {
     await p.click(`[data-season=${season}]`);
     res[season] = {};
     res[season].init = await snap();
@@ -98,15 +98,24 @@ export async function takeSnapshot(url) {
             ['o:tu', 'm:swf'],
             ['o:eis', 'm:tuv'],
           ]
-        : [
-            ['o:rxt', 'm:swf'],
-            ['o:rx', 'm:tuv'],
-            ['o:tai', 's:jor'],
-            ['o:chd', 'm:tuv'],
-            ['o:none', 't:tg'],
-            ['s:swc', 'b:bn1'],
-            ['o:det2', 'm:ha2', 's:miz'],
-          ];
+        : season === 'spring'
+          ? [
+              ['o:lach', 'm:tg'],
+              ['o:rok', 's:n990o'],
+              ['m:cdc', 's:n992a'],
+              ['o:det2', 's:gnyi'],
+              ['s:peg', 'b:g3'],
+              ['s:pal', 'b:be'],
+            ]
+          : [
+              ['o:rxt', 'm:swf'],
+              ['o:rx', 'm:tuv'],
+              ['o:tai', 's:jor'],
+              ['o:chd', 'm:tuv'],
+              ['o:none', 't:tg'],
+              ['s:swc', 'b:bn1'],
+              ['o:det2', 'm:ha2', 's:miz'],
+            ];
     for (const cb of combos) {
       let ok = true;
       for (const c of cb) {

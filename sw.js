@@ -1,5 +1,5 @@
 /* Service worker: приложение работает без сети. */
-const CACHE_VERSION = 'garderob-v88';
+const CACHE_VERSION = 'garderob-v89';
 
 const APP_FILES = [
   './',
@@ -18,6 +18,7 @@ const APP_FILES = [
   'js/data/wardrobe.js',
   'js/data/autumn.js',
   'js/data/winter.js',
+  'js/data/spring.js',
   'js/data/looks.js',
   'js/data/seasons.js',
   'js/data/wada.js',

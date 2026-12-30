@@ -1,6 +1,7 @@
 import {autumnData} from './autumn.js';
 import {winterData} from './winter.js';
-import {AUTUMN_LOOKS, WINTER_LOOKS} from './looks.js';
+import {springData} from './spring.js';
+import {AUTUMN_LOOKS, WINTER_LOOKS, SPRING_LOOKS} from './looks.js';
 
 /**
  * Описание сезонов. Порядок ключей задаёт порядок кнопок на странице.
@@ -48,13 +49,28 @@ export const SEASONS = {
     data: winterData,
     looks: WINTER_LOOKS,
   },
+  spring: {
+    label: 'Весна',
+    title: 'Весенний гардероб',
+    hero: 'Вещи для весны, от +5 до +22 °C, сухо и в дождь. Попадают только те, что отмечены на весну. Выбери вещь, и несовместимые по температуре, слоям и погоде карточки станут недоступными.',
+    range: [5, 22],
+    scarfRange: '+5…+10',
+    bands: [
+      ['5', 5, 10],
+      ['10', 10, 15],
+      ['15', 15, 18],
+      ['18', 18, 22],
+    ],
+    data: springData,
+    looks: SPRING_LOOKS,
+  },
 };
 
 export const DEFAULT_SEASON = 'autumn';
 
 /**
  * Сезон по дате: декабрь–февраль зима, март–май весна, июнь–август лето, сентябрь–ноябрь осень.
- * Пока весны и лета на странице нет, вместо них показывается осень: по погоде она ближе всего.
+ * Пока лета на странице нет, вместо него показывается осень.
  * @param {Date} [date]
  */
 export function seasonForDate(date = new Date()) {
