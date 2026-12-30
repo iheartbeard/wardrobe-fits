@@ -437,7 +437,6 @@ const layers = [
   },
   {
     id: 'r1',
-    seasons: ['autumn'],
     kind: 'rg',
     group: 'Регби',
     name: 'МЕЧ',
@@ -447,7 +446,6 @@ const layers = [
   },
   {
     id: 'r2',
-    seasons: ['autumn'],
     kind: 'rg',
     group: 'Регби',
     name: 'МЕЧ',
@@ -457,7 +455,6 @@ const layers = [
   },
   {
     id: 'r3',
-    seasons: ['autumn'],
     kind: 'rg',
     group: 'Регби',
     name: 'Uniqlo',

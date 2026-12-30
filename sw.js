@@ -1,5 +1,5 @@
 /* Service worker: приложение работает без сети. */
-const CACHE_VERSION = 'garderob-v89';
+const CACHE_VERSION = 'garderob-v90';
 
 const APP_FILES = [
   './',
