@@ -732,8 +732,8 @@ const shoes = [
   },
   {
     id: 'n990n',
-    seasons: ['winter'],
-    group: WINTER_SHOES,
+    seasons: ['winter', 'spring'],
+    group: {winter: WINTER_SHOES, spring: COOL_SPRING},
     name: 'New Balance 990v3',
     colorName: 'Navy / Castlerock',
     hex: '#2F3B57',
